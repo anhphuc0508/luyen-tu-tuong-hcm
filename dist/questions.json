@@ -68,10 +68,131 @@
         "pages": 3,
         "expectedQuestions": 88
       }
-    ]
+    ],
+    "deduplication": {
+      "criterion": "Exact question text, option text in the same A-D order, and correct answers; kept the first occurrence.",
+      "originalQuestionCount": 522,
+      "removedQuestionCount": 19,
+      "removed": [
+        {
+          "id": 155,
+          "chapterId": 2,
+          "number": 60,
+          "duplicateOf": 121
+        },
+        {
+          "id": 200,
+          "chapterId": 3,
+          "number": 34,
+          "duplicateOf": 176
+        },
+        {
+          "id": 298,
+          "chapterId": 3,
+          "number": 132,
+          "duplicateOf": 176
+        },
+        {
+          "id": 299,
+          "chapterId": 3,
+          "number": 133,
+          "duplicateOf": 173
+        },
+        {
+          "id": 301,
+          "chapterId": 3,
+          "number": 135,
+          "duplicateOf": 264
+        },
+        {
+          "id": 302,
+          "chapterId": 3,
+          "number": 136,
+          "duplicateOf": 267
+        },
+        {
+          "id": 373,
+          "chapterId": 4,
+          "number": 59,
+          "duplicateOf": 315
+        },
+        {
+          "id": 381,
+          "chapterId": 4,
+          "number": 67,
+          "duplicateOf": 317
+        },
+        {
+          "id": 391,
+          "chapterId": 4,
+          "number": 77,
+          "duplicateOf": 367
+        },
+        {
+          "id": 399,
+          "chapterId": 4,
+          "number": 85,
+          "duplicateOf": 370
+        },
+        {
+          "id": 411,
+          "chapterId": 5,
+          "number": 9,
+          "duplicateOf": 161
+        },
+        {
+          "id": 423,
+          "chapterId": 5,
+          "number": 21,
+          "duplicateOf": 413
+        },
+        {
+          "id": 445,
+          "chapterId": 5,
+          "number": 43,
+          "duplicateOf": 421
+        },
+        {
+          "id": 480,
+          "chapterId": 6,
+          "number": 34,
+          "duplicateOf": 470
+        },
+        {
+          "id": 481,
+          "chapterId": 6,
+          "number": 35,
+          "duplicateOf": 472
+        },
+        {
+          "id": 509,
+          "chapterId": 6,
+          "number": 63,
+          "duplicateOf": 265
+        },
+        {
+          "id": 511,
+          "chapterId": 6,
+          "number": 65,
+          "duplicateOf": 308
+        },
+        {
+          "id": 512,
+          "chapterId": 6,
+          "number": 66,
+          "duplicateOf": 309
+        },
+        {
+          "id": 520,
+          "chapterId": 6,
+          "number": 74,
+          "duplicateOf": 504
+        }
+      ]
+    }
   },
-  "totalQuestions": 522,
-  "readyQuestions": 522,
+  "totalQuestions": 503,
+  "readyQuestions": 503,
   "pendingQuestions": 0,
   "chapters": [
     {
@@ -86,7 +207,7 @@
       "id": 2,
       "title": "Cơ sở hình thành và phát triển tư tưởng Hồ Chí Minh",
       "sourceQuestionCount": 71,
-      "questionCount": 71,
+      "questionCount": 70,
       "pendingCount": 0,
       "sourceFile": "chương 2.pdf"
     },
@@ -94,7 +215,7 @@
       "id": 3,
       "title": "Độc lập dân tộc và chủ nghĩa xã hội",
       "sourceQuestionCount": 148,
-      "questionCount": 148,
+      "questionCount": 143,
       "pendingCount": 0,
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf"
     },
@@ -102,7 +223,7 @@
       "id": 4,
       "title": "Đảng Cộng sản Việt Nam và Nhà nước",
       "sourceQuestionCount": 88,
-      "questionCount": 88,
+      "questionCount": 84,
       "pendingCount": 0,
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-36-50.pdf"
     },
@@ -110,7 +231,7 @@
       "id": 5,
       "title": "Đại đoàn kết dân tộc và đoàn kết quốc tế",
       "sourceQuestionCount": 44,
-      "questionCount": 44,
+      "questionCount": 41,
       "pendingCount": 0,
       "sourceFile": "chương 5.pdf"
     },
@@ -118,7 +239,7 @@
       "id": 6,
       "title": "Văn hoá, đạo đức và con người",
       "sourceQuestionCount": 76,
-      "questionCount": 76,
+      "questionCount": 70,
       "pendingCount": 0,
       "sourceFile": "chương 6.pdf"
     }
@@ -6664,47 +6785,6 @@
       "status": "ready"
     },
     {
-      "id": 155,
-      "chapterId": 2,
-      "number": 60,
-      "question": "Tư tưởng Hồ Chí Minh được hình thành từ những nguồn gốc nào?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Những điều kiện lịch sử - xã hội trong nước và thế giới"
-        },
-        {
-          "id": "B",
-          "text": "Những tiền đề tư tưởng – lý luận"
-        },
-        {
-          "id": "C",
-          "text": "Những phẩm chất chủ quan Hồ Chí Minh"
-        },
-        {
-          "id": "D",
-          "text": "Cả A, B, C"
-        }
-      ],
-      "sourceFile": "chương 2.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 19325.0,
-        "endY": 19660.0
-      },
-      "correctAnswers": [
-        "D"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 19563.0
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
       "id": 156,
       "chapterId": 2,
       "number": 61,
@@ -8593,50 +8673,6 @@
         "method": "visible_answer_label",
         "y": 11559,
         "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
-      "id": 200,
-      "chapterId": 3,
-      "number": 34,
-      "question": "Theo Hồ Chí Minh, để xác định bước đi trong thời kỳ quá độ, chúng ta phải:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Theo bước đi của các nước xã hội chủ nghĩa"
-        },
-        {
-          "id": "B",
-          "text": "Căn cứ vào đặc điểm lịch sử cụ thể của nước ta từ đó có bước đi phù hợp"
-        },
-        {
-          "id": "C",
-          "text": "Căn cứ vào đặc điểm lịch sử cụ thể của nước ta từ đó có bước đi phù hợp, đi bước nào vững bước ấy"
-        },
-        {
-          "id": "D",
-          "text": "Theo bước đi và cách làm của Liên Xô"
-        }
-      ],
-      "correctAnswers": [
-        "C"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
-      "sourcePages": [
-        1
-      ],
-      "sourcePosition": {
-        "startY": 11654.0,
-        "endY": 12105.0
-      },
-      "sourceQuestionId": "367915309",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 12013,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c",
-        "visuallyVerified": true
       },
       "issues": [],
       "status": "ready"
@@ -12904,92 +12940,6 @@
       "status": "ready"
     },
     {
-      "id": 298,
-      "chapterId": 3,
-      "number": 132,
-      "question": "Theo Hồ Chí Minh, để xác định bước đi trong thời kỳ quá độ, chúng ta phải:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Theo bước đi của các nước xã hội chủ nghĩa"
-        },
-        {
-          "id": "B",
-          "text": "Căn cứ vào đặc điểm lịch sử cụ thể của nước ta từ đó có bước đi phù hợp"
-        },
-        {
-          "id": "C",
-          "text": "Căn cứ vào đặc điểm lịch sử cụ thể của nước ta từ đó có bước đi phù hợp, đi bước nào vững bước ấy"
-        },
-        {
-          "id": "D",
-          "text": "Theo bước đi và cách làm của Liên Xô"
-        }
-      ],
-      "correctAnswers": [
-        "C"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
-      "sourcePages": [
-        4
-      ],
-      "sourcePosition": {
-        "startY": 46305.0,
-        "endY": 46760.0
-      },
-      "sourceQuestionId": "367915407",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 46665,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
-      "id": 299,
-      "chapterId": 3,
-      "number": 133,
-      "question": "Tìm luận điểm KHÔNG đúng với tư tưởng Hồ Chí Minh:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Công nghiệp hóa là con đường tất yếu phải đi của chúng ta"
-        },
-        {
-          "id": "B",
-          "text": "Công ngiệp hóa phải bắt đầu từ xây dựng và phát trển công nghiệp nặng"
-        },
-        {
-          "id": "C",
-          "text": "Công nghiệp hóa phải trên cơ sở xây dựng, phát triển một nền nông nghiệp toàn diện"
-        },
-        {
-          "id": "D",
-          "text": "Công nghiệp hóa phải trên cơ sở phát triển công nghiệp nhẹ, tiểu thủ công nghiệp"
-        }
-      ],
-      "correctAnswers": [
-        "B"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
-      "sourcePages": [
-        4
-      ],
-      "sourcePosition": {
-        "startY": 46760.0,
-        "endY": 47210.0
-      },
-      "sourceQuestionId": "367915408",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 47119,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
       "id": 300,
       "chapterId": 3,
       "number": 134,
@@ -13027,92 +12977,6 @@
       "answerEvidence": {
         "method": "visible_answer_label",
         "y": 47479,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
-      "id": 301,
-      "chapterId": 3,
-      "number": 135,
-      "question": "Trong chế độ xã hội chủ nghĩa, theo Hồ Chí Minh: “Chủ nghĩa xã hội là lấy nhà máy, xe lửa, ngân hàng làm … ».",
-      "options": [
-        {
-          "id": "A",
-          "text": "Của riêng"
-        },
-        {
-          "id": "B",
-          "text": "Sở hữu chung"
-        },
-        {
-          "id": "C",
-          "text": "Của chung"
-        },
-        {
-          "id": "D",
-          "text": "Tư hữu"
-        }
-      ],
-      "correctAnswers": [
-        "C"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
-      "sourcePages": [
-        4
-      ],
-      "sourcePosition": {
-        "startY": 47574.0,
-        "endY": 47842.0
-      },
-      "sourceQuestionId": "367915410",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 47746,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
-      "id": 302,
-      "chapterId": 3,
-      "number": 136,
-      "question": "Theo Hồ Chí Minh, nền kinh tế mà chúng ta xây dựng phải được tạo lập trên cơ sở:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Nền nông nghiệp hiện đại"
-        },
-        {
-          "id": "B",
-          "text": "Nền công nghiệp hiện đại"
-        },
-        {
-          "id": "C",
-          "text": "Nền khoa học kỹ thuật phát triển"
-        },
-        {
-          "id": "D",
-          "text": "Chế độ công hữu về tư liệu sản xuất"
-        }
-      ],
-      "correctAnswers": [
-        "D"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
-      "sourcePages": [
-        4
-      ],
-      "sourcePosition": {
-        "startY": 47842.0,
-        "endY": 48171.0
-      },
-      "sourceQuestionId": "367915411",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 48076,
         "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
       },
       "issues": [],
@@ -16139,49 +16003,6 @@
       "status": "ready"
     },
     {
-      "id": 373,
-      "chapterId": 4,
-      "number": 59,
-      "question": "Chọn cụm từ điền vào chỗ trống: Trong Di chúc,Hồ Chí Minh khẳng định: “Đảng ta là một Đảng cầm quyền. Mỗi đảng viên phải thật sự thấm nhuần…",
-      "options": [
-        {
-          "id": "A",
-          "text": "Mục tiêu của Đảng"
-        },
-        {
-          "id": "B",
-          "text": "Nền tảng tư tưởng của Đảng"
-        },
-        {
-          "id": "C",
-          "text": "Đường lối của Đảng"
-        },
-        {
-          "id": "D",
-          "text": "Đạo đức cách mạng"
-        }
-      ],
-      "correctAnswers": [
-        "D"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-36-50.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 20863.0,
-        "endY": 21129.0
-      },
-      "sourceQuestionId": "367919338",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 21034,
-        "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
       "id": 374,
       "chapterId": 4,
       "number": 60,
@@ -16477,49 +16298,6 @@
       "answerEvidence": {
         "method": "visible_answer_label",
         "y": 23252,
-        "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
-      "id": 381,
-      "chapterId": 4,
-      "number": 67,
-      "question": "Theo tư tưởng Hồ Chí Minh, luận điểm: Đảng Cộng sản Việt Nam là nhân tố quyết định hàng đầu để đưa cách mạng Việt Nam đi đến thắng lợi là:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Xác định vị thế cầm quyền của Đảng"
-        },
-        {
-          "id": "B",
-          "text": "Xác định bản chất của Đảng"
-        },
-        {
-          "id": "C",
-          "text": "Xác định vai trò lãnh đạo của Đảng"
-        },
-        {
-          "id": "D",
-          "text": "Xác định năng lực của Đảng"
-        }
-      ],
-      "correctAnswers": [
-        "C"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-36-50.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 23347.0,
-        "endY": 23672.0
-      },
-      "sourceQuestionId": "367919346",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 23581,
         "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
       },
       "issues": [],
@@ -16913,49 +16691,6 @@
       "status": "ready"
     },
     {
-      "id": 391,
-      "chapterId": 4,
-      "number": 77,
-      "question": "Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời dựa quy luật nào?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Chủ nghĩa Mác – Lênin"
-        },
-        {
-          "id": "B",
-          "text": "Phong trào công nhân"
-        },
-        {
-          "id": "C",
-          "text": "Phong trào yêu nước"
-        },
-        {
-          "id": "D",
-          "text": "Chủ nghĩa Mác – Lênin thâm nhập vào phong trào công nhân và phong trào yêu nước"
-        }
-      ],
-      "correctAnswers": [
-        "D"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-36-50.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 26431.0,
-        "endY": 26883.0
-      },
-      "sourceQuestionId": "367919356",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 26788,
-        "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
       "id": 392,
       "chapterId": 4,
       "number": 78,
@@ -17253,49 +16988,6 @@
       "answerEvidence": {
         "method": "visible_answer_label",
         "y": 28968,
-        "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
-      "id": 399,
-      "chapterId": 4,
-      "number": 85,
-      "question": "Theo Hồ Chí Minh, một trong những nguyên tắc tổ chức tổ chức và sinh hoạt Đảng cơ bản là gì?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Thiểu số phục tùng đa số"
-        },
-        {
-          "id": "B",
-          "text": "Biểu quyết hoặc bỏ phiếu kín"
-        },
-        {
-          "id": "C",
-          "text": "Cấp dưới phục tùng cấp trên"
-        },
-        {
-          "id": "D",
-          "text": "Tập trung dân chủ"
-        }
-      ],
-      "correctAnswers": [
-        "D"
-      ],
-      "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-36-50.pdf",
-      "sourcePages": [
-        3
-      ],
-      "sourcePosition": {
-        "startY": 29063.0,
-        "endY": 29326.0
-      },
-      "sourceQuestionId": "367919364",
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 29236,
         "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
       },
       "issues": [],
@@ -17759,47 +17451,6 @@
       "status": "ready"
     },
     {
-      "id": 411,
-      "chapterId": 5,
-      "number": 9,
-      "question": "Chọn cụm từ thích hợp điền vào chỗ trống theo tư tưởng Hồ Chí Minh: “Muốn người ta giúp cho thì trước hết mình phải…”",
-      "options": [
-        {
-          "id": "A",
-          "text": "Giúp người ta trước"
-        },
-        {
-          "id": "B",
-          "text": "Tự cố gắng đứng dậy"
-        },
-        {
-          "id": "C",
-          "text": "Tự giúp lấy mình đã"
-        },
-        {
-          "id": "D",
-          "text": "Kêu gọi sự giúp đỡ"
-        }
-      ],
-      "sourceFile": "chương 5.pdf",
-      "sourcePages": [
-        1
-      ],
-      "sourcePosition": {
-        "startY": 3530.0,
-        "endY": 3799.5
-      },
-      "correctAnswers": [
-        "C"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 3705.0
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
       "id": 412,
       "chapterId": 5,
       "number": 10,
@@ -18246,47 +17897,6 @@
       "answerEvidence": {
         "method": "visible_answer_label",
         "y": 7421.0
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
-      "id": 423,
-      "chapterId": 5,
-      "number": 21,
-      "question": "Trong tư tưởng Hồ Chí Minh, đại đoàn kết dân tộc là:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Là nhiệm vụ hàng đầu của cách mạng"
-        },
-        {
-          "id": "B",
-          "text": "Là nhiệm vụ quan trọng nhất của cách mạng"
-        },
-        {
-          "id": "C",
-          "text": "Là mục tiêu, nhiệm vụ hàng đầu của cách mạng, của dân tộc"
-        },
-        {
-          "id": "D",
-          "text": "Là mục tiêu của của cách mạng"
-        }
-      ],
-      "sourceFile": "chương 5.pdf",
-      "sourcePages": [
-        1
-      ],
-      "sourcePosition": {
-        "startY": 7512.0,
-        "endY": 7841.0
-      },
-      "correctAnswers": [
-        "C"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 7749.0
       },
       "issues": [],
       "status": "ready"
@@ -19151,47 +18761,6 @@
       "answerEvidence": {
         "method": "visible_answer_label",
         "y": 14627.0
-      },
-      "issues": [],
-      "status": "ready"
-    },
-    {
-      "id": 445,
-      "chapterId": 5,
-      "number": 43,
-      "question": "Chọn phương án trả lời đúng theo tư tưởng Hồ Chí Minh về nguyên tắc ngoại giao:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Phải cứng rắn về nguyên tắc"
-        },
-        {
-          "id": "B",
-          "text": "Vừa cứng rắn về nguyên tắc, vừa mềm dẻo về sách lược"
-        },
-        {
-          "id": "C",
-          "text": "Phải mềm dẻo về sách lược"
-        },
-        {
-          "id": "D",
-          "text": "“Dĩ bất biến, ứng vạn biến”"
-        }
-      ],
-      "sourceFile": "chương 5.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 14718.0,
-        "endY": 15047.0
-      },
-      "correctAnswers": [
-        "B"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 14955.5
       },
       "issues": [],
       "status": "ready"
@@ -20657,92 +20226,6 @@
       "sourceQuestionId": "367957581"
     },
     {
-      "id": 480,
-      "chapterId": 6,
-      "number": 34,
-      "question": "Cho biết vai trò của tác phẩm văn nghệ trong lĩnh vực văn hoá văn nghệ theo tư tưởng Hồ Chí Minh?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Kết tinh trí tuệ, tâm hồn của văn nghệ sĩ"
-        },
-        {
-          "id": "B",
-          "text": "Là vũ khí sắc bén trong đấu tranh cách mạng, xây dựng xã hội mới, con người mới"
-        },
-        {
-          "id": "C",
-          "text": "Là món ăn tinh thần của mọi người trong cuộc sống"
-        },
-        {
-          "id": "D",
-          "text": "Là cơ sở để đánh giá tài năng của người nghệ sỹ"
-        }
-      ],
-      "sourceFile": "chương 6.pdf",
-      "sourcePages": [
-        1
-      ],
-      "sourcePosition": {
-        "startY": 11295.0,
-        "endY": 11742.0
-      },
-      "correctAnswers": [
-        "B"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 11651,
-        "sourceSha256": "96741afc2ceb071575532688eb426eed91ce0ba5a65bbd0dc3d415bcdf46e8c1"
-      },
-      "issues": [],
-      "status": "ready",
-      "sourceQuestionId": "367957582"
-    },
-    {
-      "id": 481,
-      "chapterId": 6,
-      "number": 35,
-      "question": "Vấn đề xây dựng đời sống mới được Hồ Chí Minh đặt ra từ khi nào ?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Sau Cách mạng Tháng Tám năm 1945"
-        },
-        {
-          "id": "B",
-          "text": "Sau khi miền Bắc được hoàn toàn giải phóng"
-        },
-        {
-          "id": "C",
-          "text": "Trong cải tạo XHCN nền kinh tế miền Bắc"
-        },
-        {
-          "id": "D",
-          "text": "Sau khi hoàn thành cuộc kháng chiến chống Mỹ cứu nước"
-        }
-      ],
-      "sourceFile": "chương 6.pdf",
-      "sourcePages": [
-        1
-      ],
-      "sourcePosition": {
-        "startY": 11742.0,
-        "endY": 12075.0
-      },
-      "correctAnswers": [
-        "A"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 11980,
-        "sourceSha256": "96741afc2ceb071575532688eb426eed91ce0ba5a65bbd0dc3d415bcdf46e8c1"
-      },
-      "issues": [],
-      "status": "ready",
-      "sourceQuestionId": "367957583"
-    },
-    {
       "id": 482,
       "chapterId": 6,
       "number": 36,
@@ -21904,49 +21387,6 @@
       "sourceQuestionId": "367957610"
     },
     {
-      "id": 509,
-      "chapterId": 6,
-      "number": 63,
-      "question": "Theo Hồ Chí Minh, đấu tranh chống chủ nghĩa cá nhân là:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Chỉ bảo vệ lợi ích của tập thể"
-        },
-        {
-          "id": "B",
-          "text": "Loại bỏ lợi ích cá nhân"
-        },
-        {
-          "id": "C",
-          "text": "Bảo vệ lợi ích cá nhân"
-        },
-        {
-          "id": "D",
-          "text": "Không dày xéo lên lợi ích cá nhân"
-        }
-      ],
-      "sourceFile": "chương 6.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 20925.0,
-        "endY": 21254.0
-      },
-      "correctAnswers": [
-        "D"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 21160,
-        "sourceSha256": "96741afc2ceb071575532688eb426eed91ce0ba5a65bbd0dc3d415bcdf46e8c1"
-      },
-      "issues": [],
-      "status": "ready",
-      "sourceQuestionId": "367957611"
-    },
-    {
       "id": 510,
       "chapterId": 6,
       "number": 64,
@@ -21988,92 +21428,6 @@
       "issues": [],
       "status": "ready",
       "sourceQuestionId": "367957612"
-    },
-    {
-      "id": 511,
-      "chapterId": 6,
-      "number": 65,
-      "question": "Theo Hồ Chí Minh, kẻ thù hung ác của chủ nghĩa xã hội là gì?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Giặc ngoại xâm"
-        },
-        {
-          "id": "B",
-          "text": "Chủ nghĩa tư bản"
-        },
-        {
-          "id": "C",
-          "text": "Chủ nghĩa đế quốc"
-        },
-        {
-          "id": "D",
-          "text": "Chủ nghĩa cá nhân"
-        }
-      ],
-      "sourceFile": "chương 6.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 21522.0,
-        "endY": 21788.0
-      },
-      "correctAnswers": [
-        "D"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 21694,
-        "sourceSha256": "96741afc2ceb071575532688eb426eed91ce0ba5a65bbd0dc3d415bcdf46e8c1"
-      },
-      "issues": [],
-      "status": "ready",
-      "sourceQuestionId": "367957613"
-    },
-    {
-      "id": 512,
-      "chapterId": 6,
-      "number": 66,
-      "question": "Theo Hồ Chí Minh, ai làm chủ chế độ xã hội chủ nghĩa?",
-      "options": [
-        {
-          "id": "A",
-          "text": "Nhân dân"
-        },
-        {
-          "id": "B",
-          "text": "Người lao động"
-        },
-        {
-          "id": "C",
-          "text": "Đảng, nhà nước, chính phủ"
-        },
-        {
-          "id": "D",
-          "text": "Cả 3 phương án"
-        }
-      ],
-      "sourceFile": "chương 6.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 21788.0,
-        "endY": 22051.0
-      },
-      "correctAnswers": [
-        "A"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 21960,
-        "sourceSha256": "96741afc2ceb071575532688eb426eed91ce0ba5a65bbd0dc3d415bcdf46e8c1"
-      },
-      "issues": [],
-      "status": "ready",
-      "sourceQuestionId": "367957614"
     },
     {
       "id": 513,
@@ -22375,49 +21729,6 @@
       "issues": [],
       "status": "ready",
       "sourceQuestionId": "367957621"
-    },
-    {
-      "id": 520,
-      "chapterId": 6,
-      "number": 74,
-      "question": "Con người theo quan điểm Hồ Chí Minh là:",
-      "options": [
-        {
-          "id": "A",
-          "text": "Vốn quý nhất, nhân tố quan trọng của cách mạng"
-        },
-        {
-          "id": "B",
-          "text": "Vốn quý nhất, nhân tố quyết định thành công của cách mạng"
-        },
-        {
-          "id": "C",
-          "text": "Vốn quý của cách mạng"
-        },
-        {
-          "id": "D",
-          "text": "Động lực của cách mạng"
-        }
-      ],
-      "sourceFile": "chương 6.pdf",
-      "sourcePages": [
-        2
-      ],
-      "sourcePosition": {
-        "startY": 24262.0,
-        "endY": 24592.0
-      },
-      "correctAnswers": [
-        "B"
-      ],
-      "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 24498,
-        "sourceSha256": "96741afc2ceb071575532688eb426eed91ce0ba5a65bbd0dc3d415bcdf46e8c1"
-      },
-      "issues": [],
-      "status": "ready",
-      "sourceQuestionId": "367957622"
     },
     {
       "id": 521,
