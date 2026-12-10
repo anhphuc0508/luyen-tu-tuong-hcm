@@ -1,0 +1,160 @@
+ĐÃ ÁP DỤNG SAU KHI NGƯỜI DÙNG ĐỒNG Ý — 10/12/2026
+Đã sửa 38 câu thuộc bộ theo chương: 12 khóa đáp án và các lỗi chữ, lựa chọn trùng hoặc gây nhiều đáp án đúng.
+Giữ nguyên 503 câu, ID, số câu gốc và phân chương. Không sửa bộ Đề tham khảo 126 câu.
+
+12 KHÓA ĐÁP ÁN ĐÃ ĐỔI (theo thứ tự A/B/C/D gốc, trước khi trộn):
+Chương 1 · Câu 92: A → D
+Chương 3 · Câu 6: C → A
+Chương 3 · Câu 8: B → C
+Chương 3 · Câu 33: B → C
+Chương 3 · Câu 145: A → D
+Chương 4 · Câu 18: B → D (đồng thời sửa chữ và yêu cầu chọn phương án đầy đủ nhất)
+Chương 4 · Câu 64: A → B
+Chương 4 · Câu 76: C → A (đồng thời đổi thành điền nguyên văn để loại bỏ sự nhập nhằng)
+Chương 5 · Câu 26: A → D
+Chương 5 · Câu 28: A → D
+Chương 5 · Câu 42: A → C
+Chương 6 · Câu 67: D → A
+
+LÀM RÕ CÁC CÂU CÓ NHIỀU LỰA CHỌN CÙNG ĐÚNG:
+- Chương 3 câu 39, 100 và chương 4 câu 76: yêu cầu nguyên văn “nhân dân lao động làm chủ”, tránh dùng “nhân dân làm chủ” làm một đáp án sai về nội dung chung.
+- Chương 4 câu 57, 88: giữ câu hỏi chọn phát biểu sai, đổi B thành “Đa số phục tùng thiểu số”.
+- Chương 5 câu 4: sửa trích dẫn đầy đủ; phương án C đổi thành Đại hội Mặt trận lần thứ III, D giữ lần thứ II.
+- Chương 5 câu 27: thay lựa chọn D bằng Đoàn Thanh niên Cộng sản Hồ Chí Minh, giữ B là đáp án của câu phủ định.
+- Chương 6 câu 32: hỏi nhận định đầy đủ nhất; sửa phương án nhiễu để không coi việc đảo thứ tự kinh tế/văn hóa là sai.
+- Chương 2 câu 47, 65 và chương 4 câu 51: thay phương án nhiễu bị lặp bằng phát biểu sai rõ ràng.
+
+ĐÃ GIỮ NGUYÊN:
+- Chương 2 câu 39: C, giai đoạn 1913–1917, theo nguồn Bảo tàng Hồ Chí Minh đã nêu trong báo cáo.
+- Chương 5 câu 14: đáp án D người dùng đã sửa.
+Mỗi câu sửa lưu nội dung gốc và lý do/nguồn trong editorialReview của dist/questions.json.
+Các đoạn dưới đây là BÁO CÁO TRƯỚC KHI SỬA được giữ để đối chiếu. Những dòng “chưa sửa”, “đang chấm” và “đề xuất” bên dưới mô tả phiên bản cũ 26eea03, không phải trạng thái hiện tại.
+
+================ BÁO CÁO GỐC TRƯỚC KHI SỬA ================
+
+BÁO CÁO KIỂM TRA 503 CÂU HỎI THEO CHƯƠNG
+Ngày kiểm tra: 10/12/2026. Phiên bản dữ liệu: commit 26eea03.
+Phạm vi: chỉ 503 câu theo chương; không kiểm tra hoặc sửa bộ Đề tham khảo 126 câu.
+CHƯA SỬA dữ liệu câu hỏi, mã web hoặc đáp án; CHƯA DEPLOY thay đổi nào trong đợt kiểm tra này.
+Chương/câu và chữ A/B/C/D trong báo cáo là số và thứ tự gốc trong dist/questions.json, không phải thứ tự sau khi trộn.
+
+CÁCH KIỂM TRA
+- Đọc toàn bộ 564 câu, lựa chọn, nhãn đáp án đúng và lời giải đang hiển thị trong phiên đã đăng nhập do người dùng cung cấp.
+- So sánh theo nội dung lựa chọn, không đối chiếu máy móc chữ A/B/C/D vì nguồn đã trộn thứ tự.
+- Ghép được 475/503 câu với mức khớp cao về câu hỏi và bộ lựa chọn; 28 trường hợp còn lại được kiểm tra thủ công theo nội dung, không kết luận từ kết quả ghép gần đúng.
+- Rà thêm lỗi nội dung, câu phủ định, đáp án trùng và trường hợp nguồn đối chiếu có thể chưa chính xác. Khớp nguồn không đồng nghĩa với bảo đảm tuyệt đối đúng kiến thức.
+- Tất cả 503 bản ghi có ID riêng, đủ nội dung lựa chọn và một khóa đáp án hợp lệ về cấu trúc.
+Nguồn đối chiếu: https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564
+SHA256 dữ liệu đang kiểm tra: fa27bd723ad042ff9cb145ce6587cf024e30b9283a180840d9c159d4b827cc60
+
+1. CHÍN CÂU ĐỀ XUẤT SỬA KHÓA ĐÁP ÁN
+Đây là các khác biệt đã đối chiếu nội dung và lời giải; riêng chương 4 câu 18 cần sửa chữ trong lựa chọn C đồng thời với khóa.
+
+Chương 1 · Câu 92 · ID 92
+Câu hỏi: Theo tư tưởng Hồ Chí Minh, nội dung nào sau đây không thể hiện vai trò của văn hoá?:
+Đang chấm A: Văn hóa là mục tiêu, động lực của sự nghiệp cách mạng
+Đề xuất D: Văn hóa là sự nghiệp của quần chúng nhân dân
+Lý do: Câu hỏi hỏi nội dung KHÔNG thuộc ba vai trò của văn hóa trong bài giảng. D nói về chủ thể của sự nghiệp văn hóa; A đang đánh dấu lại là một vai trò có trong bài giảng.
+Đối chiếu: câu 53 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+Chương 3 · Câu 6 · ID 172
+Câu hỏi: Hồ Chí Minh nói: “Chủ nghĩa xã hội cộng với khoa học sẽ đưa loài người đến ….”. Hãy điền vào chỗ trống để hoàn thiện câu trên.
+Đang chấm C: Tự do
+Đề xuất A: Hạnh phúc vô tận
+Lý do: Hoàn thành câu nói về chủ nghĩa xã hội và khoa học: đích đến là hạnh phúc vô tận, không phải cụm từ đang chọn là tự do.
+Đối chiếu: câu 558 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+Chương 3 · Câu 145 · ID 311
+Câu hỏi: Theo Hồ Chí Minh, nhiệm vụ cơ bản của nước ta khi bước vào thời kỳ quá độ lên CNXH là gì?
+Đang chấm A: Xây dựng cơ sở vật chất của CNXH
+Đề xuất D: Cả 3 phương án
+Lý do: Nhiệm vụ thời kỳ quá độ bao gồm xây dựng cơ sở vật chất, nền kinh tế mới và kết hợp cải tạo với xây dựng. A mới nêu một phần.
+Đối chiếu: câu 515 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+Chương 4 · Câu 18 · ID 332
+Câu hỏi: Một nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ theo Tư tưởng Hồ Chí Minh phải là…
+Đang chấm B: Một nhà nước quản lý đất nước bằng pháp luật và chú trọng đưa pháp luật vào cuộc sống
+Đề xuất D: Cả A, B, C
+Lý do: Phải sửa cả phương án C từ đủ sức, đủ tài thành đủ đức, đủ tài, rồi đổi khóa sang D. Với yêu cầu đầy đủ, A, B và C mới cùng đúng.
+Đối chiếu: câu 272 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+Chương 4 · Câu 64 · ID 378
+Câu hỏi: Một nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ theo Hồ Chí Minh phải là…
+Đang chấm A: Một nhà nước không có tiêu cực, không có đặc quyền, đặc lợi
+Đề xuất B: Một nhà nước hợp hiến
+Lý do: Câu hỏi thuộc yêu cầu về Nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ: đáp án phù hợp ở đây là Nhà nước hợp hiến. A thuộc yêu cầu Nhà nước trong sạch, vững mạnh.
+Đối chiếu: câu 268 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+Chương 5 · Câu 26 · ID 428
+Câu hỏi: Sức mạnh đoàn kết quốc tế theo tư tưởng Hồ Chí Minh, bao gồm:
+Đang chấm A: Sức mạnh liên minh chiến đấu giữa lao động các nước thuộc địa và lao động thuộc địa với vô sản chính quốc
+Đề xuất D: Tất cả các phương án đều đúng
+Lý do: Sức mạnh đoàn kết quốc tế bao gồm cả các thành phần liệt kê ở A, B, C. A đang chỉ nêu một bộ phận.
+Đối chiếu: câu 86 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+Chương 5 · Câu 28 · ID 430
+Câu hỏi: Theo Hồ Chí Minh, đoàn kết quốc tế có vai trò như thế nào đối với thắng lợi của cách mạng?
+Đang chấm A: Là vấn đề có ý nghĩa chiến lược quyết định sự thắng lợi
+Đề xuất D: Quan trọng
+Lý do: Phải phân biệt: đoàn kết dân tộc là nhân tố quyết định; đoàn kết quốc tế là nhân tố quan trọng góp phần vào thắng lợi.
+Đối chiếu: câu 54 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+Chương 5 · Câu 42 · ID 444
+Câu hỏi: Chọn cụm từ điền vào chỗ trống theo tư tưởng Hồ Chí Minh: “Việt Nam muốn làm bạn với …., không gây thù oán với một ai”.
+Đang chấm A: Các nước xã hội chủ nghĩa
+Đề xuất C: Mọi nước dân chủ
+Lý do: Câu điền khuyết về chính sách đối ngoại hướng tới mọi nước dân chủ, không giới hạn trong các nước xã hội chủ nghĩa. Câu 18 cùng chương đã có khóa đúng C.
+Đối chiếu: câu 344 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+Chương 6 · Câu 67 · ID 513
+Câu hỏi: “Phê bình mình cũng như phê bình người phải ráo riết, triệt để, thật thà, không nể nang, không thêm bớt, phải vạch rõ ưu điểm và khuyết điểm. Đồng thời chớ dùng những lời mỉa mai, chua cay, đâm chọc. Phê bình việc làm, chứ không phê bình người”. Câu nói trên của Hồ Chí Minh chỉ cho chúng ta biết điều gì?
+Đang chấm D: A, B và C
+Đề xuất A: Cách thức tự phê bình và phê bình
+Lý do: Đoạn trích chỉ dẫn thái độ và cách tiến hành tự phê bình, phê bình; không trực tiếp nêu cả mục đích lẫn điều kiện đoàn kết như phương án tổng hợp D.
+Đối chiếu: câu 152 trong lượt 564 câu đã đọc; đây là số ở lần chụp hiện tại, có thể thay đổi nếu tạo lượt ngẫu nhiên mới.
+
+2. HAI CÂU NGUỒN CŨNG CÓ VẤN ĐỀ - CẦN CHỐT THEO GIÁO TRÌNH
+Chương 3 · Câu 8 (ID 174) và Câu 33 (ID 199): đang chấm B - kết hợp cải tạo xã hội cũ với xây dựng xã hội mới.
+Câu hỏi yêu cầu biện pháp QUAN TRỌNG NHẤT. Đề xuất C - huy động các nguồn lực sẵn có trong dân.
+Nguồn 564 câu vẫn chấm B, nhưng lời giải chỉ giải thích B là quan điểm xuyên suốt, chưa chứng minh được chữ quan trọng nhất.
+Giáo trình Bộ GD&ĐT bản được Đại học Công nghiệp Vinh chia sẻ, trang PDF 40, xác định biện pháp cơ bản, quyết định, lâu dài là phát huy tài, của, sức của nhân dân để làm lợi cho nhân dân.
+Luận án trên kho Đại học KHXH&NV - ĐHQGHN, trang in 80-81 (trang PDF 84-85), cũng nêu trực tiếp nội dung này là biện pháp quan trọng nhất. Hai câu này nên xử lý theo giáo trình, không chỉ sao khóa nguồn 564.
+https://www.iuv.edu.vn/cms/plugin_upload/download/news/1468/1118/gt-tu-tuong-ho-chi-minh-bo-gddt.pdf#page=40
+https://ussh.vnu.edu.vn/uploads/ussh/dao-tao/2025_12/trinh-quang-dung-la2.pdf#page=84
+
+3. CÂU HỎI/LỰA CHỌN MƠ HỒ, KHÔNG NÊN CHỈ ĐỔI KHÓA
+- Chương 3 câu 39, câu 100 và chương 4 câu 76: có cả hai lựa chọn do nhân dân lao động làm chủ và do nhân dân làm chủ. Câu 100 và câu 76 còn giống hệt nhau nhưng đang chấm A và C khác nhau. Nguồn ưu tiên nhân dân lao động vì bám nguyên văn. Đề hiện tại không yêu cầu trích nguyên văn nên không thể đơn giản coi cách diễn đạt nhân dân làm chủ là sai kiến thức. Nên thống nhất câu hỏi theo nguyên văn, hoặc thay lựa chọn nhiễu để chỉ còn một đáp án phù hợp.
+- Chương 4 câu 57 và câu 88: hỏi phương án SAI nhưng chọn thiểu số phục tùng đa số. Đây là nội dung đúng của tập trung dân chủ. Nếu muốn giữ khóa B, đổi câu hỏi thành nội dung nào không phải TÊN MỘT NGUYÊN TẮC ĐỘC LẬP, hoặc sửa B thành một phát biểu thực sự sai. Nguồn 564 cũng đang có cách hỏi dễ gây hiểu nhầm này.
+- Chương 5 câu 4: C và D giống hệt nhau và cùng chỉ Đại hội Mặt trận Tổ quốc Việt Nam lần II; chọn C cũng đúng nội dung nhưng web chỉ nhận D. Nguồn đã để C là lần III. Đề xuất sửa C sang lần III và giữ khóa D.
+- Chương 5 câu 27: hỏi yếu tố KHÔNG nằm trong Mặt trận. B - Nhà nước xã hội chủ nghĩa và D - Tòa án nhân dân đều không phải thành viên. Nên sửa lựa chọn D thành một tổ chức thành viên rõ ràng, giữ khóa B. Lời giải nguồn cũng thừa nhận D là cơ quan nhà nước.
+- Chương 6 câu 32: A và B cùng yêu cầu phát triển hai lĩnh vực kinh tế và văn hóa, chỉ đảo thứ tự hai từ. Nếu muốn chọn B theo nguyên văn, phải nói rõ yêu cầu chọn câu trích nguyên văn; nếu hỏi đúng về nội dung thì không nên chấm A sai.
+Căn cứ về tập trung dân chủ: https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/noi-dung-tu-tuong-dao-duc/tu-tuong-ho-chi-minh-ve-dang-cong-san-viet-nam-trong-dieu-kien-dang-cam-quyen-24
+
+4. LỖI CHỮ, TÊN TÁC PHẨM VÀ MỐC THỜI GIAN CẦN SỬA
+- Chương 2 câu 28, lựa chọn C: tên tác phẩm bị thiếu cụm luận cương; nên ghi đầy đủ Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa; giữ khóa C.
+- Chương 2 câu 40, lựa chọn B: sửa tên tác phẩm thành Con đường dẫn tôi đến chủ nghĩa Lênin; tên hiện tại đã thêm với và Mác vào tên gốc. Giữ khóa B.
+- Chương 2 câu 54: câu dẫn đang ghép sai vai trò lớp huấn luyện và đơn vị tập hợp, xuất bản. Nên ghi các bài giảng tại lớp huấn luyện cán bộ ở Quảng Châu được Bộ Tuyên truyền của Hội Liên hiệp các dân tộc bị áp bức tập hợp, xuất bản; giữ khóa D.
+- Chương 3 câu 64: câu dẫn đang là câu nào của Hồ Chí Minh khác mà Người đã sử dụng lại. Sửa thành câu nào là của người khác mà Hồ Chí Minh đã sử dụng lại; giữ khóa B.
+- Chương 3 câu 74, lựa chọn B: nên ghi chính xác Chánh cương vắn tắt của Đảng; không gộp thêm Sách lược vào tên tác phẩm chứa câu trích. Giữ khóa B.
+- Chương 3 câu 75, lựa chọn C: Hội nghị Trung ương 8 diễn ra tháng 5/1941, không phải 11/1941. Sửa nội dung C, giữ khóa C.
+- Chương 3 câu 146: câu thơ đang ghi Dân ta phải thuộc sử ta; nguyên văn là Dân ta phải biết sử ta. Không cần đổi khóa chỉ vì sửa câu trích.
+- Chương 4 câu 18, lựa chọn C: đủ sức, đủ tài -> đủ đức, đủ tài; đã gắn với đề xuất đổi khóa ở mục 1.
+- Chương 4 câu 70: thiếu số 20 ở cụm những năm cuối thập kỷ của của thế kỷ XX. Sửa thành những năm cuối thập kỷ 20 của thế kỷ XX; giữ khóa B.
+- Chương 1 câu 24: câu dẫn thiếu động từ sau cụm để; sửa dia thành đỉa trong lựa chọn A. Nên viết lại câu dẫn dùng hình tượng nào để ví chủ nghĩa tư bản; giữ khóa A.
+- Chương 1 câu 36 và 37: còn ký tự rác < trong lựa chọn; câu 37 lựa chọn B có nhiều lỗi dấu và chính tả ở nền tảng tư tưởng, kim chỉ nam.
+- Chương 3 câu 36: lựa chọn B có lỗi chính trị - tỉnh thân, cần sửa thành chính trị - tinh thần; D cần cách chữ Cả A và B.
+- Chương 3 câu 7, lựa chọn B: công ngiệp, phát trển -> công nghiệp, phát triển.
+- Chương 4 câu 33: D cần cách chữ thành Cả A, B, C.
+- Chương 4 câu 81, lựa chọn B: Trường Trinh -> Trường Chinh.
+- Chương 5 câu 35: câu dẫn lặp cụm độc lập đồng minh.
+- Chương 2 câu 47 và 65, chương 4 câu 51: có hai phương án nhiễu giống hệt nhau; không làm sai khóa đúng hiện tại nhưng nên thay để bộ lựa chọn rõ ràng hơn.
+Tên tác phẩm gốc: https://hochiminh.vn/upload/3000001/20251024/f547dd76e38b2c4a3a7efb73d6830f04Giai-doan-1960-1969.pdf#page=122
+Hội nghị Trung ương 8: https://tulieuvankien.dangcongsan.vn/c-mac-angghen-lenin-ho-chi-minh/ho-chi-minh/tieu-su-cuoc-doi-va-su-nghiep/tieu-su-chu-tich-ho-chi-minh-523
+
+5. TRƯỜNG HỢP KHÔNG NÊN ĐỔI THEO NGUỒN 564
+Chương 2 câu 39: dữ liệu hiện tại chấm C - 1913-1917. Nguồn 564 chọn 1914-1917, nhưng Bảo tàng Hồ Chí Minh xác định giai đoạn hoạt động tại Anh là 1913-1917. Giữ C, không coi đây là lỗi của bộ hiện tại.
+https://baotanghochiminh.vn/theo-dau-chan-chu-tich-ho-chi-minh-tai-thu-do-xu-so-suong-mu.htm
+
+GHI CHÚ
+Báo cáo là danh sách đề xuất để người dùng xem TRƯỚC khi sửa. Không khẳng định mọi câu không được liệt kê đều đã được chứng minh đúng tuyệt đối; một phần bộ đề vẫn dựa vào cách phân loại và diễn đạt riêng của bài giảng.
+Không tự xóa, nhập thêm, đổi số câu hay chuyển chương trong đợt kiểm tra này.

@@ -189,6 +189,186 @@
           "duplicateOf": 504
         }
       ]
+    },
+    "lastEditorialReview": {
+      "reviewedAt": "2026-12-10",
+      "questionCount": 503,
+      "correctedQuestionIds": [
+        92,
+        172,
+        311,
+        332,
+        378,
+        428,
+        430,
+        444,
+        513,
+        174,
+        199,
+        205,
+        266,
+        390,
+        371,
+        402,
+        406,
+        429,
+        478,
+        123,
+        135,
+        149,
+        230,
+        240,
+        241,
+        312,
+        384,
+        24,
+        36,
+        37,
+        202,
+        173,
+        347,
+        395,
+        437,
+        142,
+        160,
+        365
+      ],
+      "answerKeyChanges": [
+        {
+          "chapterId": 1,
+          "number": 92,
+          "id": 92,
+          "before": [
+            "A"
+          ],
+          "after": [
+            "D"
+          ]
+        },
+        {
+          "chapterId": 3,
+          "number": 6,
+          "id": 172,
+          "before": [
+            "C"
+          ],
+          "after": [
+            "A"
+          ]
+        },
+        {
+          "chapterId": 3,
+          "number": 145,
+          "id": 311,
+          "before": [
+            "A"
+          ],
+          "after": [
+            "D"
+          ]
+        },
+        {
+          "chapterId": 4,
+          "number": 18,
+          "id": 332,
+          "before": [
+            "B"
+          ],
+          "after": [
+            "D"
+          ]
+        },
+        {
+          "chapterId": 4,
+          "number": 64,
+          "id": 378,
+          "before": [
+            "A"
+          ],
+          "after": [
+            "B"
+          ]
+        },
+        {
+          "chapterId": 5,
+          "number": 26,
+          "id": 428,
+          "before": [
+            "A"
+          ],
+          "after": [
+            "D"
+          ]
+        },
+        {
+          "chapterId": 5,
+          "number": 28,
+          "id": 430,
+          "before": [
+            "A"
+          ],
+          "after": [
+            "D"
+          ]
+        },
+        {
+          "chapterId": 5,
+          "number": 42,
+          "id": 444,
+          "before": [
+            "A"
+          ],
+          "after": [
+            "C"
+          ]
+        },
+        {
+          "chapterId": 6,
+          "number": 67,
+          "id": 513,
+          "before": [
+            "D"
+          ],
+          "after": [
+            "A"
+          ]
+        },
+        {
+          "chapterId": 3,
+          "number": 8,
+          "id": 174,
+          "before": [
+            "B"
+          ],
+          "after": [
+            "C"
+          ]
+        },
+        {
+          "chapterId": 3,
+          "number": 33,
+          "id": 199,
+          "before": [
+            "B"
+          ],
+          "after": [
+            "C"
+          ]
+        },
+        {
+          "chapterId": 4,
+          "number": 76,
+          "id": 390,
+          "before": [
+            "C"
+          ],
+          "after": [
+            "A"
+          ]
+        }
+      ],
+      "scope": "Approved chapter-question corrections; reference bank excluded.",
+      "originalDataSha256": "fa27bd723ad042ff9cb145ce6587cf024e30b9283a180840d9c159d4b827cc60"
     }
   },
   "totalQuestions": 503,
@@ -1236,11 +1416,11 @@
       "id": 24,
       "chapterId": 1,
       "number": 24,
-      "question": "Hồ Chí Minh đã dùng hình tượng nào dưới đây để chủ nghĩa tư bản?:",
+      "question": "Hồ Chí Minh đã dùng hình tượng nào dưới đây để ví chủ nghĩa tư bản?",
       "options": [
         {
           "id": "A",
-          "text": "Con dia có hai vòi"
+          "text": "Con đỉa có hai vòi"
         },
         {
           "id": "B",
@@ -1248,7 +1428,7 @@
         },
         {
           "id": "C",
-          "text": "Con đại bang"
+          "text": "Con đại bàng"
         },
         {
           "id": "D",
@@ -1273,7 +1453,19 @@
       },
       "issues": [],
       "status": "ready",
-      "sourceQuestionId": "367853606"
+      "sourceQuestionId": "367853606",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Bổ sung động từ bị thiếu và sửa lỗi chính tả tên hình tượng.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "Hồ Chí Minh đã dùng hình tượng nào dưới đây để chủ nghĩa tư bản?:",
+          "options.A": "Con dia có hai vòi",
+          "options.C": "Con đại bang"
+        }
+      }
     },
     {
       "id": 25,
@@ -1764,7 +1956,7 @@
         },
         {
           "id": "C",
-          "text": "Trực tiếp chỉ đạo cách mạng XHCN ở Việt Nam giành nhiều thành tựu <"
+          "text": "Trực tiếp chỉ đạo cách mạng XHCN ở Việt Nam giành nhiều thành tựu"
         },
         {
           "id": "D",
@@ -1789,7 +1981,17 @@
       },
       "issues": [],
       "status": "ready",
-      "sourceQuestionId": "367853618"
+      "sourceQuestionId": "367853618",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Bỏ ký tự rác trong lựa chọn.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.C": "Trực tiếp chỉ đạo cách mạng XHCN ở Việt Nam giành nhiều thành tựu <"
+        }
+      }
     },
     {
       "id": 37,
@@ -1799,11 +2001,11 @@
       "options": [
         {
           "id": "A",
-          "text": "Trực tiếp chỉ đạo cách mạng XHCN ở Việt Nam giành nhiều thành tựu <"
+          "text": "Trực tiếp chỉ đạo cách mạng XHCN ở Việt Nam giành nhiều thành tựu"
         },
         {
           "id": "B",
-          "text": "Là nên táng tư tướng và kim chí nam cho cách mạng Việt Nam"
+          "text": "Là nền tảng tư tưởng và kim chỉ nam cho cách mạng Việt Nam"
         },
         {
           "id": "C",
@@ -1832,7 +2034,18 @@
       },
       "issues": [],
       "status": "ready",
-      "sourceQuestionId": "367853619"
+      "sourceQuestionId": "367853619",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Bỏ ký tự rác và khôi phục đúng chính tả nội dung lựa chọn.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.A": "Trực tiếp chỉ đạo cách mạng XHCN ở Việt Nam giành nhiều thành tựu <",
+          "options.B": "Là nên táng tư tướng và kim chí nam cho cách mạng Việt Nam"
+        }
+      }
     },
     {
       "id": 38,
@@ -4222,18 +4435,37 @@
         "endY": 33059.0
       },
       "correctAnswers": [
-        "A"
+        "D"
       ],
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 32964,
-        "sourceSha256": "40165491ea29b3727569e782c0d35441d1925eee4c01ef7957b77d5a124bf4d1"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "A"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 32964,
+          "sourceSha256": "40165491ea29b3727569e782c0d35441d1925eee4c01ef7957b77d5a124bf4d1"
+        }
       },
       "issues": [],
       "status": "ready",
       "sourceNotes": [
         "PDF có ghi chú tại lựa chọn A: “Theo key của LMS thì là A nhưng theo giáo trình thì chỉ có câu D là sai logic câu”. Đáp án A được giữ theo nhãn đỏ “Đáp án đúng” trong bản PDF mới."
-      ]
+      ],
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Chọn nội dung không thuộc ba vai trò của văn hóa trong bài giảng, thay vì chọn một vai trò có trong bài giảng.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "A"
+          ]
+        }
+      }
     },
     {
       "id": 93,
@@ -5487,7 +5719,7 @@
         },
         {
           "id": "C",
-          "text": "Sơ thảo lần thứ nhất về các vấn đề dân tộc và thuộc địa"
+          "text": "Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa"
         },
         {
           "id": "D",
@@ -5510,7 +5742,17 @@
         "y": 9704.0
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Bổ sung đầy đủ tên tác phẩm của Lênin.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.C": "Sơ thảo lần thứ nhất về các vấn đề dân tộc và thuộc địa"
+        }
+      }
     },
     {
       "id": 124,
@@ -5967,7 +6209,7 @@
       "id": 135,
       "chapterId": 2,
       "number": 40,
-      "question": "“Luận cương của V.I. Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao. Tôi vui mừng đến phát khóc lên. Ngồi một minh trong buồng tối mà tôi nói to lên nhhư đang nói trước quần chúng đông đảo: hỡi đồng bào bị đọa đày đau khổ? Đây là cái cần thiết cho chung ta, đây là con đường giải phóng của chúng ta”. Câu nói này của Nguyễn Ái Quốc được trích từ tác phẩm nào?",
+      "question": "“Luận cương của Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao! Tôi vui mừng đến phát khóc lên. Ngồi một mình trong buồng mà tôi nói to lên như đang nói trước quần chúng đông đảo: Hỡi đồng bào bị đọa đày đau khổ! Đây là cái cần thiết cho chúng ta, đây là con đường giải phóng chúng ta!”. Đoạn trích này của Nguyễn Ái Quốc nằm trong tác phẩm nào?",
       "options": [
         {
           "id": "A",
@@ -5975,7 +6217,7 @@
         },
         {
           "id": "B",
-          "text": "Con đường dẫn tôi đến với chủ nghĩa Mác - Lênin"
+          "text": "Con đường dẫn tôi đến chủ nghĩa Lênin"
         },
         {
           "id": "C",
@@ -6002,7 +6244,18 @@
         "y": 13465.0
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Sửa tên tác phẩm và lỗi chữ trong câu trích, giữ nguyên khóa B.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "“Luận cương của V.I. Lênin làm cho tôi rất cảm động, phấn khởi, sáng tỏ, tin tưởng biết bao. Tôi vui mừng đến phát khóc lên. Ngồi một minh trong buồng tối mà tôi nói to lên nhhư đang nói trước quần chúng đông đảo: hỡi đồng bào bị đọa đày đau khổ? Đây là cái cần thiết cho chung ta, đây là con đường giải phóng của chúng ta”. Câu nói này của Nguyễn Ái Quốc được trích từ tác phẩm nào?",
+          "options.B": "Con đường dẫn tôi đến với chủ nghĩa Mác - Lênin"
+        }
+      }
     },
     {
       "id": 136,
@@ -6267,7 +6520,7 @@
         },
         {
           "id": "C",
-          "text": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện thực tế nước ta"
+          "text": "Tư tưởng Hồ Chí Minh là sự sao chép nguyên vẹn chủ nghĩa Mác – Lênin vào điều kiện nước ta"
         },
         {
           "id": "D",
@@ -6290,7 +6543,17 @@
         "y": 15721.0
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Thay một phương án nhiễu bị lặp nguyên văn bằng phát biểu sai rõ ràng; giữ khóa B.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.C": "Tư tưởng Hồ Chí Minh là kết quả của sự vận dụng phát triển sáng tạo chủ nghĩa Mác – Lênin vào điều kiện thực tế nước ta"
+        }
+      }
     },
     {
       "id": 143,
@@ -6542,7 +6805,7 @@
       "id": 149,
       "chapterId": 2,
       "number": 54,
-      "question": "Các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện cán bộ tuyên truyền của hội Liên hiệp các dân tộc bị áp bóc lột tập hợp lại và xuất bản thành tác phẩm gì?",
+      "question": "Các bài giảng của Nguyễn Ái Quốc tại những lớp huấn luyện cán bộ ở Quảng Châu, được Bộ Tuyên truyền của Hội Liên hiệp các dân tộc bị áp bức tập hợp và xuất bản năm 1927, mang tên tác phẩm gì?",
       "options": [
         {
           "id": "A",
@@ -6550,7 +6813,7 @@
         },
         {
           "id": "B",
-          "text": "Bản án chế dộ thực dân Pháp"
+          "text": "Bản án chế độ thực dân Pháp"
         },
         {
           "id": "C",
@@ -6577,7 +6840,18 @@
         "y": 17717.0
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Phân biệt nơi tổ chức lớp huấn luyện với bộ phận tập hợp, xuất bản các bài giảng.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "Các bài giảng của Nguyễn Ái Quốc tại các lớp huấn luyện cán bộ tuyên truyền của hội Liên hiệp các dân tộc bị áp bóc lột tập hợp lại và xuất bản thành tác phẩm gì?",
+          "options.B": "Bản án chế dộ thực dân Pháp"
+        }
+      }
     },
     {
       "id": 150,
@@ -6964,11 +7238,11 @@
         },
         {
           "id": "C",
-          "text": "Nho giáo và Thiên chúa giáo"
+          "text": "Triết học Hy Lạp và La Mã cổ đại"
         },
         {
           "id": "D",
-          "text": "Cả a, b, c đều sai"
+          "text": "Cả ba phương án còn lại đều sai"
         }
       ],
       "sourceFile": "chương 2.pdf",
@@ -6987,7 +7261,18 @@
         "y": 21113.5
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Thay một phương án nhiễu bị lặp bằng hai truyền thống thuộc văn hóa phương Tây; giữ khóa B.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.C": "Nho giáo và Thiên chúa giáo",
+          "options.D": "Cả a, b, c đều sai"
+        }
+      }
     },
     {
       "id": 161,
@@ -7474,7 +7759,7 @@
         }
       ],
       "correctAnswers": [
-        "C"
+        "A"
       ],
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
       "sourcePages": [
@@ -7486,12 +7771,31 @@
       },
       "sourceQuestionId": "367915281",
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 2126,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "C"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 2126,
+          "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Khôi phục đúng phần kết câu nói về chủ nghĩa xã hội và khoa học: hạnh phúc vô tận.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "C"
+          ]
+        }
+      }
     },
     {
       "id": 173,
@@ -7505,7 +7809,7 @@
         },
         {
           "id": "B",
-          "text": "Công ngiệp hóa phải bắt đầu từ xây dựng và phát trển công nghiệp nặng"
+          "text": "Công nghiệp hóa phải bắt đầu từ xây dựng và phát triển công nghiệp nặng"
         },
         {
           "id": "C",
@@ -7534,7 +7838,17 @@
         "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Sửa chính tả, giữ nguyên nội dung phát biểu sai và khóa B.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.B": "Công ngiệp hóa phải bắt đầu từ xây dựng và phát trển công nghiệp nặng"
+        }
+      }
     },
     {
       "id": 174,
@@ -7560,7 +7874,7 @@
         }
       ],
       "correctAnswers": [
-        "B"
+        "C"
       ],
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
       "sourcePages": [
@@ -7572,12 +7886,32 @@
       },
       "sourceQuestionId": "367915283",
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 2909,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "B"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 2909,
+          "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Câu hỏi yêu cầu biện pháp quan trọng nhất: phát huy nguồn lực của nhân dân để làm lợi cho nhân dân; chốt theo giáo trình thay cho khóa B của ngân hàng nguồn.",
+        "sources": [
+          "https://www.iuv.edu.vn/cms/plugin_upload/download/news/1468/1118/gt-tu-tuong-ho-chi-minh-bo-gddt.pdf#page=40",
+          "https://ussh.vnu.edu.vn/uploads/ussh/dao-tao/2025_12/trinh-quang-dung-la2.pdf#page=84"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "B"
+          ]
+        }
+      }
     },
     {
       "id": 175,
@@ -8658,7 +8992,7 @@
         }
       ],
       "correctAnswers": [
-        "B"
+        "C"
       ],
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
       "sourcePages": [
@@ -8670,12 +9004,32 @@
       },
       "sourceQuestionId": "367915308",
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 11559,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "B"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 11559,
+          "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Câu hỏi yêu cầu biện pháp quan trọng nhất: phát huy nguồn lực của nhân dân để làm lợi cho nhân dân; chốt theo giáo trình thay cho khóa B của ngân hàng nguồn.",
+        "sources": [
+          "https://www.iuv.edu.vn/cms/plugin_upload/download/news/1468/1118/gt-tu-tuong-ho-chi-minh-bo-gddt.pdf#page=40",
+          "https://ussh.vnu.edu.vn/uploads/ussh/dao-tao/2025_12/trinh-quang-dung-la2.pdf#page=84"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "B"
+          ]
+        }
+      }
     },
     {
       "id": 201,
@@ -8732,15 +9086,15 @@
         },
         {
           "id": "B",
-          "text": "Tác động vào các động lực chính trị- tỉnh thân"
+          "text": "Tác động vào các động lực chính trị - tinh thần"
         },
         {
           "id": "C",
-          "text": "Có công cụsản xuất hiện đại"
+          "text": "Có công cụ sản xuất hiện đại"
         },
         {
           "id": "D",
-          "text": "CảA vàB"
+          "text": "Cả A và B"
         }
       ],
       "correctAnswers": [
@@ -8761,7 +9115,19 @@
         "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Sửa lỗi chữ và khoảng trắng để nội dung cùng tham chiếu lựa chọn được rõ ràng.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.B": "Tác động vào các động lực chính trị- tỉnh thân",
+          "options.C": "Có công cụsản xuất hiện đại",
+          "options.D": "CảA vàB"
+        }
+      }
     },
     {
       "id": 203,
@@ -8853,7 +9219,7 @@
       "id": 205,
       "chapterId": 3,
       "number": 39,
-      "question": "Theo Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ…",
+      "question": "Trong quan niệm về chủ nghĩa xã hội và chủ nghĩa cộng sản, Hồ Chí Minh khẳng định chế độ chính trị do ai làm chủ? Chọn cụm từ đúng nguyên văn.",
       "options": [
         {
           "id": "A",
@@ -8897,6 +9263,17 @@
         "newCapture": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
         "newCaptureStartY": 13682.0,
         "match": "same Azota question ID, corroborated by readable question/choices when present"
+      },
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Yêu cầu chọn đúng nguyên văn để phân biệt nhân dân lao động với cách diễn đạt khái quát nhân dân.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564",
+          "https://bacho.namsaigon.edu.vn/wp-content/uploads/2023/04/Ky-yeu-hoi-thao-khoa-hoc-ve-chu-tich-ho-chi-minh.pdf#page=110"
+        ],
+        "originalValues": {
+          "question": "Theo Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ…"
+        }
       }
     },
     {
@@ -9943,7 +10320,7 @@
       "id": 230,
       "chapterId": 3,
       "number": 64,
-      "question": "Trong những câu nói dưới đây, câu nào của Hồ Chí Minh khác mà Người đã sử dụng lại?",
+      "question": "Trong những câu nói dưới đây, câu nào là của người khác mà Hồ Chí Minh đã sử dụng lại?",
       "options": [
         {
           "id": "A",
@@ -9987,6 +10364,16 @@
         "newCapture": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
         "newCaptureStartY": 21665.0,
         "match": "same Azota question ID, corroborated by readable question/choices when present"
+      },
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Khôi phục đúng câu hỏi về lời của người khác mà Hồ Chí Minh sử dụng lại.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "Trong những câu nói dưới đây, câu nào của Hồ Chí Minh khác mà Người đã sử dụng lại?"
+        }
       }
     },
     {
@@ -10403,7 +10790,7 @@
         },
         {
           "id": "B",
-          "text": "Chánh cương, sách lược vắn tắt"
+          "text": "Chánh cương vắn tắt của Đảng"
         },
         {
           "id": "C",
@@ -10432,7 +10819,17 @@
         "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Ghi đúng tên văn kiện chứa câu trích; không gộp thêm Sách lược vắn tắt.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.B": "Chánh cương, sách lược vắn tắt"
+        }
+      }
     },
     {
       "id": 241,
@@ -10450,7 +10847,7 @@
         },
         {
           "id": "C",
-          "text": "Hội nghị TW 8 (11/1941)"
+          "text": "Hội nghị TW 8 (5/1941)"
         },
         {
           "id": "D",
@@ -10475,7 +10872,17 @@
         "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Sửa tháng diễn ra Hội nghị Trung ương 8 từ 11/1941 thành 5/1941, giữ nguyên khóa C.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.C": "Hội nghị TW 8 (11/1941)"
+        }
+      }
     },
     {
       "id": 242,
@@ -11537,7 +11944,7 @@
       "id": 266,
       "chapterId": 3,
       "number": 100,
-      "question": "Theo Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ…",
+      "question": "Chọn cách diễn đạt đúng nguyên văn của Hồ Chí Minh về chủ thể làm chủ chế độ xã hội chủ nghĩa và cộng sản chủ nghĩa:",
       "options": [
         {
           "id": "A",
@@ -11574,7 +11981,18 @@
         "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Làm rõ yêu cầu trích nguyên văn khi cả hai cách diễn đạt về nhân dân đều có thể đúng về nội dung.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564",
+          "https://bacho.namsaigon.edu.vn/wp-content/uploads/2023/04/Ky-yeu-hoi-thao-khoa-hoc-ve-chu-tich-ho-chi-minh.pdf#page=110"
+        ],
+        "originalValues": {
+          "question": "Theo Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ…"
+        }
+      }
     },
     {
       "id": 267,
@@ -13357,7 +13775,7 @@
         }
       ],
       "correctAnswers": [
-        "A"
+        "D"
       ],
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-35-24.pdf",
       "sourcePages": [
@@ -13369,18 +13787,38 @@
       },
       "sourceQuestionId": "367915420",
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 50877,
-        "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "A"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 50877,
+          "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Nhiệm vụ thời kỳ quá độ bao gồm đầy đủ các nội dung xây dựng, cải tạo nêu trong A, B, C.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564",
+          "https://www.iuv.edu.vn/cms/plugin_upload/download/news/1468/1118/gt-tu-tuong-ho-chi-minh-bo-gddt.pdf#page=37"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "A"
+          ]
+        }
+      }
     },
     {
       "id": 312,
       "chapterId": 3,
       "number": 146,
-      "question": "“Dân ta phải thuộc sử ta; Cho tường gốc tích nước nhà Việt Nam”. Câu thơ trên của Hồ Chí Minh hàm ý gì?",
+      "question": "“Dân ta phải biết sử ta; Cho tường gốc tích nước nhà Việt Nam”. Câu thơ trên của Hồ Chí Minh hàm ý gì?",
       "options": [
         {
           "id": "A",
@@ -13388,7 +13826,7 @@
         },
         {
           "id": "B",
-          "text": "Khuyên phải dân biết tự hào dân tộc"
+          "text": "Khuyên nhân dân biết tự hào về dân tộc"
         },
         {
           "id": "C",
@@ -13417,7 +13855,18 @@
         "sourceSha256": "156b074d45b5ba70733c3dd8456d3f3484169f21f6382f849659d453af85556c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Sửa câu thơ theo nguyên văn phải biết sử ta và làm rõ câu chữ ở lựa chọn B.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "“Dân ta phải thuộc sử ta; Cho tường gốc tích nước nhà Việt Nam”. Câu thơ trên của Hồ Chí Minh hàm ý gì?",
+          "options.B": "Khuyên phải dân biết tự hào dân tộc"
+        }
+      }
     },
     {
       "id": 313,
@@ -14241,7 +14690,7 @@
       "id": 332,
       "chapterId": 4,
       "number": 18,
-      "question": "Một nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ theo Tư tưởng Hồ Chí Minh phải là…",
+      "question": "Chọn phương án đầy đủ nhất: Theo tư tưởng Hồ Chí Minh, một nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ phải đáp ứng những yêu cầu nào?",
       "options": [
         {
           "id": "A",
@@ -14253,7 +14702,7 @@
         },
         {
           "id": "C",
-          "text": "Một nhà nước có đội ngũ cán bộ, công chức có đủ sức, đủ tài"
+          "text": "Một nhà nước có đội ngũ cán bộ, công chức có đủ đức, đủ tài"
         },
         {
           "id": "D",
@@ -14261,7 +14710,7 @@
         }
       ],
       "correctAnswers": [
-        "B"
+        "D"
       ],
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-36-50.pdf",
       "sourcePages": [
@@ -14273,12 +14722,33 @@
       },
       "sourceQuestionId": "367919297",
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 6577,
-        "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "B"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 6577,
+          "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Chọn đầy đủ ba yêu cầu của Nhà nước pháp quyền; sửa lỗi đủ sức thành đủ đức trong lựa chọn C.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "Một nhà nước pháp quyền có hiệu lực pháp lý mạnh mẽ theo Tư tưởng Hồ Chí Minh phải là…",
+          "options.C": "Một nhà nước có đội ngũ cán bộ, công chức có đủ sức, đủ tài",
+          "correctAnswers": [
+            "B"
+          ]
+        }
+      }
     },
     {
       "id": 333,
@@ -14902,7 +15372,7 @@
         },
         {
           "id": "D",
-          "text": "CảA,B,C"
+          "text": "Cả A, B, C"
         }
       ],
       "correctAnswers": [
@@ -14923,7 +15393,17 @@
         "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Bổ sung khoảng trắng trong lựa chọn tổng hợp.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.D": "CảA,B,C"
+        }
+      }
     },
     {
       "id": 348,
@@ -15673,7 +16153,7 @@
         },
         {
           "id": "C",
-          "text": "Là một bộ phận trong hệ thống tư tưởng của đảng ta"
+          "text": "Là hệ tư tưởng thay thế hoàn toàn chủ nghĩa Mác – Lênin"
         },
         {
           "id": "D",
@@ -15698,7 +16178,17 @@
         "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Thay một lựa chọn nhiễu bị lặp bằng phát biểu sai rõ ràng; giữ khóa D.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.C": "Là một bộ phận trong hệ thống tư tưởng của đảng ta"
+        }
+      }
     },
     {
       "id": 366,
@@ -15928,7 +16418,7 @@
         },
         {
           "id": "B",
-          "text": "Thiểu số phục tùng đa số"
+          "text": "Đa số phục tùng thiểu số"
         },
         {
           "id": "C",
@@ -15957,7 +16447,17 @@
         "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Câu yêu cầu chọn phát biểu sai; thay lựa chọn nhiễu bằng phát biểu thực sự trái nguyên tắc tập trung dân chủ.",
+        "sources": [
+          "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/noi-dung-tu-tuong-dao-duc/tu-tuong-ho-chi-minh-ve-dang-cong-san-viet-nam-trong-dieu-kien-dang-cam-quyen-24"
+        ],
+        "originalValues": {
+          "options.B": "Thiểu số phục tùng đa số"
+        }
+      }
     },
     {
       "id": 372,
@@ -16198,7 +16698,7 @@
         }
       ],
       "correctAnswers": [
-        "A"
+        "B"
       ],
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-36-50.pdf",
       "sourcePages": [
@@ -16210,12 +16710,31 @@
       },
       "sourceQuestionId": "367919343",
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 22620,
-        "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "A"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 22620,
+          "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Nhà nước hợp hiến là yêu cầu pháp lý; phân biệt với yêu cầu Nhà nước trong sạch, vững mạnh.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "A"
+          ]
+        }
+      }
     },
     {
       "id": 379,
@@ -16393,7 +16912,7 @@
       "id": 384,
       "chapterId": 4,
       "number": 70,
-      "question": "Theo Hồ Chí Minh: “Đảng Cộng sản Việt Nam ra đời là sản phẩm của sự kết hợp chủ nghĩa Mác – Lênin, với phong trào công nhân và … ở nước ta vào những năm cuối thập kỷ của của thế kỷ XX”",
+      "question": "Theo Hồ Chí Minh: “Đảng Cộng sản Việt Nam ra đời là sản phẩm của sự kết hợp chủ nghĩa Mác – Lênin với phong trào công nhân và … ở nước ta vào những năm cuối thập kỷ 20 của thế kỷ XX”.",
       "options": [
         {
           "id": "A",
@@ -16430,7 +16949,17 @@
         "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Bổ sung số 20 bị thiếu và bỏ chữ lặp trong mốc thời gian.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "Theo Hồ Chí Minh: “Đảng Cộng sản Việt Nam ra đời là sản phẩm của sự kết hợp chủ nghĩa Mác – Lênin, với phong trào công nhân và … ở nước ta vào những năm cuối thập kỷ của của thế kỷ XX”"
+        }
+      }
     },
     {
       "id": 385,
@@ -16651,7 +17180,7 @@
       "id": 390,
       "chapterId": 4,
       "number": 76,
-      "question": "Theo Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ…",
+      "question": "Điền đúng nguyên văn cụm từ còn thiếu trong nhận định của Hồ Chí Minh: “Chế độ xã hội chủ nghĩa và cộng sản chủ nghĩa là chế độ ...”.",
       "options": [
         {
           "id": "A",
@@ -16671,7 +17200,7 @@
         }
       ],
       "correctAnswers": [
-        "C"
+        "A"
       ],
       "sourceFile": "fullpage_snapshot_azota_vn_2026-11-23-05-36-50.pdf",
       "sourcePages": [
@@ -16683,12 +17212,33 @@
       },
       "sourceQuestionId": "367919355",
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 26336,
-        "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "C"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 26336,
+          "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Chuyển thành câu điền đúng nguyên văn và thống nhất khóa nhân dân lao động làm chủ với các câu cùng nội dung.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564",
+          "https://bacho.namsaigon.edu.vn/wp-content/uploads/2023/04/Ky-yeu-hoi-thao-khoa-hoc-ve-chu-tich-ho-chi-minh.pdf#page=110"
+        ],
+        "originalValues": {
+          "question": "Theo Hồ Chí Minh, chế độ chính trị mà chúng ta xây dựng là chế độ…",
+          "correctAnswers": [
+            "C"
+          ]
+        }
+      }
     },
     {
       "id": 392,
@@ -16831,7 +17381,7 @@
         },
         {
           "id": "B",
-          "text": "Trường Trinh"
+          "text": "Trường Chinh"
         },
         {
           "id": "C",
@@ -16860,7 +17410,17 @@
         "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Sửa đúng tên Trường Chinh trong lựa chọn nhiễu.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.B": "Trường Trinh"
+        }
+      }
     },
     {
       "id": 396,
@@ -17091,7 +17651,7 @@
         },
         {
           "id": "B",
-          "text": "Thiểu số phục tùng đa số"
+          "text": "Đa số phục tùng thiểu số"
         },
         {
           "id": "C",
@@ -17120,7 +17680,17 @@
         "sourceSha256": "bb8e8c5c58196b1c66b1d5ce3795654eee96595261aaca4f17eb326638e0cf7c"
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Câu yêu cầu chọn phát biểu sai; thay lựa chọn nhiễu bằng phát biểu thực sự trái nguyên tắc tập trung dân chủ.",
+        "sources": [
+          "https://hochiminh.vn/tu-tuong-dao-duc-ho-chi-minh/noi-dung-tu-tuong-dao-duc/tu-tuong-ho-chi-minh-ve-dang-cong-san-viet-nam-trong-dieu-kien-dang-cam-quyen-24"
+        ],
+        "originalValues": {
+          "options.B": "Thiểu số phục tùng đa số"
+        }
+      }
     },
     {
       "id": 403,
@@ -17249,7 +17819,7 @@
       "id": 406,
       "chapterId": 5,
       "number": 4,
-      "question": "Chọn phương án đúng nhất: Luận điểm đoàn kết, đoàn kết, “thành công, thành công, đại thành công” của Hồ Chí Minh được trích từ tác phẩm nào?",
+      "question": "Chọn phương án đúng nhất: Luận điểm “Đoàn kết, đoàn kết, đại đoàn kết; Thành công, thành công, đại thành công” của Hồ Chí Minh được trích từ bài nói chuyện nào?",
       "options": [
         {
           "id": "A",
@@ -17261,7 +17831,7 @@
         },
         {
           "id": "C",
-          "text": "Bài nói chuyện tại Đại hội Đại biểu Mặt trận Tổ quốc Việt Nam lần thứ II"
+          "text": "Bài nói chuyện tại Đại hội đại biểu Mặt trận Tổ quốc Việt Nam lần thứ III"
         },
         {
           "id": "D",
@@ -17284,7 +17854,18 @@
         "y": 1915.0
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Loại bỏ hai lựa chọn đúng giống hệt nhau: C thành lần III, D vẫn là lần II; hoàn chỉnh câu dẫn.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "Chọn phương án đúng nhất: Luận điểm đoàn kết, đoàn kết, “thành công, thành công, đại thành công” của Hồ Chí Minh được trích từ tác phẩm nào?",
+          "options.C": "Bài nói chuyện tại Đại hội Đại biểu Mặt trận Tổ quốc Việt Nam lần thứ II"
+        }
+      }
     },
     {
       "id": 407,
@@ -18097,14 +18678,33 @@
         "endY": 9741.5
       },
       "correctAnswers": [
-        "A"
+        "D"
       ],
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 9645.5
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "A"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 9645.5
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Sức mạnh đoàn kết quốc tế bao gồm đầy đủ các thành phần được liệt kê.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "A"
+          ]
+        }
+      }
     },
     {
       "id": 429,
@@ -18126,7 +18726,7 @@
         },
         {
           "id": "D",
-          "text": "Tòa án nhân dân"
+          "text": "Đoàn Thanh niên Cộng sản Hồ Chí Minh"
         }
       ],
       "sourceFile": "chương 5.pdf",
@@ -18145,7 +18745,17 @@
         "y": 9989.5
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Loại bỏ lựa chọn không phải thành viên thứ hai; thay Tòa án nhân dân bằng một tổ chức thành viên của Mặt trận.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "options.D": "Tòa án nhân dân"
+        }
+      }
     },
     {
       "id": 430,
@@ -18179,16 +18789,35 @@
         "endY": 10337.5
       },
       "correctAnswers": [
-        "A"
+        "D"
       ],
       "answerEvidence": {
-        "method": "user_supplied",
-        "y": null,
-        "sourceSha256": "d85c486955a3520afad7eacf8d7ce1a3ddef2a55daba12a00669c5f187c9fecb",
-        "note": "User filled correctAnswers A in dist/questions.json before this import."
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "A"
+        ],
+        "originalEvidence": {
+          "method": "user_supplied",
+          "y": null,
+          "sourceSha256": "d85c486955a3520afad7eacf8d7ce1a3ddef2a55daba12a00669c5f187c9fecb",
+          "note": "User filled correctAnswers A in dist/questions.json before this import."
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Phân biệt vai trò quan trọng của đoàn kết quốc tế với vai trò quyết định của đại đoàn kết dân tộc.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "A"
+          ]
+        }
+      }
     },
     {
       "id": 431,
@@ -18440,7 +19069,7 @@
       "id": 437,
       "chapterId": 5,
       "number": 35,
-      "question": "Mặt trận Việt Nam độc lập đồng minh độc lập đồng minh (Việt Minh) được thành lập vào thời gian nào?",
+      "question": "Mặt trận Việt Nam độc lập đồng minh (Việt Minh) được thành lập vào thời gian nào?",
       "options": [
         {
           "id": "A",
@@ -18475,7 +19104,17 @@
         "y": 12417.5
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Bỏ cụm từ lặp trong tên Mặt trận Việt Minh.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "Mặt trận Việt Nam độc lập đồng minh độc lập đồng minh (Việt Minh) được thành lập vào thời gian nào?"
+        }
+      }
     },
     {
       "id": 438,
@@ -18756,14 +19395,33 @@
         "endY": 14718.0
       },
       "correctAnswers": [
-        "A"
+        "C"
       ],
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 14627.0
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "A"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 14627.0
+        }
       },
       "issues": [],
-      "status": "ready"
+      "status": "ready",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Khôi phục đúng cụm mọi nước dân chủ trong phát biểu về chính sách đối ngoại.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "A"
+          ]
+        }
+      }
     },
     {
       "id": 446,
@@ -20143,11 +20801,11 @@
       "id": 478,
       "chapterId": 6,
       "number": 32,
-      "question": "Chọn luận điểm đúng với tư tưởng Hồ Chí Minh:",
+      "question": "Chọn luận điểm đầy đủ nhất về những lĩnh vực cần phát triển để tiến lên chủ nghĩa xã hội theo tư tưởng Hồ Chí Minh:",
       "options": [
         {
           "id": "A",
-          "text": "Muốn tiến lên chủ nghĩa xã hội thì phải phát triển văn hóa và kinh tế"
+          "text": "Muốn tiến lên chủ nghĩa xã hội thì chỉ cần phát triển văn hóa, không cần phát triển kinh tế"
         },
         {
           "id": "B",
@@ -20180,7 +20838,18 @@
       },
       "issues": [],
       "status": "ready",
-      "sourceQuestionId": "367957580"
+      "sourceQuestionId": "367957580",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Phân biệt theo nội dung đầy đủ thay vì đảo thứ tự hai lĩnh vực kinh tế và văn hóa.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "question": "Chọn luận điểm đúng với tư tưởng Hồ Chí Minh:",
+          "options.A": "Muốn tiến lên chủ nghĩa xã hội thì phải phát triển văn hóa và kinh tế"
+        }
+      }
     },
     {
       "id": 479,
@@ -21461,16 +22130,35 @@
         "endY": 22414.0
       },
       "correctAnswers": [
-        "D"
+        "A"
       ],
       "answerEvidence": {
-        "method": "visible_answer_label",
-        "y": 22320,
-        "sourceSha256": "96741afc2ceb071575532688eb426eed91ce0ba5a65bbd0dc3d415bcdf46e8c1"
+        "method": "editorial_review",
+        "reviewedAt": "2026-12-10",
+        "originalMarkedAnswers": [
+          "D"
+        ],
+        "originalEvidence": {
+          "method": "visible_answer_label",
+          "y": 22320,
+          "sourceSha256": "96741afc2ceb071575532688eb426eed91ce0ba5a65bbd0dc3d415bcdf46e8c1"
+        }
       },
       "issues": [],
       "status": "ready",
-      "sourceQuestionId": "367957615"
+      "sourceQuestionId": "367957615",
+      "editorialReview": {
+        "reviewedAt": "2026-12-10",
+        "reason": "Đoạn trích trình bày cách thức tiến hành tự phê bình và phê bình, không phải toàn bộ ba nội dung của lựa chọn tổng hợp.",
+        "sources": [
+          "https://onthiptit.com/lam-bai/ngau-nhien?mon=tu-tuong-ho-chi-minh&so=564"
+        ],
+        "originalValues": {
+          "correctAnswers": [
+            "D"
+          ]
+        }
+      }
     },
     {
       "id": 514,
