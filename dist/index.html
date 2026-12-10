@@ -4,10 +4,10 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#173d35">
-  <meta name="description" content="Thi thử trắc nghiệm Tư tưởng Hồ Chí Minh với 503 câu hỏi. Ôn theo 6 chương, hiện đáp án khi trả lời sai, thi thử có thời gian và chấm điểm. Không cần đăng nhập.">
+  <meta name="description" content="Trắc nghiệm Tư tưởng Hồ Chí Minh: 503 câu theo 6 chương và đề tham khảo 126 câu có giải thích. Ôn tập, thi thử có thời gian và chấm điểm. Không cần đăng nhập.">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Ôn Tư tưởng · Trắc nghiệm Tư tưởng Hồ Chí Minh">
-  <meta property="og:description" content="503 câu hỏi. Ôn theo 6 chương, hiện đáp án ngay hoặc thi thử có thời gian. Miễn phí, không cần đăng nhập.">
+  <meta property="og:description" content="503 câu theo 6 chương và đề tham khảo 126 câu có giải thích. Ôn tập hoặc thi thử có thời gian. Miễn phí, không cần đăng nhập.">
   <meta property="og:url" content="https://luyentthcm.vercel.app/">
   <meta property="og:image" content="https://luyentthcm.vercel.app/social-card.png">
   <meta property="og:image:width" content="1200">
@@ -17,6 +17,7 @@
   <link rel="icon" href="icon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="styles.css">
   <script defer src="questions.js"></script>
+  <script defer src="reference-questions.js"></script>
   <script defer src="quiz-session.js"></script>
   <script defer src="app.js"></script>
   <script defer src="/_vercel/insights/script.js"></script>
@@ -45,7 +46,7 @@
   </defs></svg>
   <header class="site-header"><div class="header-inner">
     <a class="brand" href="#home" aria-label="Ôn Tư tưởng, trang chủ"><span class="brand-icon"><svg><use href="#i-book"/></svg></span><span>Ôn Tư Tưởng HCM</span></a>
-    <nav aria-label="Điều hướng chính"><a href="#home" data-nav="home">Ôn tập & thi thử</a><button type="button" data-action="guide">Hướng dẫn</button></nav>
+    <nav aria-label="Điều hướng chính"><a href="#home" data-nav="home">Ôn tập & thi thử</a><a href="#reference" data-nav="reference">Đề tham khảo</a><button type="button" data-action="guide">Hướng dẫn</button></nav>
   </div></header>
   <main id="main" tabindex="-1"><div class="loading"><svg><use href="#i-book"/></svg><p>Đang chuẩn bị bộ câu hỏi…</p></div></main>
   <dialog id="dialog"><form method="dialog"><span class="eyebrow" id="dialog-eyebrow">ÔN TƯ TƯỞNG</span><h2 id="dialog-title"></h2><div id="dialog-content"></div><div class="dialog-actions"><button class="btn secondary" value="cancel" id="dialog-cancel">Quay lại</button><button class="btn primary" value="confirm" id="dialog-confirm">Xác nhận</button></div></form></dialog>

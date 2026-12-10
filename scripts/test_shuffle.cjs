@@ -4,6 +4,8 @@ const fs = require('node:fs');
 const path = require('node:path');
 const { shuffle, makeQuestion } = require('../dist/quiz-session.js');
 const bank = JSON.parse(fs.readFileSync(path.join(__dirname, '../dist/questions.json'), 'utf8'));
+const referenceBank = JSON.parse(fs.readFileSync(path.join(__dirname, '../dist/reference-questions.json'), 'utf8'));
+bank.questions.push(...referenceBank.questions);
 const original = JSON.stringify(bank);
 
 // All 24 Fisher-Yates outcomes, including the unchanged ordering.
@@ -17,13 +19,14 @@ for (const values of draws) {
   const specimen = { question: 'Chọn phương án A hoặc B.', options: [
     { id: 'A', text: 'C. Mác' }, { id: 'B', text: 'Đường cách mệnh' },
     { id: 'C', text: 'Nội dung thứ ba' }, { id: 'D', text: 'Cả A và B' }
-  ], correctAnswers: ['A'] };
+  ], correctAnswers: ['A'], explanation: 'Bài học từ C. Mác: chọn phương án A hoặc B.' };
   const order = shuffle(specimen.options, randomFor(values));
   const labels = Object.fromEntries(order.map((o, i) => [o.id, 'ABCD'[i]]));
   const view = makeQuestion(specimen, true, randomFor(values));
   assert.equal(view.options.find(o => o.text === 'C. Mác').id, labels.A);
   assert.equal(view.correctAnswers[0], labels.A);
   assert.equal(view.question, `Chọn phương án ${labels.A} hoặc ${labels.B}.`);
+  assert.equal(view.explanation, `Bài học từ C. Mác: chọn phương án ${labels.A} hoặc ${labels.B}.`);
   assert.equal(view.options.find(o => o.id === labels.D).text, `Cả ${labels.A} và ${labels.B}`);
   positions.add(view.correctAnswers[0]);
 }
@@ -32,12 +35,17 @@ assert.equal(positions.size, 4);
 
 for (const q of bank.questions) {
   assert.strictEqual(makeQuestion(q, false), q);
-  for (const values of draws) {
+  for (const values of q.options.length === 2 ? [[0], [0.5]] : draws) {
     const order = shuffle(q.options, randomFor(values));
     const labels = Object.fromEntries(order.map((o, i) => [o.id, 'ABCD'[i]]));
     const view = makeQuestion(q, true, randomFor(values));
-    assert.deepEqual(view.options.map(o => o.id), ['A', 'B', 'C', 'D']);
+    assert.deepEqual(view.options.map(o => o.id), 'ABCD'.slice(0, q.options.length).split(''));
     assert.deepEqual(view.correctAnswers, q.correctAnswers.map(a => labels[a]));
+    if (q.explanation) {
+      // Source explanations use standalone letters for choices; preserve names like C. Mác.
+      const expected = q.explanation.replace(/\b[ABCD]\b(?!\p{L}|\.\s*\p{L})/gu, letter => labels[letter]);
+      assert.equal(view.explanation, expected, `Question ${q.id}: explanation references`);
+    }
     assert.equal(view.options.length, q.options.length);
     for (const source of q.options) {
       const shown = view.options.find(o => o.id === labels[source.id]);
@@ -54,4 +62,4 @@ for (const q of bank.questions) {
   }
 }
 assert.equal(JSON.stringify(bank), original, 'Source bank must remain unchanged');
-console.log(`PASS: all 24 permutations across ${bank.questions.length} questions; answer keys, references, names and source data preserved`);
+console.log(`PASS: all permutations across ${bank.questions.length} questions (two or four choices); answer keys, references, names and source data preserved`);

@@ -24,6 +24,9 @@
     return {
       ...question,
       question: remapReferences(question.question, labels),
+      ...(question.explanation ? { explanation: question.explanation.replace(
+        /(?<![\p{L}\p{N}])[ABCD](?![\p{L}\p{N}]|\.\s*\p{L})/gu,
+        letter => labels[letter]) } : {}),
       options: order.map((option, index) => ({
         ...option,
         id: letters[index],

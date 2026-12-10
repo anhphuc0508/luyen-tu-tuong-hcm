@@ -13,9 +13,10 @@
   const DATA = window.QUIZ_DATA;
   const allQuestions = DATA.questions;
   const questions = allQuestions.filter(q => q.status === 'ready');
+  const referenceQuestions = (window.REFERENCE_QUIZ_DATA?.questions || []).filter(q => q.status === 'ready');
   const pendingCount = allQuestions.length - questions.length;
   const chapters = DATA.chapters;
-  const byId = new Map(allQuestions.map(q => [q.id, q]));
+  const byId = new Map([...allQuestions, ...referenceQuestions].map(q => [q.id, q]));
   const { shuffle, makeQuestion } = window.QUIZ_SESSION;
   const sessionQuestion = (session, id) => session.sessionQuestions[id];
   $('.skip-link').addEventListener('click', event => { event.preventDefault(); $('#main').focus(); $('#main').scrollIntoView(); });
@@ -33,9 +34,10 @@
   const elapsed = s => Math.max(0, Math.floor(((s.finishedAt || Date.now()) - s.startedAt) / 1000));
   const remaining = s => s.deadline ? Math.max(0, Math.ceil((s.deadline - Date.now()) / 1000)) : null;
   const normalize = s => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/đ/gi, 'd').toLowerCase();
-  const chapterPool = id => id === 'all' ? questions : questions.filter(q => q.chapterId === Number(id));
-  const scopeTitle = id => id === 'all' ? `Tất cả ${chapters.length} chương` : `Chương ${id}`;
-  const sourceLabel = q => `Chương ${q.chapterId} · Câu ${q.number}`;
+  const chapterPool = id => id === 'reference' ? referenceQuestions : id === 'all' ? questions : questions.filter(q => q.chapterId === Number(id));
+  const scopeTitle = id => id === 'reference' ? 'Đề tham khảo' : id === 'all' ? `Tất cả ${chapters.length} chương` : `Chương ${id}`;
+  const sourceLabel = q => q.collection === 'reference' ? `Đề tham khảo · Câu ${q.number}` : `Chương ${q.chapterId} · Câu ${q.number}`;
+  const explanationMarkup = q => q.explanation ? `<section class="question-explanation"><strong>Giải thích</strong><p>${esc(q.explanation)}</p></section>` : '';
   function chapterOptions(selected) {
     return `<option value="all" ${selected === 'all' ? 'selected' : ''}>Tất cả ${chapters.length} chương</option>` + chapters.map(c => `<option value="${c.id}" ${String(selected) === String(c.id) ? 'selected' : ''}>Chương ${c.id}</option>`).join('');
   }
@@ -46,23 +48,27 @@
   function navigate(next) { if (location.hash.slice(1) === next) render(); else location.hash = next; }
   function render() {
     route = location.hash.slice(1) || 'home';
-    if (!['home', 'exam', 'result', 'questions'].includes(route)) route = 'home';
+    if (!['home', 'reference', 'exam', 'result', 'questions'].includes(route)) route = 'home';
     if (route === 'exam' && !exam) route = 'home';
     if (route === 'result' && !result) route = 'home';
+    if (route === 'reference') settings.chapterId = 'reference';
+    else if (route === 'home' && settings.chapterId === 'reference') settings.chapterId = 'all';
     document.body.dataset.page = route;
     document.querySelectorAll('[data-nav]').forEach(link => {
-      const active = link.dataset.nav === route || (link.dataset.nav === 'home' && ['exam', 'result'].includes(route));
+      const section = (route === 'exam' ? exam?.chapterId : result?.chapterId) === 'reference' ? 'reference' : 'home';
+      const active = link.dataset.nav === route || (link.dataset.nav === section && ['exam', 'result'].includes(route));
       link.classList.toggle('active', active);
       if (active) link.setAttribute('aria-current', 'page'); else link.removeAttribute('aria-current');
     });
-    document.title = ({ home: 'Ôn theo chương & thi thử', exam: exam?.mode === 'practice' ? 'Đang ôn tập' : 'Đang làm bài', result: 'Kết quả', questions: `Bộ ${questions.length} câu hỏi` }[route]) + ' · Ôn Tư tưởng';
-    ({ home: renderHome, exam: renderExam, result: renderResult, questions: renderBank }[route])();
+    document.title = ({ home: 'Ôn theo chương & thi thử', reference: 'Đề tham khảo', exam: exam?.mode === 'practice' ? 'Đang ôn tập' : 'Đang làm bài', result: 'Kết quả', questions: `Bộ ${questions.length} câu hỏi` }[route]) + ' · Ôn Tư tưởng';
+    ({ home: renderHome, reference: renderHome, exam: renderExam, result: renderResult, questions: renderBank }[route])();
   }
   function renderHome() {
+    const isReference = route === 'reference';
     const pool = chapterPool(settings.chapterId);
     if (settings.count !== 'all' && settings.count > pool.length) settings.count = 'all';
     const practice = settings.mode === 'practice';
-    $('#main').innerHTML = `<section class="home-main"><div class="home-copy"><span class="eyebrow"><span class="tiny-square"></span>TRẮC NGHIỆM TƯ TƯỞNG HỒ CHÍ MINH</span>
+    $('#main').innerHTML = `<section class="home-main"><div class="home-copy"><span class="eyebrow"><span class="tiny-square"></span>${isReference ? 'ĐỀ THAM KHẢO · TƯ TƯỞNG HỒ CHÍ MINH' : 'TRẮC NGHIỆM TƯ TƯỞNG HỒ CHÍ MINH'}</span>
       <div class="book-scene" aria-hidden="true">
         <div class="scene-ring"><i></i><i></i><i></i></div>
         <div class="book-shadow"></div>
@@ -74,17 +80,17 @@
           <div class="hero-demo-answer"><b>C</b><i></i></div>
           <div class="hero-demo-answer"><b>D</b><i></i></div>
         </div>
-        <div class="study-book"><div class="book-spine"></div><div class="book-cover"><span class="book-series">TỦ SÁCH ÔN TẬP</span><div class="book-star">✦</div><strong>TƯ TƯỞNG<br>HỒ CHÍ MINH</strong><div class="book-rule"></div><span class="book-edition">${questions.length} CÂU HỎI · ${chapters.length} CHƯƠNG</span></div></div>
+        <div class="study-book"><div class="book-spine"></div><div class="book-cover"><span class="book-series">${isReference ? 'ĐỀ THAM KHẢO' : 'TỦ SÁCH ÔN TẬP'}</span><div class="book-star">✦</div><strong>TƯ TƯỞNG<br>HỒ CHÍ MINH</strong><div class="book-rule"></div><span class="book-edition">${isReference ? referenceQuestions.length + ' CÂU HỎI · CÓ GIẢI THÍCH' : questions.length + ' CÂU HỎI · ' + chapters.length + ' CHƯƠNG'}</span></div></div>
         <span class="hero-spark hero-spark--one">✦</span><span class="hero-spark hero-spark--two">✧</span><span class="hero-spark hero-spark--three">✦</span>
       </div>
     </div>
 
       <div class="setup-column">${pendingCount ? `<div class="data-notice"><strong>Bộ mới: ${allQuestions.length} câu · 6 chương</strong><p>${pendingCount} câu đang chờ bổ sung chữ hoặc đáp án. Các câu này vẫn có trong bộ câu hỏi và chưa dùng để chấm điểm.</p><button data-action="pending">Xem các câu cần bổ sung</button> · <a href="can-bo-sung.txt" target="_blank" rel="noopener">Danh sách chi tiết</a></div>` : ''}${exam ? `<div class="resume-notice">${icon('clock')}<span>Bạn có một lượt đang làm chưa kết thúc.</span><button data-action="resume">Làm tiếp</button></div>` : ''}
       <section class="card setup-card">
+      ${isReference ? `<div class="reference-heading"><span class="eyebrow">LUYỆN TẬP THÊM</span><h1>Đề tham khảo</h1><p>${referenceQuestions.length} câu hỏi kèm đáp án và giải thích.</p><a href="https://onthiptit.com/trac-nghiem/tu-tuong-ho-chi-minh-de-mws00wtj1iq" target="_blank" rel="noopener">Nguồn: Ôn thi PTIT ↗</a></div>` : ''}
       <form id="exam-setup">
         <fieldset class="mode-field"><legend>Chế độ</legend><div class="mode-options">${[['practice', 'Ôn tập', 'Hiện đáp án ngay', 'book'], ['exam', 'Thi thử', 'Xem đáp án khi nộp', 'clock']].map(([value, title, desc, ic]) => `<label><input type="radio" name="mode" value="${value}" ${settings.mode === value ? 'checked' : ''}><span>${icon(ic)}<strong>${title}</strong><small>${desc}</small></span></label>`).join('')}</div></fieldset>
-        <label class="field-label" for="chapter-select">Ôn theo chương</label><select id="chapter-select" name="chapter">${chapterOptions(settings.chapterId)}</select>
-        <p class="chapter-description">${esc(scopeTitle(settings.chapterId))} <strong>· ${pool.length} câu</strong></p>
+        ${isReference ? '<input type="hidden" name="chapter" value="reference">' : `<label class="field-label" for="chapter-select">Ôn theo chương</label><select id="chapter-select" name="chapter">${chapterOptions(settings.chapterId)}</select><p class="chapter-description">${esc(scopeTitle(settings.chapterId))} <strong>· ${pool.length} câu</strong></p>`}
         <fieldset class="count-field"><legend>Số câu mỗi lượt</legend><div class="count-options">${[10, 20, 30, 50, 'all'].map(n => `<label class="${n !== 'all' && n > pool.length ? 'unavailable' : ''}"><input type="radio" name="count" value="${n}" ${settings.count === n ? 'checked' : ''} ${n !== 'all' && n > pool.length ? 'disabled' : ''}><span>${n === 'all' ? 'Tất cả' : n}<small>${n === 'all' ? pool.length + ' câu' : 'câu'}</small></span></label>`).join('')}</div></fieldset>
         <label class="field-label" for="exam-duration">Thời gian làm bài</label><select id="exam-duration" name="minutes" ${practice ? 'disabled' : ''}>${[[0, 'Không giới hạn'], [10, '10 phút'], [15, '15 phút'], [20, '20 phút'], [30, '30 phút'], [45, '45 phút'], [60, '60 phút']].map(([v, label]) => `<option value="${v}" ${(practice ? 0 : settings.minutes) === v ? 'selected' : ''}>${label}</option>`).join('')}</select>
         <label class="shuffle-setting"><span class="setting-description">${icon('shuffle')}<span><strong>Trộn thứ tự câu hỏi</strong><small>Bao gồm cả thứ tự đáp án A–D</small></span></span><span class="switch"><input type="checkbox" name="shuffle" ${settings.shuffle ? 'checked' : ''}><span></span></span></label>
@@ -96,7 +102,7 @@
       const form = new FormData($('#exam-setup'));
       settings = { mode: form.get('mode'), chapterId: form.get('chapter'), count: form.get('count') === 'all' ? 'all' : Number(form.get('count')), minutes: Number(form.get('minutes') || 0), shuffle: form.has('shuffle') };
     }
-    $('#chapter-select').addEventListener('change', () => { readForm(); renderHome(); $('#chapter-select').focus(); });
+    $('#chapter-select')?.addEventListener('change', () => { readForm(); renderHome(); $('#chapter-select').focus(); });
     document.querySelectorAll('[name=mode]').forEach(input => input.addEventListener('change', () => {
       readForm(); settings.minutes = settings.mode === 'practice' ? 0 : 20; renderHome();
       document.querySelector(`[name=mode][value="${settings.mode}"]`).focus();
@@ -129,11 +135,11 @@
     const answered = Object.keys(exam.choices).length, timeLeft = remaining(exam);
     const right = correct(q, answer), key = q.correctAnswers[0], keyText = q.options.find(o => o.id === key).text;
     const notes = (q.sourceNotes || []).map(note => `<small class="source-normalization">${esc(note)}</small>`).join('');
-    $('#main').innerHTML = `<div class="exam-heading"><div><span class="eyebrow">${practice ? 'ÔN TẬP THEO CHƯƠNG' : 'BÀI THI TRẮC NGHIỆM'}</span><h1>Tư tưởng Hồ Chí Minh</h1><p>${exam.ids.length} câu hỏi <span>·</span> ${esc(scopeTitle(exam.chapterId))}</p></div><button class="btn secondary" data-action="submit">${practice ? 'Kết thúc ôn tập' : 'Nộp bài'}</button></div>
+    $('#main').innerHTML = `<div class="exam-heading"><div><span class="eyebrow">${practice ? exam.chapterId === 'reference' ? 'ÔN TẬP ĐỀ THAM KHẢO' : 'ÔN TẬP THEO CHƯƠNG' : 'BÀI THI TRẮC NGHIỆM'}</span><h1>Tư tưởng Hồ Chí Minh</h1><p>${exam.ids.length} câu hỏi <span>·</span> ${esc(scopeTitle(exam.chapterId))}</p></div><button class="btn secondary" data-action="submit">${practice ? 'Kết thúc ôn tập' : 'Nộp bài'}</button></div>
       <div class="exam-layout"><section class="card question-card" data-question-id="${q.id}"><div class="question-topline"><span class="question-number">Câu ${exam.index + 1}<small> / ${exam.ids.length}</small></span><button class="flag-button ${exam.flags.includes(q.id) ? 'flagged' : ''}" data-action="flag" aria-pressed="${exam.flags.includes(q.id)}">${icon('flag')}<span>${exam.flags.includes(q.id) ? 'Đã đánh dấu' : 'Đánh dấu xem lại'}</span></button></div><h2 class="question-text" id="question-title">${esc(q.question)}</h2>
       <div class="answers" role="group" aria-labelledby="question-title">${q.options.map(o => `<button class="answer ${answer === o.id ? 'selected' : ''} ${reveal && correct(q, o.id) ? 'is-correct' : ''} ${reveal && answer === o.id && !right ? 'is-incorrect' : ''}" data-action="answer" data-answer="${o.id}" aria-pressed="${answer === o.id}" ${reveal ? 'disabled' : ''}><span class="answer-letter">${o.id}</span><span>${esc(o.text)}</span><span class="answer-radio">${reveal && correct(q, o.id) || !reveal && answer === o.id ? icon('check') : ''}</span></button>`).join('')}</div>
-      ${reveal ? `<section class="answer-feedback ${right ? 'correct' : 'incorrect'}" role="status"><strong>${right ? 'Chính xác!' : 'Chưa chính xác.'}</strong><p>Đáp án đúng: <b>${key}.</b> ${esc(keyText)}</p>${notes}</section>` : ''}
-      <div class="question-bottom"><button class="btn secondary" data-action="previous" ${exam.index === 0 ? 'disabled' : ''}>Câu trước</button><span class="question-caption">${reveal ? 'Đã ghi nhận lần chọn đầu' : answer ? 'Đã chọn đáp án ' + answer : 'Chưa chọn đáp án'}</span>${exam.index < exam.ids.length - 1 ? '<button class="btn primary" data-action="next">Câu tiếp theo</button>' : `<button class="btn primary" data-action="submit">${practice ? 'Xem kết quả ôn tập' : 'Kiểm tra & nộp bài'}</button>`}</div><p class="keyboard-hint">Phím <kbd>1</kbd>–<kbd>4</kbd> chọn A–D <span>·</span> <kbd>←</kbd> <kbd>→</kbd> chuyển câu</p></section>
+      ${reveal ? `<section class="answer-feedback ${right ? 'correct' : 'incorrect'}" role="status"><strong>${right ? 'Chính xác!' : 'Chưa chính xác.'}</strong><p>Đáp án đúng: <b>${key}.</b> ${esc(keyText)}</p>${notes}</section>${explanationMarkup(q)}` : ''}
+      <div class="question-bottom"><button class="btn secondary" data-action="previous" ${exam.index === 0 ? 'disabled' : ''}>Câu trước</button><span class="question-caption">${reveal ? 'Đã ghi nhận lần chọn đầu' : answer ? 'Đã chọn đáp án ' + answer : 'Chưa chọn đáp án'}</span>${exam.index < exam.ids.length - 1 ? '<button class="btn primary" data-action="next">Câu tiếp theo</button>' : `<button class="btn primary" data-action="submit">${practice ? 'Xem kết quả ôn tập' : 'Kiểm tra & nộp bài'}</button>`}</div><p class="keyboard-hint">Phím <kbd>1</kbd>–<kbd>${q.options.length}</kbd> chọn A–${q.options.at(-1).id} <span>·</span> <kbd>←</kbd> <kbd>→</kbd> chuyển câu</p></section>
       <aside class="exam-aside"><section class="card exam-tracker"><div class="timer-label">${icon('clock')}${exam.deadline ? 'Thời gian còn lại' : practice ? 'Thời gian ôn tập' : 'Thời gian làm bài'}</div><strong class="timer ${timeLeft !== null && timeLeft <= 60 ? 'urgent' : ''}" id="timer">${formatTime(timeLeft === null ? elapsed(exam) : timeLeft)}</strong><div class="tracker-progress"><span>Đã trả lời <strong>${answered}/${exam.ids.length}</strong></span><div class="progress-track"><span style="width:${answered / exam.ids.length * 100}%"></span></div></div>
       <div class="question-grid" aria-label="Chuyển đến câu hỏi">${exam.ids.map((id, index) => `<button class="${exam.choices[id] ? 'answered' : ''} ${practice && exam.choices[id] ? (correct(sessionQuestion(exam, id), exam.choices[id]) ? 'correct' : 'incorrect') : ''} ${exam.flags.includes(id) ? 'flagged' : ''} ${index === exam.index ? 'current' : ''}" data-action="jump" data-index="${index}" aria-label="Câu ${index + 1}${exam.choices[id] ? ', đã trả lời' : ''}${exam.flags.includes(id) ? ', đã đánh dấu' : ''}" ${index === exam.index ? 'aria-current="step"' : ''}>${index + 1}</button>`).join('')}</div>
       <div class="grid-legend"><span><i class="legend-box answered"></i>${practice ? 'Đúng' : 'Đã trả lời'}</span>${practice ? '<span><i class="legend-box incorrect"></i>Sai</span>' : ''}<span><i class="legend-box"></i>Chưa trả lời</span><span><i class="legend-box flagged"></i>Đánh dấu</span></div><button class="btn primary full" data-action="submit">${practice ? 'Kết thúc & xem kết quả' : 'Nộp bài thi'}</button></section><p class="aside-note">${icon('info')}<span>${practice ? 'Đáp án hiện sau lần chọn đầu. Ôn lại câu đã trả lời bằng cách chọn số câu.' : exam.deadline ? 'Bài tự nộp khi hết giờ. Đáp án hiện sau khi nộp bài.' : 'Bạn chủ động nộp khi hoàn thành. Đáp án hiện sau khi nộp bài.'}</span></p></aside></div>`;
@@ -185,7 +191,7 @@
   }
   function questionCard(q, index, reveal = false, answer = null, reviewing = false) {
     const ok = correct(q, answer), pending = q.status !== 'ready';
-    return `<article class="card bank-card ${pending ? 'needs-review' : ''}" data-question-id="${q.id}"><div class="bank-meta"><span>${reviewing ? "Câu " + index : sourceLabel(q)}</span>${reviewing ? `<span class="status ${ok ? 'correct' : answer ? 'incorrect' : 'empty'}">${ok ? 'Trả lời đúng' : answer ? 'Trả lời sai' : 'Chưa trả lời'}</span>` : pending ? '<span class="pending-badge">Cần bổ sung</span>' : `<span>Chương ${q.chapterId}</span>`}</div><h3>${esc(q.question || 'Nội dung câu hỏi bị thiếu trong PDF — chờ bổ sung.')}</h3>${pending ? `<div class="pending-details"><strong>Phần cần bổ sung</strong><ul>${q.issues.map(issue => `<li>${esc(issue.message)}</li>`).join('')}</ul><p>Câu này chưa được đưa vào bài luyện hoặc thi có chấm điểm.</p></div>` : ''}<div class="review-options">${q.options.map(o => `<div class="review-option ${reveal && correct(q, o.id) ? 'correct' : ''} ${reviewing && answer === o.id && !ok ? 'incorrect' : ''}"><b>${o.id}</b><span>${esc(o.text || '[Chờ bổ sung nội dung]')}</span>${reveal && correct(q, o.id) ? icon('check') : ''}${reviewing && o.id === answer ? '<small>Bạn chọn</small>' : ''}</div>`).join('')}</div>${reveal ? `<p class="source-note">Đáp án: <strong>${q.correctAnswers.length ? q.correctAnswers.join(', ') : 'Chờ bổ sung'}</strong></p>` : ''}</article>`;
+    return `<article class="card bank-card ${pending ? 'needs-review' : ''}" data-question-id="${q.id}"><div class="bank-meta"><span>${reviewing ? "Câu " + index : sourceLabel(q)}</span>${reviewing ? `<span class="status ${ok ? 'correct' : answer ? 'incorrect' : 'empty'}">${ok ? 'Trả lời đúng' : answer ? 'Trả lời sai' : 'Chưa trả lời'}</span>` : pending ? '<span class="pending-badge">Cần bổ sung</span>' : `<span>Chương ${q.chapterId}</span>`}</div><h3>${esc(q.question || 'Nội dung câu hỏi bị thiếu trong PDF — chờ bổ sung.')}</h3>${pending ? `<div class="pending-details"><strong>Phần cần bổ sung</strong><ul>${q.issues.map(issue => `<li>${esc(issue.message)}</li>`).join('')}</ul><p>Câu này chưa được đưa vào bài luyện hoặc thi có chấm điểm.</p></div>` : ''}<div class="review-options">${q.options.map(o => `<div class="review-option ${reveal && correct(q, o.id) ? 'correct' : ''} ${reviewing && answer === o.id && !ok ? 'incorrect' : ''}"><b>${o.id}</b><span>${esc(o.text || '[Chờ bổ sung nội dung]')}</span>${reveal && correct(q, o.id) ? icon('check') : ''}${reviewing && o.id === answer ? '<small>Bạn chọn</small>' : ''}</div>`).join('')}</div>${reveal ? `<p class="source-note">Đáp án: <strong>${q.correctAnswers.length ? q.correctAnswers.join(', ') : 'Chờ bổ sung'}</strong></p>${explanationMarkup(q)}` : ''}</article>`;
   }
   function pager(page, total, kind) {
     if (total <= 1) return '';
@@ -237,7 +243,7 @@
     else if (action === 'submit') await submitExam();
     else if (action === 'flag' && exam) { const id = exam.ids[exam.index]; exam.flags = exam.flags.includes(id) ? exam.flags.filter(n => n !== id) : [...exam.flags, id]; renderExam(); }
     else if (action === 'resume') navigate('exam');
-    else if (action === 'new') { result = null; submitting = false; navigate('home'); }
+    else if (action === 'new') { const next = result?.chapterId === 'reference' ? 'reference' : 'home'; result = null; submitting = false; navigate(next); }
     else if (action === 'retry') startExam(result.ids, result);
     else if (action === 'bank-next' || action === 'bank-previous') { bankPage += action === 'bank-next' ? 1 : -1; renderBankItems(); $('.bank-toolbar').scrollIntoView({ block: 'start' }); }
     else if (action === 'review-next' || action === 'review-previous') { reviewPage += action === 'review-next' ? 1 : -1; renderReview(); $('.review-heading').scrollIntoView({ block: 'start' }); }

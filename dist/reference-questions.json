@@ -1,0 +1,3663 @@
+{
+  "schemaVersion": "1.0",
+  "title": "Đề tham khảo",
+  "source": {
+    "name": "Ôn thi PTIT",
+    "url": "https://onthiptit.com/trac-nghiem/tu-tuong-ho-chi-minh-de-mws00wtj1iq",
+    "importedAt": "2026-12-10",
+    "method": "Visible review page copied from the signed-in browser; correct choices marked is-ok and Đáp án đúng.",
+    "questionCount": 126,
+    "reviewHtmlSha256": "acfeffd46b7300329675d82d708327f83490d5c2b657e3cce848a594888168d1"
+  },
+  "totalQuestions": 126,
+  "readyQuestions": 126,
+  "pendingQuestions": 0,
+  "questions": [
+    {
+      "id": "reference-1",
+      "collection": "reference",
+      "number": 1,
+      "question": "\"Đảng lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động\" - nhận định trên của Đảng được đưa ra trong Đại hội nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đại hội IV"
+        },
+        {
+          "id": "B",
+          "text": "Đại hội V"
+        },
+        {
+          "id": "C",
+          "text": "Đại hội VI"
+        },
+        {
+          "id": "D",
+          "text": "Đại hội VII"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.1, tr. 7–8): Tại Đại hội đại biểu toàn quốc lần thứ VII (6/1991), Đảng lần đầu tiên khẳng định lấy chủ nghĩa Mác - Lênin và tư tưởng Hồ Chí Minh làm nền tảng tư tưởng và kim chỉ nam cho hành động."
+    },
+    {
+      "id": "reference-2",
+      "collection": "reference",
+      "number": 2,
+      "question": "Nguyễn Tất Thành tham gia cuộc biểu tình chống thuế của nông dân Thừa Thiên vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/1905"
+        },
+        {
+          "id": "B",
+          "text": "5/1906"
+        },
+        {
+          "id": "C",
+          "text": "5/1908"
+        },
+        {
+          "id": "D",
+          "text": "5/1911"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.1, tr. 29): Năm 1908 (tháng 5/1908), Nguyễn Tất Thành tham gia phong trào chống thuế ở Trung Kỳ (Huế, Thừa Thiên), đánh dấu mốc Người tham gia hoạt động cách mạng."
+    },
+    {
+      "id": "reference-3",
+      "collection": "reference",
+      "number": 3,
+      "question": "Nguyễn Tất Thành lấy tên Nguyễn Ái Quốc vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Khi Bác lên tàu từ bến cảng Nhà Rồng."
+        },
+        {
+          "id": "B",
+          "text": "Khi Bác tham gia sáng lập Đảng Cộng sản Pháp năm 1920."
+        },
+        {
+          "id": "C",
+          "text": "Tại Hội nghị Vécxây (Pháp) ngày 18/6/1919."
+        },
+        {
+          "id": "D",
+          "text": "Khi Bác sang Liên Xô làm việc ở Ban Phương Đông."
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.2, tr. 30–31): Năm 1919 (18/6/1919), thay mặt \"Hội những người Việt Nam yêu nước\" tại Pháp, Người ký tên Nguyễn Ái Quốc gửi bản \"Yêu sách của nhân dân An Nam\" tới Hội nghị Vécxây."
+    },
+    {
+      "id": "reference-4",
+      "collection": "reference",
+      "number": 4,
+      "question": "Hồ Chí Minh cải tổ \"Tâm tâm xã\" thành Hội Việt Nam Cách mạng Thanh niên vào năm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1923"
+        },
+        {
+          "id": "B",
+          "text": "1924"
+        },
+        {
+          "id": "C",
+          "text": "1925"
+        },
+        {
+          "id": "D",
+          "text": "1926"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.3, tr. 32): Tháng 6/1925 tại Quảng Châu (Trung Quốc), Nguyễn Ái Quốc sáng lập Hội Việt Nam Cách mạng Thanh niên (cải tổ từ tổ chức Tâm tâm xã), bước chuẩn bị có ý nghĩa quyết định về mặt tổ chức cho sự ra đời của Đảng."
+    },
+    {
+      "id": "reference-5",
+      "collection": "reference",
+      "number": 5,
+      "question": "Nguyễn Ái Quốc bị Tòa án Vinh (Nghệ An) xử vắng mặt và khép vào tội tử hình vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1927"
+        },
+        {
+          "id": "B",
+          "text": "1928"
+        },
+        {
+          "id": "C",
+          "text": "1929"
+        },
+        {
+          "id": "D",
+          "text": "1930"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Theo tiểu sử lịch sử Chủ tịch Hồ Chí Minh: Ngày 10/10/1929, Tòa án Nam triều tỉnh Nghệ An tại Vinh đã mở phiên tòa xét xử vắng mặt và tuyên án tử hình Nguyễn Ái Quốc do hoạt động cách mạng chống thực dân Pháp."
+    },
+    {
+      "id": "reference-6",
+      "collection": "reference",
+      "number": 6,
+      "question": "Theo Hồ Chí Minh, ai \"là người đầu tiên đặt cơ sở cho một thời đại mới, thật sự cách mạng trong các nước thuộc địa\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các Mác"
+        },
+        {
+          "id": "B",
+          "text": "Ph. Ăngghen"
+        },
+        {
+          "id": "C",
+          "text": "V.I. Lênin"
+        },
+        {
+          "id": "D",
+          "text": "J. Xtalin"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.b, tr. 21): Hồ Chí Minh khẳng định V.I. Lênin là người đầu tiên nhấn mạnh tầm quan trọng của việc giải quyết vấn đề dân tộc thuộc địa, mở ra thời đại mới thật sự cách mạng ở các nước thuộc địa."
+    },
+    {
+      "id": "reference-7",
+      "collection": "reference",
+      "number": 7,
+      "question": "Tại Pác Bó, Hồ Chí Minh dịch ra tiếng Việt cuốn sách nào để làm tài liệu huấn luyện cho cán bộ?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tư bản"
+        },
+        {
+          "id": "B",
+          "text": "Lịch sử Đảng Cộng sản Nga"
+        },
+        {
+          "id": "C",
+          "text": "Chiến tranh và hòa bình"
+        },
+        {
+          "id": "D",
+          "text": "Đội du kích bí mật"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Theo tư liệu lịch sử cách mạng Việt Nam (năm 1941 tại Pác Bó, Cao Bằng): Hồ Chí Minh đã dịch cuốn Lịch sử Đảng Cộng sản (b) Liên Xô (Lịch sử Đảng Cộng sản Nga) ra tiếng Việt để làm tài liệu huấn luyện cán bộ."
+    },
+    {
+      "id": "reference-8",
+      "collection": "reference",
+      "number": 8,
+      "question": "Chọn phương án trả lời đúng nhất:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tư tưởng Hồ Chí Minh là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng ta."
+        },
+        {
+          "id": "B",
+          "text": "Chủ nghĩa Mác - Lênin là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng ta."
+        },
+        {
+          "id": "C",
+          "text": "Cùng với chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh là nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng ta."
+        },
+        {
+          "id": "D",
+          "text": "Chủ nghĩa Mác - Ăngghen là nền tảng tư tưởng, kim chỉ nam cho hành động của Đảng ta."
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.1–I.2, tr. 8, 10): Đảng khẳng định cùng với chủ nghĩa Mác - Lênin, tư tưởng Hồ Chí Minh là nền tảng tư tưởng và kim chỉ nam cho hành động của Đảng và cách mạng Việt Nam."
+    },
+    {
+      "id": "reference-9",
+      "collection": "reference",
+      "number": 9,
+      "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của Tôn giáo Giêsu (Kitô giáo) là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đức hy sinh"
+        },
+        {
+          "id": "B",
+          "text": "Lòng cao thượng"
+        },
+        {
+          "id": "C",
+          "text": "Lòng nhân ái cao cả"
+        },
+        {
+          "id": "D",
+          "text": "Tư tưởng kiên trì"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Theo quan điểm của Hồ Chí Minh khi tổng kết tinh hoa văn hóa nhân loại: Học thuyết Khổng Tử có ưu điểm là sự tu dưỡng đạo đức cá nhân, Tôn giáo Giêsu (Kitô giáo) có ưu điểm là lòng nhân ái cao cả."
+    },
+    {
+      "id": "reference-10",
+      "collection": "reference",
+      "number": 10,
+      "question": "Theo Hồ Chí Minh, ưu điểm lớn nhất của chủ nghĩa Mác - Lênin là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bản chất khoa học"
+        },
+        {
+          "id": "B",
+          "text": "Chủ nghĩa nhân đạo"
+        },
+        {
+          "id": "C",
+          "text": "Giải phóng con người"
+        },
+        {
+          "id": "D",
+          "text": "Phương pháp làm việc biện chứng"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Theo nhận định nổi tiếng của Hồ Chí Minh về các học thuyết trên thế giới: Chủ nghĩa Mác - Lênin có ưu điểm lớn nhất là phương pháp làm việc biện chứng."
+    },
+    {
+      "id": "reference-11",
+      "collection": "reference",
+      "number": 11,
+      "question": "Tìm luận điểm không đúng với tư tưởng Hồ Chí Minh:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Công nghiệp hóa là con đường tất yếu phải đi của chúng ta."
+        },
+        {
+          "id": "B",
+          "text": "Công nghiệp hóa phải bắt đầu từ xây dựng và phát triển công nghiệp nặng."
+        },
+        {
+          "id": "C",
+          "text": "Công nghiệp hóa phải trên cơ sở xây dựng, phát triển nền nông nghiệp toàn diện."
+        },
+        {
+          "id": "D",
+          "text": "Công nghiệp hóa phải trên cơ sở phát triển công nghiệp nhẹ, tiểu thủ công nghiệp."
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục II.3.a, tr. 66): Trong cơ cấu kinh tế nông – công nghiệp thời kỳ quá độ, Hồ Chí Minh chủ trương lấy nông nghiệp làm mặt trận hàng đầu, phát triển công nghiệp nhẹ và tiểu thủ công nghiệp làm cơ sở, không bắt đầu ngay từ công nghiệp nặng."
+    },
+    {
+      "id": "reference-12",
+      "collection": "reference",
+      "number": 12,
+      "question": "Theo Hồ Chí Minh, biện pháp nào quan trọng nhất trong xây dựng chủ nghĩa xã hội?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tranh thủ tối đa sự giúp đỡ, viện trợ quốc tế."
+        },
+        {
+          "id": "B",
+          "text": "Huy động các nguồn lực sẵn có trong dân."
+        },
+        {
+          "id": "C",
+          "text": "Kết hợp cải tạo xã hội cũ với xây dựng xã hội mới."
+        },
+        {
+          "id": "D",
+          "text": "Kết hợp xây dựng và bảo vệ Tổ quốc."
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục II.1.c, tr. 57 và mục II.2.b, tr. 62): Động lực quyết định nhất thành công của công cuộc xây dựng chủ nghĩa xã hội là nội lực dân tộc, là nhân dân — thực hiện phương châm \"đem tài dân, sức dân để làm lợi cho dân\" (tức huy động các nguồn lực sẵn có trong dân). (Lưu ý: đáp án gốc ghi D là chưa chính xác, đã hiệu chỉnh sang B)."
+    },
+    {
+      "id": "reference-13",
+      "collection": "reference",
+      "number": 13,
+      "question": "Khẩu hiệu chiến lược: \"Giai cấp vô sản tất cả các nước và các dân tộc bị áp bức đoàn kết lại\" là của tác giả nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các Mác"
+        },
+        {
+          "id": "B",
+          "text": "Ph. Ăngghen"
+        },
+        {
+          "id": "C",
+          "text": "V.I. Lênin"
+        },
+        {
+          "id": "D",
+          "text": "Hồ Chí Minh"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.b, tr. 21): Trong giai đoạn đế quốc chủ nghĩa, V.I. Lênin đã phát triển quan điểm mới về tập hợp lực lượng với khẩu hiệu chiến lược \"Vô sản tất cả các nước và các dân tộc bị áp bức đoàn kết lại\"."
+    },
+    {
+      "id": "reference-14",
+      "collection": "reference",
+      "number": 14,
+      "question": "Chọn câu trả lời đúng nhất theo tư tưởng Hồ Chí Minh về Mặt trận dân tộc thống nhất:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mặt trận dân tộc thống nhất là tổ chức của các đảng phái, các đoàn thể, các nhân sĩ."
+        },
+        {
+          "id": "B",
+          "text": "Mặt trận dân tộc thống nhất là tổ chức của các tầng lớp nhân dân."
+        },
+        {
+          "id": "C",
+          "text": "Mặt trận dân tộc thống nhất là nơi quy tụ mọi tổ chức và cá nhân trong và ngoài nước."
+        },
+        {
+          "id": "D",
+          "text": "Mặt trận dân tộc thống nhất là tổ chức của giai cấp công nhân, nông dân và lao động trí óc."
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục I.4.a, tr. 116): Mặt trận dân tộc thống nhất là nơi quy tụ mọi tổ chức, giai cấp, tầng lớp, tôn giáo, dân tộc và mọi cá nhân người Việt Nam ở trong cũng như ngoài nước cùng hướng về Tổ quốc."
+    },
+    {
+      "id": "reference-15",
+      "collection": "reference",
+      "number": 15,
+      "question": "Hãy hoàn chỉnh luận điểm sau của Hồ Chí Minh: \"Bây giờ học thuyết nhiều, chủ nghĩa nhiều…\" bằng cách lựa chọn phương án đúng:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhưng chủ nghĩa chân chính nhất, cách mạng nhất là chủ nghĩa Lênin."
+        },
+        {
+          "id": "B",
+          "text": "Nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất là chủ nghĩa Lênin."
+        },
+        {
+          "id": "C",
+          "text": "Nhưng chủ nghĩa chắc chắn nhất, cách mạng nhất là chủ nghĩa Lênin."
+        },
+        {
+          "id": "D",
+          "text": "Nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mạng nhất là chủ nghĩa Mác - Lênin."
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.2, tr. 26; Chương III, mục I.2.b, tr. 48; Chương IV, mục I.2.b, tr. 83): Nguyên văn trong tác phẩm \"Đường Kách mệnh\" (1927) của Hồ Chí Minh là \"nhưng chủ nghĩa chân chính nhất, chắc chắn nhất, cách mệnh nhất là chủ nghĩa Lênin\" (không phải \"chủ nghĩa Mác - Lênin\"; đáp án gốc ghi D là sai, đã hiệu chỉnh sang B)."
+    },
+    {
+      "id": "reference-16",
+      "collection": "reference",
+      "number": 16,
+      "question": "Tác phẩm đầu tiên Hồ Chí Minh đề cập đến đạo đức cách mạng là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bản án chế độ thực dân Pháp."
+        },
+        {
+          "id": "B",
+          "text": "Đường Kách mệnh."
+        },
+        {
+          "id": "C",
+          "text": "Thường thức chính trị."
+        },
+        {
+          "id": "D",
+          "text": "Đạo đức cách mạng."
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục II.1, tr. 147–148 và mục II.2.b, tr. 150): Ngay từ tác phẩm \"Đường Kách mệnh\" (1927), Hồ Chí Minh đã nêu 23 điều về tư cách một người cách mạng, đề cập sớm nhất đến đạo đức cách mạng."
+    },
+    {
+      "id": "reference-17",
+      "collection": "reference",
+      "number": 17,
+      "question": "Hồ Chí Minh viết Lời kêu gọi toàn quốc kháng chiến tại đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phố Hàng Ngang, Hà Nội"
+        },
+        {
+          "id": "B",
+          "text": "Phủ Chủ tịch, Hà Nội"
+        },
+        {
+          "id": "C",
+          "text": "Làng Vạn Phúc, Hà Đông"
+        },
+        {
+          "id": "D",
+          "text": "Tân Trào, Tuyên Quang"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Theo lịch sử kháng chiến chống Pháp: Tối 19/12/1946, tại nhà cụ Nguyễn Văn Dương ở làng Vạn Phúc (Hà Đông, nay thuộc Hà Nội), Chủ tịch Hồ Chí Minh đã viết \"Lời kêu gọi toàn quốc kháng chiến\" (trích nội dung trong Bài giảng TTHCM PTIT 2021, Chương III, mục I.1.a, tr. 43 và I.2.c, tr. 50)."
+    },
+    {
+      "id": "reference-18",
+      "collection": "reference",
+      "number": 18,
+      "question": "Điền vào chỗ trống để hoàn chỉnh luận điểm của Hồ Chí Minh: \"Đoàn viên và thanh niên ta nói chung là tốt...\" bằng cách lựa chọn phương án đúng:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảng cần phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội vừa \"hồng\" vừa \"chuyên\"."
+        },
+        {
+          "id": "B",
+          "text": "Mọi việc đều hăng hái xung phong, không ngại khó khăn, có chí tiến thủ. Đảng cần phải chăm lo giáo dục đạo đức cách mạng cho họ."
+        },
+        {
+          "id": "C",
+          "text": "Mọi việc đều hăng hái xung phong, không ngại khó khăn, có chí tiến thủ. Đảng cần phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội vừa \"hồng\" vừa \"chuyên\"."
+        },
+        {
+          "id": "D",
+          "text": "Mọi việc đều hăng hái xung phong, không ngại khó khăn, có chí tiến thủ. Đảng cần phải chăm lo giáo dục đạo đức cách mạng cho họ, đào tạo họ thành những người thừa kế xây dựng chủ nghĩa xã hội."
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục II.1, tr. 149; Chương IV, mục I.2.c, tr. 90): Trích nguyên văn Di chúc (1969) của Chủ tịch Hồ Chí Minh về bồi dưỡng thế hệ cách mạng cho đời sau vừa \"hồng\" vừa \"chuyên\"."
+    },
+    {
+      "id": "reference-19",
+      "collection": "reference",
+      "number": 19,
+      "question": "Hãy hoàn chỉnh luận điểm sau của Hồ Chí Minh: \"Trong lúc này quyền lợi dân tộc giải phóng cao hơn hết thảy...\" bằng cách lựa chọn phương án đúng:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chúng ta phải đoàn kết lại đánh đổ bọn đế quốc cứu giống nòi ra khỏi nước sôi lửa bỏng."
+        },
+        {
+          "id": "B",
+          "text": "Chúng ta phải đoàn kết lại đánh đổ bọn đế quốc và bọn Việt gian bán nước đặng cứu giống nòi."
+        },
+        {
+          "id": "C",
+          "text": "Chúng ta phải đoàn kết lại đánh đổ bọn đế quốc và bọn Việt gian bán nước đặng cứu giống nòi ra khỏi nước sôi lửa bỏng."
+        },
+        {
+          "id": "D",
+          "text": "Chúng ta phải đoàn kết lại đánh đổ bọn thực dân và phong kiến đặng cứu giống nòi ra khỏi nước sôi lửa bỏng."
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.4, tr. 35): Trích Thư \"Kính cáo đồng bào\" (6/1941) của Hồ Chí Minh khẳng định đặt nhiệm vụ giải phóng dân tộc lên trên hết, đoàn kết đánh đổ bọn đế quốc và Việt gian bán nước cứu giống nòi ra khỏi nước sôi lửa bỏng."
+    },
+    {
+      "id": "reference-20",
+      "collection": "reference",
+      "number": 20,
+      "question": "\"Dù phải đốt cháy dãy Trường Sơn cũng phải giành cho được độc lập\" - câu nói đó của Hồ Chí Minh được nêu ra vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/1941"
+        },
+        {
+          "id": "B",
+          "text": "7/1945"
+        },
+        {
+          "id": "C",
+          "text": "9/1945"
+        },
+        {
+          "id": "D",
+          "text": "11/1946"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Theo lịch sử Cách mạng Tháng Tám năm 1945: Cuối tháng 7/1945 tại Lán Nà Nưa (Tân Trào), dù đang ốm nặng, Hồ Chí Minh đã căn dặn đồng chí Võ Nguyên Giáp câu nói bất hủ thể hiện quyết tâm giành độc lập dân tộc."
+    },
+    {
+      "id": "reference-21",
+      "collection": "reference",
+      "number": 21,
+      "question": "Điền từ còn thiếu vào chỗ trống sau: \"Tư tưởng Hồ Chí Minh là tài sản ... vô cùng to lớn và quý giá của Đảng và dân tộc ta\".",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vật chất"
+        },
+        {
+          "id": "B",
+          "text": "Tinh thần"
+        },
+        {
+          "id": "C",
+          "text": "Văn hóa"
+        },
+        {
+          "id": "D",
+          "text": "Lịch sử"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.2, tr. 9): Khái niệm tư tưởng Hồ Chí Minh tại Đại hội XI (2011) khẳng định tư tưởng Hồ Chí Minh \"là tài sản tinh thần vô cùng to lớn và quý giá của Đảng và dân tộc ta\"."
+    },
+    {
+      "id": "reference-22",
+      "collection": "reference",
+      "number": 22,
+      "question": "Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh bao gồm:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giá trị truyền thống tốt đẹp của dân tộc"
+        },
+        {
+          "id": "B",
+          "text": "Tinh hoa văn hóa nhân loại"
+        },
+        {
+          "id": "C",
+          "text": "Chủ nghĩa Mác - Lênin"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.2, tr. 10 và Chương II, mục I.2, tr. 22–27): Cơ sở lý luận hình thành tư tưởng Hồ Chí Minh gồm giá trị truyền thống tốt đẹp của dân tộc, tinh hoa văn hóa nhân loại và chủ nghĩa Mác - Lênin."
+    },
+    {
+      "id": "reference-23",
+      "collection": "reference",
+      "number": 23,
+      "question": "Đại hội nào lần đầu tiên khẳng định: \"Đảng phải đặc biệt coi trọng việc tổ chức học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đại hội XI (2011)"
+        },
+        {
+          "id": "B",
+          "text": "Đại hội II (1951)"
+        },
+        {
+          "id": "C",
+          "text": "Đại hội V (1982)"
+        },
+        {
+          "id": "D",
+          "text": "Đại hội IV (1976)"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.1, tr. 7): Đại hội đại biểu toàn quốc lần thứ V của Đảng (1982) lần đầu nhấn mạnh yêu cầu tổ chức học tập một cách có hệ thống tư tưởng, đạo đức, tác phong của Chủ tịch Hồ Chí Minh trong toàn Đảng."
+    },
+    {
+      "id": "reference-24",
+      "collection": "reference",
+      "number": 24,
+      "question": "Đâu không là nội hàm khái niệm tư tưởng Hồ Chí Minh (trình bày trong Văn kiện Đại hội XI)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nêu lên ý nghĩa của tư tưởng Hồ Chí Minh"
+        },
+        {
+          "id": "B",
+          "text": "Nêu lên cơ sở hình thành tư tưởng Hồ Chí Minh"
+        },
+        {
+          "id": "C",
+          "text": "Nêu rõ bản chất khoa học và cách mạng cũng như nội dung cơ bản của tư tưởng Hồ Chí Minh"
+        },
+        {
+          "id": "D",
+          "text": "Nêu lên quá trình hình thành tư tưởng Hồ Chí Minh"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.2, tr. 9–10): Khái niệm tại Đại hội XI chỉ rõ 3 nội hàm gồm bản chất cách mạng và khoa học, nguồn gốc cơ sở hình thành, và ý nghĩa giá trị của tư tưởng Hồ Chí Minh; không nêu quá trình hình thành."
+    },
+    {
+      "id": "reference-25",
+      "collection": "reference",
+      "number": 25,
+      "question": "Đâu không phải là ý nghĩa học tập môn học Tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây dựng, rèn luyện phương pháp và phong cách công tác"
+        },
+        {
+          "id": "B",
+          "text": "Hiểu rõ hơn về con người Hồ Chí Minh"
+        },
+        {
+          "id": "C",
+          "text": "Góp phần nâng cao năng lực tư duy lý luận"
+        },
+        {
+          "id": "D",
+          "text": "Giáo dục và định hướng thực hành đạo đức cách mạng, củng cố niềm tin khoa học gắn liền với trau dồi tình cảm cách mạng, lòng yêu nước"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục IV, tr. 16–17): Ý nghĩa học tập môn học gồm 3 nội dung chính tương ứng với A, C, D; phương án B không phải một đề mục ý nghĩa độc lập của môn học."
+    },
+    {
+      "id": "reference-26",
+      "collection": "reference",
+      "number": 26,
+      "question": "Khái niệm đúng, đầy đủ, gần nhất về Tư tưởng Hồ Chí Minh được trình bày trong kỳ Đại hội nào của Đảng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đại hội XII"
+        },
+        {
+          "id": "B",
+          "text": "Đại hội XI"
+        },
+        {
+          "id": "C",
+          "text": "Đại hội X"
+        },
+        {
+          "id": "D",
+          "text": "Đại hội IX"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.2, tr. 9): Năm 2011, tại Đại hội đại biểu toàn quốc lần thứ XI, Đảng Cộng sản Việt Nam đã nêu khái niệm hoàn chỉnh và đầy đủ nhất về Tư tưởng Hồ Chí Minh."
+    },
+    {
+      "id": "reference-27",
+      "collection": "reference",
+      "number": 27,
+      "question": "Thực dân Pháp nổ súng xâm lược nước ta vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9/1/1858"
+        },
+        {
+          "id": "B",
+          "text": "9/3/1884"
+        },
+        {
+          "id": "C",
+          "text": "3/9/1884"
+        },
+        {
+          "id": "D",
+          "text": "1/9/1858"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 18): Năm 1858 (chính xác là ngày 1/9/1858 tại bán đảo Sơn Trà, Đà Nẵng), liên quân Pháp – Tây Ban Nha nổ súng mở đầu cuộc xâm lược Việt Nam."
+    },
+    {
+      "id": "reference-28",
+      "collection": "reference",
+      "number": 28,
+      "question": "Hiệp ước nào xác nhận việc nhà Nguyễn đã dâng toàn bộ nước ta cho Pháp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Canh Tân"
+        },
+        {
+          "id": "B",
+          "text": "Pa-tơ-nốt"
+        },
+        {
+          "id": "C",
+          "text": "Nhâm Tuất"
+        },
+        {
+          "id": "D",
+          "text": "Tân Hợi"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 18): Sau Hiệp ước Pa-tơ-nốt (6/6/1884), triều đình nhà Nguyễn đầu hàng hoàn toàn, nước Việt Nam từ quốc gia phong kiến độc lập trở thành nước \"thuộc địa và phong kiến\"."
+    },
+    {
+      "id": "reference-29",
+      "collection": "reference",
+      "number": 29,
+      "question": "Phong trào Đông Kinh Nghĩa Thục do ai lãnh đạo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phan Bội Châu và Phan Châu Trinh"
+        },
+        {
+          "id": "B",
+          "text": "Lương Văn Can và Hoàng Hoa Thám"
+        },
+        {
+          "id": "C",
+          "text": "Lương Văn Can và Nguyễn Quyền"
+        },
+        {
+          "id": "D",
+          "text": "Hoàng Hoa Thám và Nguyễn Quyền"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19): Phong trào Đông Kinh Nghĩa Thục (từ tháng 3 đến tháng 11 năm 1907) do Lương Văn Can và Nguyễn Quyền phát động, lãnh đạo."
+    },
+    {
+      "id": "reference-30",
+      "collection": "reference",
+      "number": 30,
+      "question": "Phong trào Đông Du đưa thanh niên Việt Nam sang nước nào du học?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trung Quốc"
+        },
+        {
+          "id": "B",
+          "text": "Pháp"
+        },
+        {
+          "id": "C",
+          "text": "Nhật Bản"
+        },
+        {
+          "id": "D",
+          "text": "Liên Xô"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19): Phong trào Đông Du (1905–1909) do Phan Bội Châu khởi xướng nhằm đưa thanh niên yêu nước Việt Nam sang Nhật Bản học tập để chuẩn bị lực lượng cứu nước."
+    },
+    {
+      "id": "reference-31",
+      "collection": "reference",
+      "number": 31,
+      "question": "Mặt hàng nào sau đây được thực dân Pháp bán nhiều ở An Nam cuối thế kỷ XIX, đầu thế kỷ XX để đầu độc nhân dân?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Rượu và thuốc phiện"
+        },
+        {
+          "id": "B",
+          "text": "Thuốc phiện"
+        },
+        {
+          "id": "C",
+          "text": "Rượu"
+        },
+        {
+          "id": "D",
+          "text": "Muối"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Theo lịch sử Việt Nam và tố cáo của Hồ Chí Minh trong \"Bản án chế độ thực dân Pháp\", \"Tuyên ngôn Độc lập\": Thực dân Pháp thực hiện chính sách ngu dân và đầu độc nòi giống ta bằng việc độc quyền, cưỡng bức tiêu thụ rượu cồn và thuốc phiện."
+    },
+    {
+      "id": "reference-32",
+      "collection": "reference",
+      "number": 32,
+      "question": "Chính sách chia để trị thuộc về chính sách nào sau đây của thực dân Pháp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Văn hóa"
+        },
+        {
+          "id": "B",
+          "text": "Giáo dục"
+        },
+        {
+          "id": "C",
+          "text": "Chính trị"
+        },
+        {
+          "id": "D",
+          "text": "Kinh tế"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.1.d, tr. 45 và Chương V, mục I.1.b, tr. 109): Về chính trị, thực dân Pháp thi hành thủ đoạn chia để trị, chia nước ta thành 3 kỳ (Bắc Kỳ, Trung Kỳ, Nam Kỳ) với chế độ cai trị khác nhau."
+    },
+    {
+      "id": "reference-33",
+      "collection": "reference",
+      "number": 33,
+      "question": "Dưới chính sách cai trị của thực dân Pháp (cuối thế kỷ XIX, đầu thế kỷ XX), xã hội Việt Nam có mấy giai cấp?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19–20; Chương III, mục I.2.c, tr. 50): Xã hội Việt Nam thuộc địa nửa phong kiến có 5 giai cấp: 2 giai cấp cũ (địa chủ phong kiến, nông dân) và 3 giai cấp mới (công nhân, tư sản, tiểu tư sản)."
+    },
+    {
+      "id": "reference-34",
+      "collection": "reference",
+      "number": 34,
+      "question": "Dưới chính sách cai trị của thực dân Pháp (cuối thế kỷ XIX, đầu thế kỷ XX), xã hội Việt Nam có mấy mâu thuẫn cơ bản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19–20): Xã hội Việt Nam cuối thế kỷ XIX, đầu thế kỷ XX là xã hội thuộc địa và phong kiến với hai mâu thuẫn cơ bản là mâu thuẫn dân tộc (toàn thể dân tộc Việt Nam với thực dân Pháp) và mâu thuẫn giai cấp."
+    },
+    {
+      "id": "reference-35",
+      "collection": "reference",
+      "number": 35,
+      "question": "Phong trào Cần Vương là phong trào yêu nước theo khuynh hướng nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Dân chủ tư sản"
+        },
+        {
+          "id": "B",
+          "text": "Cách mạng vô sản"
+        },
+        {
+          "id": "C",
+          "text": "Cải lương tư sản"
+        },
+        {
+          "id": "D",
+          "text": "Phong kiến"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19): Phong trào Cần Vương (1885–1896) do vua Hàm Nghi và Tôn Thất Thuyết phát động là phong trào yêu nước của các sĩ phu theo ý thức hệ phong kiến, nhằm đánh Pháp khôi phục chế độ phong kiến."
+    },
+    {
+      "id": "reference-36",
+      "collection": "reference",
+      "number": 36,
+      "question": "Việc triều đình nhà Nguyễn ban hành chính sách cấm đạo, đàn áp Kitô giáo là nguyên nhân sâu xa để thực dân Pháp nổ súng xâm lược Việt Nam năm 1858?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đúng"
+        },
+        {
+          "id": "B",
+          "text": "Sai"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Theo lịch sử Việt Nam cận đại: Chính sách cấm đạo của nhà Nguyễn chỉ là cái cớ (duyên cớ trực tiếp) để thực dân Pháp can thiệp; nguyên nhân sâu xa là nhu cầu mở rộng thị trường, vơ vét tài nguyên và tranh giành thuộc địa của chủ nghĩa tư bản Pháp."
+    },
+    {
+      "id": "reference-37",
+      "collection": "reference",
+      "number": 37,
+      "question": "Dưới chính sách khai thác thuộc địa của thực dân Pháp đầu thế kỷ XX, cơ cấu giai cấp ở Việt Nam có sự thay đổi nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xuất hiện 3 giai cấp mới: Tư sản, nông dân, tiểu tư sản"
+        },
+        {
+          "id": "B",
+          "text": "Xuất hiện 3 giai cấp mới: Công nhân, nông dân, địa chủ"
+        },
+        {
+          "id": "C",
+          "text": "Xuất hiện 3 giai cấp mới: Địa chủ, nông dân, tiểu tư sản"
+        },
+        {
+          "id": "D",
+          "text": "Xuất hiện 3 giai cấp mới: Công nhân, tư sản, tiểu tư sản"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 20; Chương III, mục I.2.c, tr. 50): Bên cạnh hai giai cấp cũ là địa chủ và nông dân, chính sách khai thác thuộc địa của Pháp làm xuất hiện 3 giai cấp mới ở Việt Nam là công nhân, tư sản và tiểu tư sản."
+    },
+    {
+      "id": "reference-38",
+      "collection": "reference",
+      "number": 38,
+      "question": "Dưới chính sách khai thác thuộc địa của thực dân Pháp đầu thế kỷ XX, xã hội Việt Nam xuất hiện mâu thuẫn mới và cơ bản nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn thể dân tộc Việt Nam với thực dân Pháp"
+        },
+        {
+          "id": "B",
+          "text": "Địa chủ với nông dân"
+        },
+        {
+          "id": "C",
+          "text": "Tư sản dân tộc với địa chủ phong kiến"
+        },
+        {
+          "id": "D",
+          "text": "Phong kiến với nông dân"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19–20; Chương V, mục I.2.a, tr. 111): Mâu thuẫn mới, cơ bản và bao trùm nhất trong xã hội Việt Nam thuộc địa nửa phong kiến là mâu thuẫn giữa toàn thể dân tộc Việt Nam với thực dân Pháp xâm lược."
+    },
+    {
+      "id": "reference-39",
+      "collection": "reference",
+      "number": 39,
+      "question": "Phong trào Đông Du do ai khởi xướng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hoàng Hoa Thám"
+        },
+        {
+          "id": "B",
+          "text": "Nguyễn Quyền"
+        },
+        {
+          "id": "C",
+          "text": "Phan Bội Châu"
+        },
+        {
+          "id": "D",
+          "text": "Phan Châu Trinh"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19): Sang đầu thế kỷ XX, phong trào yêu nước theo xu hướng dân chủ tư sản tiêu biểu có phong trào Đông Du (1905–1909) do Phan Bội Châu khởi xướng."
+    },
+    {
+      "id": "reference-40",
+      "collection": "reference",
+      "number": 40,
+      "question": "Các cuộc khởi nghĩa vũ trang dưới ngọn cờ \"Cần Vương\" thường do ai lãnh đạo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Các sĩ phu, văn thân"
+        },
+        {
+          "id": "B",
+          "text": "Vua, quan triều đình"
+        },
+        {
+          "id": "C",
+          "text": "Nông dân"
+        },
+        {
+          "id": "D",
+          "text": "Các anh hùng, hảo hán"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19): Các cuộc khởi nghĩa hưởng ứng chiếu Cần Vương (1885–1896) là phong trào của các sĩ phu, văn thân yêu nước theo ý thức hệ phong kiến đứng lên lãnh đạo nhân dân chống Pháp."
+    },
+    {
+      "id": "reference-41",
+      "collection": "reference",
+      "number": 41,
+      "question": "Nguyên nhân sâu xa dẫn đến sự thất bại của các phong trào yêu nước theo khuynh hướng dân chủ tư sản ở Việt Nam đầu thế kỷ XX là gì?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giai cấp tư sản Việt Nam còn non yếu"
+        },
+        {
+          "id": "B",
+          "text": "Các tổ chức và người lãnh đạo chưa có đường lối đúng đắn"
+        },
+        {
+          "id": "C",
+          "text": "Các tổ chức và người lãnh đạo chưa có phương pháp đúng đắn"
+        },
+        {
+          "id": "D",
+          "text": "Do thực dân Pháp rất mạnh"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.a, tr. 19): Các phong trào theo khuynh hướng dân chủ tư sản thất bại do đường lối và phương pháp chưa đúng đắn, trong đó nguyên nhân sâu xa là giai cấp tư sản Việt Nam còn quá non yếu cả về kinh tế và chính trị."
+    },
+    {
+      "id": "reference-42",
+      "collection": "reference",
+      "number": 42,
+      "question": "Đâu không phải là những mâu thuẫn cơ bản trên thế giới khi chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa (thế kỷ XX)?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chủ nghĩa đế quốc với các dân tộc thuộc địa"
+        },
+        {
+          "id": "B",
+          "text": "Giữa các dân tộc thuộc địa với nhau"
+        },
+        {
+          "id": "C",
+          "text": "Tư sản với vô sản"
+        },
+        {
+          "id": "D",
+          "text": "Các nước đế quốc với nhau"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.b, tr. 20–21): Khi chủ nghĩa tư bản chuyển sang giai đoạn đế quốc chủ nghĩa, thế giới tồn tại ba mâu thuẫn cơ bản (tư sản – vô sản, đế quốc – đế quốc, đế quốc – các dân tộc thuộc địa); không có mâu thuẫn cơ bản giữa các dân tộc thuộc địa với nhau."
+    },
+    {
+      "id": "reference-43",
+      "collection": "reference",
+      "number": 43,
+      "question": "Tổ chức Quốc tế Cộng sản ra đời khi nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1917"
+        },
+        {
+          "id": "B",
+          "text": "1921"
+        },
+        {
+          "id": "C",
+          "text": "1919"
+        },
+        {
+          "id": "D",
+          "text": "1920"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.b, tr. 21): Quốc tế Cộng sản (Quốc tế III) ra đời ngày 2/3/1919 tại Mátxcơva, đóng vai trò thúc đẩy truyền bá chủ nghĩa Mác - Lênin và phong trào cộng sản quốc tế."
+    },
+    {
+      "id": "reference-44",
+      "collection": "reference",
+      "number": 44,
+      "question": "Cách mạng Tháng Mười Nga thành công năm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1905"
+        },
+        {
+          "id": "B",
+          "text": "1945"
+        },
+        {
+          "id": "C",
+          "text": "1917"
+        },
+        {
+          "id": "D",
+          "text": "1930"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.1.b, tr. 21): Thắng lợi của Cách mạng Tháng Mười Nga năm 1917 đã mở ra thời đại mới — thời đại quá độ từ chủ nghĩa tư bản lên chủ nghĩa xã hội trên phạm vi toàn thế giới."
+    },
+    {
+      "id": "reference-45",
+      "collection": "reference",
+      "number": 45,
+      "question": "Đâu không phải cơ sở lý luận hình thành tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giá trị truyền thống tốt đẹp của dân tộc Việt Nam"
+        },
+        {
+          "id": "B",
+          "text": "Tinh hoa văn hóa nhân loại"
+        },
+        {
+          "id": "C",
+          "text": "Chủ nghĩa Mác - Lênin"
+        },
+        {
+          "id": "D",
+          "text": "Giá trị truyền thống của dân tộc"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.2, tr. 9–10 và Chương II, mục I.2, tr. 22–27): Hồ Chí Minh chỉ kế thừa có chọn lọc những giá trị truyền thống tốt đẹp của dân tộc (loại bỏ yếu tố lạc hậu), không phải toàn bộ giá trị truyền thống nói chung."
+    },
+    {
+      "id": "reference-46",
+      "collection": "reference",
+      "number": 46,
+      "question": "Trong các tiền đề lý luận, đâu là tiền đề quan trọng nhất, có vai trò quyết định đối với việc hình thành tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tinh hoa văn hóa nhân loại"
+        },
+        {
+          "id": "B",
+          "text": "Chủ nghĩa Mác - Lênin"
+        },
+        {
+          "id": "C",
+          "text": "Giá trị truyền thống tốt đẹp của dân tộc Việt Nam"
+        },
+        {
+          "id": "D",
+          "text": "Cả 3 tiền đề có vai trò ngang nhau"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.2, tr. 26): Chủ nghĩa Mác - Lênin là nguồn gốc lý luận trực tiếp quyết định bản chất cách mạng, khoa học của tư tưởng Hồ Chí Minh."
+    },
+    {
+      "id": "reference-47",
+      "collection": "reference",
+      "number": 47,
+      "question": "Hồ Chí Minh đã kế thừa, phát triển tư tưởng \"từ bi, vị tha, yêu thương con người, khuyến khích làm việc thiện\" từ đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thuyết Tam dân của Tôn Trung Sơn"
+        },
+        {
+          "id": "B",
+          "text": "Lão giáo"
+        },
+        {
+          "id": "C",
+          "text": "Nho giáo"
+        },
+        {
+          "id": "D",
+          "text": "Phật giáo"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.2.b, tr. 23–24): Hồ Chí Minh kế thừa các yếu tố tích cực của Phật giáo như tư tưởng vị tha, từ bi, bác ái, cứu khổ cứu nạn, xây dựng nếp sống đạo đức và chăm lo làm điều thiện."
+    },
+    {
+      "id": "reference-48",
+      "collection": "reference",
+      "number": 48,
+      "question": "Hồ Chí Minh kế thừa và đổi mới tư tưởng dùng nhân trị, đức trị để quản lý xã hội. Tư tưởng này kế thừa từ đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hồi giáo"
+        },
+        {
+          "id": "B",
+          "text": "Nho giáo"
+        },
+        {
+          "id": "C",
+          "text": "Lão giáo"
+        },
+        {
+          "id": "D",
+          "text": "Phật giáo"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.2.b, tr. 23): Hồ Chí Minh tiếp thu có chọn lọc yếu tố tích cực của Nho giáo như triết lý hành động, nhập thế, đề cao văn hóa, lễ giáo và tư tưởng nhân trị, đức trị để quản lý xã hội."
+    },
+    {
+      "id": "reference-49",
+      "collection": "reference",
+      "number": 49,
+      "question": "Ai là người sáng lập ra Đạo giáo?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mặc Tử"
+        },
+        {
+          "id": "B",
+          "text": "Khổng Tử"
+        },
+        {
+          "id": "C",
+          "text": "Hàn Phi Tử"
+        },
+        {
+          "id": "D",
+          "text": "Lão Tử"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.2.b, tr. 24): Lão Tử (cùng đại biểu Trang Tử) là người sáng lập Đạo giáo với tư tưởng sống hòa hợp với tự nhiên, không tư tâm, vị kỷ."
+    },
+    {
+      "id": "reference-50",
+      "collection": "reference",
+      "number": 50,
+      "question": "Một trong những ảnh hưởng của Phật giáo đến tư tưởng Hồ Chí Minh là đề cao quyền ... của con người và chân lý.",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tư hữu"
+        },
+        {
+          "id": "B",
+          "text": "Bình đẳng"
+        },
+        {
+          "id": "C",
+          "text": "Thống trị"
+        },
+        {
+          "id": "D",
+          "text": "Đặc quyền"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.2.b, tr. 24): Một trong những giá trị tích cực của Phật giáo ảnh hưởng đến Hồ Chí Minh là tinh thần bình đẳng, dân chủ chất phác, chống lại mọi phân biệt đẳng cấp."
+    },
+    {
+      "id": "reference-51",
+      "collection": "reference",
+      "number": 51,
+      "question": "Đâu không phải phẩm chất cơ bản thuộc nhân tố chủ quan của Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có năng lực tổ chức, biến tư tưởng, đường lối thành hiện thực"
+        },
+        {
+          "id": "B",
+          "text": "Có tinh thần dân tộc sâu sắc"
+        },
+        {
+          "id": "C",
+          "text": "Có lý tưởng cao cả, hoài bão lớn"
+        },
+        {
+          "id": "D",
+          "text": "Có ý chí, nghị lực to lớn"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.3, tr. 27–28): Nhân tố chủ quan của Hồ Chí Minh nhấn mạnh lý tưởng cao cả, hoài bão lớn, ý chí nghị lực to lớn, tư duy độc lập sáng tạo và năng lực tổ chức hiện thực hóa đường lối; không nêu riêng mục 'có tinh thần dân tộc sâu sắc'."
+    },
+    {
+      "id": "reference-52",
+      "collection": "reference",
+      "number": 52,
+      "question": "Trước khi trở thành Chủ tịch nước, Hồ Chí Minh đã sống, học tập và hoạt động ở bao nhiêu nước trên thế giới?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Gần 25 nước"
+        },
+        {
+          "id": "B",
+          "text": "Hơn 30 nước"
+        },
+        {
+          "id": "C",
+          "text": "Gần 30 nước"
+        },
+        {
+          "id": "D",
+          "text": "Gần 20 nước"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.3.b, tr. 27–28): Trước khi về nước trực tiếp lãnh đạo cách mạng Việt Nam, Hồ Chí Minh đã sống, học tập và hoạt động khoảng 30 năm ở gần 30 nước trên thế giới."
+    },
+    {
+      "id": "reference-53",
+      "collection": "reference",
+      "number": 53,
+      "question": "Quá trình hình thành và phát triển tư tưởng Hồ Chí Minh được chia thành mấy giai đoạn?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II, tr. 28–38): Quá trình hình thành và phát triển tư tưởng Hồ Chí Minh gồm 5 thời kỳ: trước 1911; 1911–1920; 1920–1930; 1930–1941; 1941–1969."
+    },
+    {
+      "id": "reference-54",
+      "collection": "reference",
+      "number": 54,
+      "question": "Thời kỳ hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới là thời kỳ nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trước năm 1945"
+        },
+        {
+          "id": "B",
+          "text": "Trước năm 1930"
+        },
+        {
+          "id": "C",
+          "text": "Trước năm 1911"
+        },
+        {
+          "id": "D",
+          "text": "Trước năm 1890"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.1, tr. 28): Thời kỳ trước năm 1911 là thời kỳ Hồ Chí Minh hình thành tư tưởng yêu nước và chí hướng tìm đường cứu nước mới."
+    },
+    {
+      "id": "reference-55",
+      "collection": "reference",
+      "number": 55,
+      "question": "Nguyễn Tất Thành (Hồ Chí Minh) ra đi tìm đường cứu nước vào ngày/tháng/năm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "9-2-1911"
+        },
+        {
+          "id": "B",
+          "text": "2-9-1911"
+        },
+        {
+          "id": "C",
+          "text": "5-6-1911"
+        },
+        {
+          "id": "D",
+          "text": "6-5-1911"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.1, tr. 30): Ngày 5/6/1911, Nguyễn Tất Thành từ bến cảng Nhà Rồng ra đi tìm con đường cứu nước, giải phóng dân tộc."
+    },
+    {
+      "id": "reference-56",
+      "collection": "reference",
+      "number": 56,
+      "question": "Thời kỳ nào hình thành tư tưởng cứu nước, giải phóng dân tộc Việt Nam theo con đường cách mạng vô sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1930–1945"
+        },
+        {
+          "id": "B",
+          "text": "1911–1920"
+        },
+        {
+          "id": "C",
+          "text": "1930–1941"
+        },
+        {
+          "id": "D",
+          "text": "1920–1930"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.2, tr. 30): Thời kỳ từ giữa năm 1911 đến cuối năm 1920 là thời kỳ hình thành tư tưởng cứu nước, giải phóng dân tộc theo con đường cách mạng vô sản."
+    },
+    {
+      "id": "reference-57",
+      "collection": "reference",
+      "number": 57,
+      "question": "Khoảng thời gian nào đánh dấu thời kỳ hình thành những nội dung cơ bản về tư tưởng cách mạng Việt Nam trong quá trình hình thành và phát triển tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1911–1920"
+        },
+        {
+          "id": "B",
+          "text": "1920–1930"
+        },
+        {
+          "id": "C",
+          "text": "1930–1941"
+        },
+        {
+          "id": "D",
+          "text": "Trước năm 1911"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.3, tr. 31): Thời kỳ từ cuối năm 1920 đến đầu năm 1930 là thời kỳ hình thành những nội dung tư tưởng cơ bản về cách mạng Việt Nam, cụ thể hóa trong Cương lĩnh chính trị đầu tiên của Đảng."
+    },
+    {
+      "id": "reference-58",
+      "collection": "reference",
+      "number": 58,
+      "question": "Sau khi nghiên cứu \"Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa\", Nguyễn Ái Quốc đã tìm thấy con đường cách mạng gì cho dân tộc Việt Nam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cách mạng vô sản"
+        },
+        {
+          "id": "B",
+          "text": "Cách mạng dân tộc"
+        },
+        {
+          "id": "C",
+          "text": "Cách mạng dân chủ"
+        },
+        {
+          "id": "D",
+          "text": "Cách mạng tư sản"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.2, tr. 31 và Chương III, mục I.2.a, tr. 47): Tháng 7/1920, sau khi đọc Sơ thảo luận cương của V.I. Lênin, Nguyễn Ái Quốc đã tìm thấy con đường cứu nước mới là con đường cách mạng vô sản."
+    },
+    {
+      "id": "reference-59",
+      "collection": "reference",
+      "number": 59,
+      "question": "Tác phẩm nào sau đây của Nguyễn Ái Quốc được xem là sự chuẩn bị mọi mặt về chính trị, tư tưởng, tổ chức cho sự ra đời của Đảng Cộng sản Việt Nam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vi hành"
+        },
+        {
+          "id": "B",
+          "text": "Đường Kách mệnh"
+        },
+        {
+          "id": "C",
+          "text": "Truyện ngắn \"Con rồng tre\""
+        },
+        {
+          "id": "D",
+          "text": "Bản án chế độ thực dân Pháp"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.3, tr. 32–33): Tác phẩm \"Đường Kách mệnh\" (1927) tập hợp các bài giảng huấn luyện cán bộ tại Quảng Châu, chuẩn bị trực tiếp về chính trị, tư tưởng và tổ chức cho sự ra đời của Đảng Cộng sản Việt Nam."
+    },
+    {
+      "id": "reference-60",
+      "collection": "reference",
+      "number": 60,
+      "question": "Để chuẩn bị thành lập Đảng, vào năm 1925, Nguyễn Ái Quốc đã thành lập tổ chức nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Hội Tâm tâm xã"
+        },
+        {
+          "id": "B",
+          "text": "Hội Việt Nam Cách mạng Thanh niên"
+        },
+        {
+          "id": "C",
+          "text": "Việt Nam Quốc dân Đảng"
+        },
+        {
+          "id": "D",
+          "text": "Hội Cứu quốc"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.3, tr. 32): Tháng 6/1925, Nguyễn Ái Quốc sáng lập Hội Việt Nam Cách mạng Thanh niên — bước chuẩn bị quyết định về mặt tổ chức cho sự ra đời của Đảng Cộng sản Việt Nam."
+    },
+    {
+      "id": "reference-61",
+      "collection": "reference",
+      "number": 61,
+      "question": "Theo quan điểm của Hồ Chí Minh, cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường cách mạng nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cách mạng tư sản"
+        },
+        {
+          "id": "B",
+          "text": "Cách mạng cam"
+        },
+        {
+          "id": "C",
+          "text": "Cách mạng dân chủ"
+        },
+        {
+          "id": "D",
+          "text": "Cách mạng vô sản"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2.a, tr. 46–47): Hồ Chí Minh khẳng định cách mạng giải phóng dân tộc muốn thắng lợi phải đi theo con đường cách mạng vô sản."
+    },
+    {
+      "id": "reference-62",
+      "collection": "reference",
+      "number": 62,
+      "question": "Ai là người sáng lập ra Đảng Cộng sản Việt Nam? Chọn câu trả lời \"đúng nhất\".",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nguyễn Sinh Cung"
+        },
+        {
+          "id": "B",
+          "text": "Nguyễn Ái Quốc"
+        },
+        {
+          "id": "C",
+          "text": "Nguyễn Tất Thành"
+        },
+        {
+          "id": "D",
+          "text": "Hồ Chí Minh"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương I, mục I.1, tr. 6 và Chương II, mục II.3, tr. 33–34): Vào đầu năm 1930, Người hoạt động với tên gọi Nguyễn Ái Quốc, chủ trì Hội nghị hợp nhất các tổ chức cộng sản và sáng lập Đảng Cộng sản Việt Nam."
+    },
+    {
+      "id": "reference-63",
+      "collection": "reference",
+      "number": 63,
+      "question": "Nguyễn Ái Quốc đã sáng lập tờ báo Le Paria (Người cùng khổ) bằng tiếng Pháp vào năm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1923"
+        },
+        {
+          "id": "B",
+          "text": "1924"
+        },
+        {
+          "id": "C",
+          "text": "1922"
+        },
+        {
+          "id": "D",
+          "text": "1921"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.3, tr. 31): Nguyễn Ái Quốc cùng các chiến sĩ cách mạng thuộc địa thành lập Hội Liên hiệp thuộc địa và xuất bản báo Le Paria (Người cùng khổ); số đầu tiên của báo ra mắt ngày 1/4/1922."
+    },
+    {
+      "id": "reference-64",
+      "collection": "reference",
+      "number": 64,
+      "question": "Nguyễn Ái Quốc đã gia nhập Đảng Xã hội Pháp vào năm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1917"
+        },
+        {
+          "id": "B",
+          "text": "1919"
+        },
+        {
+          "id": "C",
+          "text": "1920"
+        },
+        {
+          "id": "D",
+          "text": "1921"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.2, tr. 30): Năm 1919, Nguyễn Ái Quốc gia nhập Đảng Xã hội Pháp vì theo Người đây là tổ chức theo đuổi lý tưởng tự do, bình đẳng, bác ái và bênh vực giai cấp công nhân."
+    },
+    {
+      "id": "reference-65",
+      "collection": "reference",
+      "number": 65,
+      "question": "Nguyễn Ái Quốc đã thay mặt những người Việt Nam yêu nước ở Pháp gửi bản Yêu sách của nhân dân An Nam tới Hội nghị Vécxây vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "18-6-1918"
+        },
+        {
+          "id": "B",
+          "text": "16-8-1918"
+        },
+        {
+          "id": "C",
+          "text": "18-6-1919"
+        },
+        {
+          "id": "D",
+          "text": "16-8-1919"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.2, tr. 30–31 và Chương III, mục I.1.a, tr. 42): Năm 1919 (ngày 18/6/1919), Nguyễn Ái Quốc gửi bản Yêu sách gồm 8 điểm của nhân dân An Nam tới Hội nghị Vécxây."
+    },
+    {
+      "id": "reference-66",
+      "collection": "reference",
+      "number": 66,
+      "question": "Hồ Chí Minh đã tìm thấy bản \"Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa\" của Lênin khi nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "7/1919"
+        },
+        {
+          "id": "B",
+          "text": "7/1920"
+        },
+        {
+          "id": "C",
+          "text": "12/1920"
+        },
+        {
+          "id": "D",
+          "text": "12/1919"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục I.2, tr. 26 và mục II.2, tr. 31): Tháng 7/1920, Nguyễn Ái Quốc được đọc bản \"Sơ thảo lần thứ nhất những luận cương về vấn đề dân tộc và vấn đề thuộc địa\" của V.I. Lênin."
+    },
+    {
+      "id": "reference-67",
+      "collection": "reference",
+      "number": 67,
+      "question": "Sự kiện nào được xem là bước ngoặt quan trọng trong cuộc đời Hồ Chí Minh, bước ngoặt chủ nghĩa yêu nước kết hợp chặt chẽ với lập trường cách mạng vô sản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trở thành người cộng sản Việt Nam đầu tiên"
+        },
+        {
+          "id": "B",
+          "text": "Bỏ phiếu tán thành Quốc tế Cộng sản"
+        },
+        {
+          "id": "C",
+          "text": "Tham gia sáng lập Đảng Cộng sản Pháp"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.2, tr. 31): Tháng 12/1920 tại Đại hội Tua, Nguyễn Ái Quốc bỏ phiếu tán thành Quốc tế III, tham gia sáng lập Đảng Cộng sản Pháp và trở thành người cộng sản Việt Nam đầu tiên, đánh dấu bước ngoặt chuyển sang chủ nghĩa cộng sản."
+    },
+    {
+      "id": "reference-68",
+      "collection": "reference",
+      "number": 68,
+      "question": "\"Xin đồng chí giúp đỡ tôi, thay đổi tình cảnh đau buồn này... Đừng để tôi sống quá lâu trong tình trạng không hoạt động và giống như sống ở bên cạnh, ở bên ngoài Đảng\". Những dòng này được Hồ Chí Minh viết ở đâu?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bài viết trên báo Le Paria năm 1919"
+        },
+        {
+          "id": "B",
+          "text": "Thư gửi Quốc tế Cộng sản cuối năm 1929"
+        },
+        {
+          "id": "C",
+          "text": "Thư gửi Quốc tế Cộng sản năm 1938"
+        },
+        {
+          "id": "D",
+          "text": "Thư gửi Đại hội II Quốc tế Cộng sản năm 1920"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.4, tr. 34): Ngày 6/6/1938, Hồ Chí Minh viết thư gửi một lãnh đạo Quốc tế Cộng sản đề nghị cho phép về nước hoạt động với đoạn văn trích dẫn trên."
+    },
+    {
+      "id": "reference-69",
+      "collection": "reference",
+      "number": 69,
+      "question": "Sau thời gian dài tìm đường cứu nước, Hồ Chí Minh trở về nước trực tiếp lãnh đạo cách mạng vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "5/1941"
+        },
+        {
+          "id": "B",
+          "text": "1/1941"
+        },
+        {
+          "id": "C",
+          "text": "11/1940"
+        },
+        {
+          "id": "D",
+          "text": "11/1939"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.4–5, tr. 34–36): Đầu năm 1941 (lịch sử là ngày 28/1/1941, tức mùng 2 Tết Tân Tỵ), Hồ Chí Minh vượt biên giới về Pác Bó (Cao Bằng) trực tiếp lãnh đạo cách mạng Việt Nam."
+    },
+    {
+      "id": "reference-70",
+      "collection": "reference",
+      "number": 70,
+      "question": "Ngày 19/5/1941, Hồ Chí Minh sáng lập ra tổ chức nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Mặt trận Việt Minh"
+        },
+        {
+          "id": "B",
+          "text": "Đội Việt Nam Tuyên truyền Giải phóng quân"
+        },
+        {
+          "id": "C",
+          "text": "Mặt trận Liên Việt"
+        },
+        {
+          "id": "D",
+          "text": "Hội Cứu quốc quân"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.4–5, tr. 35–36; Chương V, mục I.4.a, tr. 117): Theo Nghị quyết Hội nghị Trung ương 8 (5/1941), ngày 19/5/1941 Hồ Chí Minh sáng lập Mặt trận Việt Minh (Việt Nam Độc lập Đồng minh)."
+    },
+    {
+      "id": "reference-71",
+      "collection": "reference",
+      "number": 71,
+      "question": "\"Tất cả các dân tộc trên thế giới đều sinh ra bình đẳng, dân tộc nào cũng có quyền sống, quyền sung sướng và quyền tự do\". Hồ Chí Minh đã thể hiện quan điểm này trong văn bản nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Luận cương Tháng 10"
+        },
+        {
+          "id": "B",
+          "text": "Lời kêu gọi toàn quốc kháng chiến"
+        },
+        {
+          "id": "C",
+          "text": "Cương lĩnh chính trị tháng 2"
+        },
+        {
+          "id": "D",
+          "text": "Tuyên ngôn Độc lập"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương II, mục II.5, tr. 36 và Chương III, mục I.1.a, tr. 43): Câu nói trên được trích từ bản \"Tuyên ngôn Độc lập\" ngày 2/9/1945 do Hồ Chí Minh soạn thảo và đọc tại Quảng trường Ba Đình."
+    },
+    {
+      "id": "reference-72",
+      "collection": "reference",
+      "number": 72,
+      "question": "Khẩu hiệu \"Không có gì quý hơn độc lập, tự do\" được Hồ Chí Minh nêu ra vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "16/7/1965"
+        },
+        {
+          "id": "B",
+          "text": "14/7/1966"
+        },
+        {
+          "id": "C",
+          "text": "16/7/1966"
+        },
+        {
+          "id": "D",
+          "text": "17/7/1966"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.1.a, tr. 43): Khi đế quốc Mỹ leo thang bắn phá miền Bắc, ngày 17/7/1966, Chủ tịch Hồ Chí Minh ra Lời kêu gọi chống Mỹ cứu nước nêu chân lý bất hủ \"Không có gì quý hơn độc lập, tự do\"."
+    },
+    {
+      "id": "reference-73",
+      "collection": "reference",
+      "number": 73,
+      "question": "Tư tưởng Hồ Chí Minh về vấn đề độc lập dân tộc có mấy nội dung cơ bản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "3"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "5"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.1, tr. 42–46): Tư tưởng Hồ Chí Minh về vấn đề độc lập dân tộc gồm 4 nội dung cơ bản (quyền thiêng liêng bất khả xâm phạm; gắn liền tự do, cơm no áo ấm, hạnh phúc của nhân dân; độc lập thật sự, hoàn toàn, triệt để; gắn liền thống nhất và toàn vẹn lãnh thổ)."
+    },
+    {
+      "id": "reference-74",
+      "collection": "reference",
+      "number": 74,
+      "question": "Theo quan điểm Hồ Chí Minh, độc lập dân tộc phải gắn liền với thống nhất và ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Toàn vẹn lãnh thổ"
+        },
+        {
+          "id": "B",
+          "text": "Tự do"
+        },
+        {
+          "id": "C",
+          "text": "Giàu mạnh"
+        },
+        {
+          "id": "D",
+          "text": "Hạnh phúc"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.1.d, tr. 45): Nội dung thứ tư về vấn đề độc lập dân tộc khẳng định độc lập dân tộc phải gắn liền với thống nhất và toàn vẹn lãnh thổ."
+    },
+    {
+      "id": "reference-75",
+      "collection": "reference",
+      "number": 75,
+      "question": "Theo Hồ Chí Minh, độc lập dân tộc phải gắn liền với tự do, cơm no, áo ấm và hạnh phúc của ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giai cấp tư sản"
+        },
+        {
+          "id": "B",
+          "text": "Đội ngũ trí thức"
+        },
+        {
+          "id": "C",
+          "text": "Nhân dân"
+        },
+        {
+          "id": "D",
+          "text": "Các tổ chức chính trị"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.1.b, tr. 43–44): Hồ Chí Minh khẳng định độc lập dân tộc phải gắn liền với tự do, cơm no, áo ấm và hạnh phúc của nhân dân."
+    },
+    {
+      "id": "reference-76",
+      "collection": "reference",
+      "number": 76,
+      "question": "Quốc gia nào đầu tiên công nhận Việt Nam là một quốc gia tự do?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trung Quốc"
+        },
+        {
+          "id": "B",
+          "text": "Pháp"
+        },
+        {
+          "id": "C",
+          "text": "Nga"
+        },
+        {
+          "id": "D",
+          "text": "Cuba"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.1.c, tr. 45): Trong Hiệp định Sơ bộ ngày 6/3/1946, \"Chính phủ Pháp công nhận nước Việt Nam Dân chủ Cộng hòa là một quốc gia tự do có Chính phủ của mình, nghị viện của mình, quân đội của mình, tài chính của mình\"."
+    },
+    {
+      "id": "reference-77",
+      "collection": "reference",
+      "number": 77,
+      "question": "Thuyết Tam dân của Tôn Trung Sơn ảnh hưởng đến tư tưởng nào sau đây của Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Độc lập dân tộc phải gắn liền với tự do, cơm no, áo ấm và hạnh phúc của nhân dân"
+        },
+        {
+          "id": "B",
+          "text": "Độc lập, tự do là quyền thiêng liêng, bất khả xâm phạm của tất cả các dân tộc"
+        },
+        {
+          "id": "C",
+          "text": "Độc lập dân tộc phải là nền độc lập thật sự, hoàn toàn và triệt để"
+        },
+        {
+          "id": "D",
+          "text": "Độc lập dân tộc gắn liền với thống nhất và toàn vẹn lãnh thổ"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.1.b, tr. 43 và Chương II, mục I.2.b, tr. 25): Hồ Chí Minh đánh giá cao thuyết Tam dân của Tôn Trung Sơn (dân tộc độc lập, dân quyền tự do, dân sinh hạnh phúc) và phát triển thành tư tưởng độc lập dân tộc gắn liền tự do, cơm no, áo ấm và hạnh phúc của nhân dân."
+    },
+    {
+      "id": "reference-78",
+      "collection": "reference",
+      "number": 78,
+      "question": "Hồ Chí Minh đã khẳng định: \"Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường ...\".",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cách mạng tư sản"
+        },
+        {
+          "id": "B",
+          "text": "Cải cách ôn hòa"
+        },
+        {
+          "id": "C",
+          "text": "Cách mạng phong kiến"
+        },
+        {
+          "id": "D",
+          "text": "Cách mạng vô sản"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2.a, tr. 47): Hồ Chí Minh khẳng định nguyên văn \"Muốn cứu nước và giải phóng dân tộc không có con đường nào khác con đường cách mạng vô sản\"."
+    },
+    {
+      "id": "reference-79",
+      "collection": "reference",
+      "number": 79,
+      "question": "Điền từ còn thiếu trong câu nói sau của Hồ Chí Minh: \"Trong cuộc đấu tranh gian khổ chống kẻ thù giai cấp và kẻ thù dân tộc, cần dùng bạo lực cách mạng chống lại bạo lực ..., giành lấy chính quyền và bảo vệ chính quyền\".",
+      "options": [
+        {
+          "id": "A",
+          "text": "Quân sự"
+        },
+        {
+          "id": "B",
+          "text": "Phản cách mạng"
+        },
+        {
+          "id": "C",
+          "text": "Chính trị"
+        },
+        {
+          "id": "D",
+          "text": "Đế quốc"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2.e, tr. 53): Hồ Chí Minh chỉ rõ \"cần dùng bạo lực cách mạng chống lại bạo lực phản cách mạng, giành lấy chính quyền và bảo vệ chính quyền\"."
+    },
+    {
+      "id": "reference-80",
+      "collection": "reference",
+      "number": 80,
+      "question": "Tư tưởng Hồ Chí Minh về cách mạng giải phóng dân tộc có mấy nội dung cơ bản?",
+      "options": [
+        {
+          "id": "A",
+          "text": "3"
+        },
+        {
+          "id": "B",
+          "text": "4"
+        },
+        {
+          "id": "C",
+          "text": "5"
+        },
+        {
+          "id": "D",
+          "text": "6"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2, tr. 46–53): Tư tưởng Hồ Chí Minh về cách mạng giải phóng dân tộc gồm 5 luận điểm cơ bản (đi theo con đường CMVS; do Đảng Cộng sản lãnh đạo; dựa trên lực lượng đại đoàn kết toàn dân lấy liên minh công - nông làm nền tảng; chủ động, sáng tạo, có khả năng thắng lợi trước CMVS ở chính quốc; tiến hành bằng phương pháp bạo lực cách mạng)."
+    },
+    {
+      "id": "reference-81",
+      "collection": "reference",
+      "number": 81,
+      "question": "Ai là người đã viết: \"Bạo lực là bà đỡ cho một xã hội cũ đang thai nghén một xã hội mới\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "C. Mác"
+        },
+        {
+          "id": "B",
+          "text": "Ph. Ăngghen"
+        },
+        {
+          "id": "C",
+          "text": "V.I. Lênin"
+        },
+        {
+          "id": "D",
+          "text": "Hồ Chí Minh"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2.e, tr. 52): Khi bàn về tính tất yếu của bạo lực cách mạng, Các Mác đã khẳng định \"Bạo lực là bà đỡ của một chế độ xã hội cũ đang thai nghén một chế độ mới\"."
+    },
+    {
+      "id": "reference-82",
+      "collection": "reference",
+      "number": 82,
+      "question": "Hồ Chí Minh đã vạch rõ: \"Chế độ thực dân, tự bản thân nó, đã là một hành vi ... của kẻ mạnh đối với kẻ yếu rồi\".",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xâm lược"
+        },
+        {
+          "id": "B",
+          "text": "Bóc lột"
+        },
+        {
+          "id": "C",
+          "text": "Bạo lực"
+        },
+        {
+          "id": "D",
+          "text": "Cưỡng bức"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2.e, tr. 53): Hồ Chí Minh chỉ rõ \"Chế độ thực dân, tự bản thân nó, đã là một hành động [hành vi] bạo lực của kẻ mạnh với kẻ yếu rồi\"."
+    },
+    {
+      "id": "reference-83",
+      "collection": "reference",
+      "number": 83,
+      "question": "Theo Hồ Chí Minh, bạo lực cách mạng có mấy hình thức đấu tranh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "4"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2.e, tr. 53): Bạo lực cách mạng bao gồm hai hình thức đấu tranh cơ bản là đấu tranh chính trị và đấu tranh vũ trang, kết hợp chặt chẽ giữa hai hình thức đó."
+    },
+    {
+      "id": "reference-84",
+      "collection": "reference",
+      "number": 84,
+      "question": "Hồ Chí Minh có nhận định: \"Trước hết phải có đảng cách mệnh, để trong thì vận động và tổ chức dân chúng, ngoài thì liên lạc với dân tộc bị áp bức và vô sản giai cấp mọi nơi. Đảng có vững, cách mạng mới thành công, cũng như người cầm lái có vững thuyền mới chạy\". Nhận định này khẳng định nội dung nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Vai trò của giai cấp vô sản"
+        },
+        {
+          "id": "B",
+          "text": "Vai trò của cách mạng"
+        },
+        {
+          "id": "C",
+          "text": "Vai trò của quần chúng nhân dân"
+        },
+        {
+          "id": "D",
+          "text": "Vai trò lãnh đạo của Đảng Cộng sản"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.1, tr. 77): Đoạn trích từ \"Đường Kách mệnh\" khẳng định tính tất yếu và vai trò lãnh đạo quyết định của Đảng Cộng sản đối với thắng lợi của cách mạng."
+    },
+    {
+      "id": "reference-85",
+      "collection": "reference",
+      "number": 85,
+      "question": "Đối với Việt Nam, theo tư tưởng Hồ Chí Minh, sự ra đời của Đảng Cộng sản Việt Nam là kết quả của sự kết hợp những yếu tố nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phong trào công nhân"
+        },
+        {
+          "id": "B",
+          "text": "Phong trào yêu nước"
+        },
+        {
+          "id": "C",
+          "text": "Chủ nghĩa Mác - Lênin"
+        },
+        {
+          "id": "D",
+          "text": "Cả 3 đáp án trên"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.1, tr. 78): Theo Hồ Chí Minh, Đảng Cộng sản Việt Nam ra đời là kết quả của sự kết hợp giữa chủ nghĩa Mác - Lênin với phong trào công nhân và phong trào yêu nước."
+    },
+    {
+      "id": "reference-86",
+      "collection": "reference",
+      "number": 86,
+      "question": "Theo tư tưởng Hồ Chí Minh, nội dung nào sau đây là vai trò của Đảng Cộng sản trong cách mạng giải phóng dân tộc trong thời đại mới?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đoàn kết với giai cấp vô sản và các dân tộc bị áp bức trên thế giới"
+        },
+        {
+          "id": "B",
+          "text": "Tổ chức, tập hợp dân chúng"
+        },
+        {
+          "id": "C",
+          "text": "Giác ngộ dân chúng"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các đáp án trên"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2.b, tr. 48–49 và Chương IV, mục I.1, tr. 77): Đảng Cộng sản có vai trò giác ngộ, tổ chức, tập hợp quần chúng nhân dân trong nước và liên lạc, đoàn kết với giai cấp vô sản, các dân tộc bị áp bức trên thế giới."
+    },
+    {
+      "id": "reference-87",
+      "collection": "reference",
+      "number": 87,
+      "question": "Điền từ thích hợp vào chỗ trống: \"Lực lượng của giai cấp công nhân và nhân dân lao động là rất to lớn, là vô cùng vô tận. Nhưng lực lượng ấy cần có ... lãnh đạo mới chắc chắn chiến thắng\".",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảng"
+        },
+        {
+          "id": "B",
+          "text": "Nhà nước"
+        },
+        {
+          "id": "C",
+          "text": "Tầng lớp công nhân"
+        },
+        {
+          "id": "D",
+          "text": "Trí thức"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.1, tr. 76): Hồ Chí Minh khẳng định lực lượng của giai cấp công nhân và nhân dân lao động vô cùng to lớn, nhưng \"cần có Đảng lãnh đạo mới chắc chắn chiến thắng\"."
+    },
+    {
+      "id": "reference-88",
+      "collection": "reference",
+      "number": 88,
+      "question": "Đâu không phải là nguyên tắc trong xây dựng Đảng theo tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Lãnh đạo chính phủ và nhân dân"
+        },
+        {
+          "id": "B",
+          "text": "Tự phê bình và phê bình"
+        },
+        {
+          "id": "C",
+          "text": "Tập trung dân chủ"
+        },
+        {
+          "id": "D",
+          "text": "Kỷ luật nghiêm minh, tự giác"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.b, tr. 82–88): Các nguyên tắc sinh hoạt và xây dựng Đảng gồm tập trung dân chủ, tự phê bình và phê bình, kỷ luật nghiêm minh tự giác...; 'lãnh đạo chính phủ và nhân dân' là vai trò của Đảng cầm quyền, không phải nguyên tắc xây dựng Đảng."
+    },
+    {
+      "id": "reference-89",
+      "collection": "reference",
+      "number": 89,
+      "question": "Hồ Chí Minh nêu luận điểm: \"Đảng muốn vững thì phải có chủ nghĩa làm cốt, trong Đảng ai cũng phải hiểu, ai cũng phải theo chủ nghĩa ấy. Đảng mà không có chủ nghĩa cũng như người không có trí khôn, tàu không có bàn chỉ nam\" để khẳng định nội dung nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đảng phải lấy dân làm gốc"
+        },
+        {
+          "id": "B",
+          "text": "Đảng phải có nền tảng tư tưởng"
+        },
+        {
+          "id": "C",
+          "text": "Đảng phải văn minh"
+        },
+        {
+          "id": "D",
+          "text": "A đúng, B sai"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.b, tr. 82–83): Luận điểm này khẳng định nguyên tắc \"Đảng lấy chủ nghĩa Mác - Lênin làm nền tảng tư tưởng và kim chỉ nam cho hành động\"."
+    },
+    {
+      "id": "reference-90",
+      "collection": "reference",
+      "number": 90,
+      "question": "Quan điểm: \"Đảng ta là đạo đức, là văn minh\" được Hồ Chí Minh trình bày trong văn kiện nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Bài nói tại lễ kỷ niệm 30 năm ngày thành lập Đảng"
+        },
+        {
+          "id": "B",
+          "text": "Bài nói tại lễ kỷ niệm 40 năm ngày thành lập Đảng"
+        },
+        {
+          "id": "C",
+          "text": "Cương lĩnh chính trị đầu tiên của Đảng"
+        },
+        {
+          "id": "D",
+          "text": "Di chúc của Chủ tịch Hồ Chí Minh"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.a, tr. 80): Tại buổi lễ kỷ niệm 30 năm ngày thành lập Đảng (3/2/1960), Hồ Chí Minh khẳng định \"Đảng ta là đạo đức, là văn minh\". (Lưu ý: đề gốc đặt phương án D là \"A đúng, B sai\" gây trùng lặp với A, đã chuẩn hóa thành phương án nhiễu rõ ràng)."
+    },
+    {
+      "id": "reference-91",
+      "collection": "reference",
+      "number": 91,
+      "question": "Hồ Chí Minh không đề cập đến mối quan hệ nào sau đây trong ba mối quan hệ cơ bản khi xây dựng đạo đức của người cách mạng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đối với người"
+        },
+        {
+          "id": "B",
+          "text": "Đối với tổ chức"
+        },
+        {
+          "id": "C",
+          "text": "Đối với mình"
+        },
+        {
+          "id": "D",
+          "text": "Đối với việc"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.c, tr. 90; Chương VI, mục II.1, tr. 147–148 và mục II.2.b, tr. 152): Hồ Chí Minh xác định việc tu dưỡng, xử lý đạo đức diễn ra trong 3 mối quan hệ cơ bản: đối với mình, đối với người và đối với việc."
+    },
+    {
+      "id": "reference-92",
+      "collection": "reference",
+      "number": 92,
+      "question": "Trong các nguyên tắc xây dựng Đảng, Hồ Chí Minh coi nguyên tắc nào là cơ bản, xuyên suốt, bao trùm quá trình tồn tại và phát triển của Đảng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đoàn kết quốc tế"
+        },
+        {
+          "id": "B",
+          "text": "Tự phê bình và phê bình"
+        },
+        {
+          "id": "C",
+          "text": "Tập trung dân chủ"
+        },
+        {
+          "id": "D",
+          "text": "Đoàn kết thống nhất trong Đảng"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.b, tr. 84): Hồ Chí Minh khẳng định tập trung dân chủ là nguyên tắc cơ bản, xuyên suốt, bao trùm quá trình tồn tại và phát triển của Đảng."
+    },
+    {
+      "id": "reference-93",
+      "collection": "reference",
+      "number": 93,
+      "question": "Điền từ còn thiếu trong luận điểm sau của Hồ Chí Minh về xây dựng Đảng đạo đức, văn minh: \"Mục đích hoạt động của Đảng là đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng ..., giải phóng con người\".",
+      "options": [
+        {
+          "id": "A",
+          "text": "Giai cấp"
+        },
+        {
+          "id": "B",
+          "text": "Đất nước"
+        },
+        {
+          "id": "C",
+          "text": "Nhân dân"
+        },
+        {
+          "id": "D",
+          "text": "Nông dân"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.a, tr. 80): Đạo đức của Đảng thể hiện trước hết ở mục đích hoạt động của Đảng là \"đấu tranh giải phóng dân tộc, giải phóng xã hội, giải phóng giai cấp, giải phóng con người\"."
+    },
+    {
+      "id": "reference-94",
+      "collection": "reference",
+      "number": 94,
+      "question": "Đâu là những nguyên tắc xây dựng Đảng Cộng sản Việt Nam theo tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Tự phê bình và phê bình"
+        },
+        {
+          "id": "B",
+          "text": "Tập trung dân chủ"
+        },
+        {
+          "id": "C",
+          "text": "Đảng lấy chủ nghĩa Mác - Lênin làm nền tảng tư tưởng và kim chỉ nam cho hành động"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các ý trên đều đúng"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.b, tr. 82–85): Cả ba nội dung A, B, C đều là những nguyên tắc cơ bản trong tổ chức và sinh hoạt của Đảng Cộng sản Việt Nam theo tư tưởng Hồ Chí Minh."
+    },
+    {
+      "id": "reference-95",
+      "collection": "reference",
+      "number": 95,
+      "question": "Theo tư tưởng Hồ Chí Minh, nội dung nào sau đây không thể hiện vai trò của Đảng Cộng sản trong cách mạng giải phóng dân tộc trong thời đại mới?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Chống lại giai cấp tư sản"
+        },
+        {
+          "id": "B",
+          "text": "Giác ngộ dân chúng"
+        },
+        {
+          "id": "C",
+          "text": "Tổ chức, tập hợp dân chúng"
+        },
+        {
+          "id": "D",
+          "text": "Đoàn kết với giai cấp vô sản và các dân tộc bị áp bức trên thế giới"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương III, mục I.2.b–c, tr. 48–50 và Chương IV, mục I.1, tr. 77): Trong cách mạng giải phóng dân tộc, Đảng giác ngộ, tập hợp toàn dân (trong đó tư sản dân tộc là bạn đồng minh) và đoàn kết quốc tế, không đặt mục tiêu chống lại toàn bộ giai cấp tư sản."
+    },
+    {
+      "id": "reference-96",
+      "collection": "reference",
+      "number": 96,
+      "question": "Theo tư tưởng Hồ Chí Minh, nội dung nào không nằm trong các nguyên tắc xây dựng Đảng Cộng sản Việt Nam?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đoàn kết thống nhất trong Đảng"
+        },
+        {
+          "id": "B",
+          "text": "Nguyên tắc kỷ luật nghiêm minh, tự giác"
+        },
+        {
+          "id": "C",
+          "text": "Nguyên tắc nêu gương, đi trước"
+        },
+        {
+          "id": "D",
+          "text": "Nguyên tắc tự phê bình và phê bình"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.b, tr. 82–88; Chương VI, mục II.3.a, tr. 154–155): Nêu gương là nguyên tắc xây dựng đạo đức cách mạng, không phải một trong các nguyên tắc tổ chức sinh hoạt Đảng."
+    },
+    {
+      "id": "reference-97",
+      "collection": "reference",
+      "number": 97,
+      "question": "Để xây dựng đội ngũ cán bộ, đảng viên, Hồ Chí Minh không đề cập đến yêu cầu nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Trung thành với Đảng"
+        },
+        {
+          "id": "B",
+          "text": "Phải luôn học tập nâng cao trình độ về mọi mặt"
+        },
+        {
+          "id": "C",
+          "text": "Phải luôn chịu trách nhiệm, năng động, sáng tạo"
+        },
+        {
+          "id": "D",
+          "text": "Phải luôn tu dưỡng, rèn luyện, trau dồi đạo đức cách mạng"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục I.2.c, tr. 88–89): Yêu cầu đầu tiên đối với đội ngũ cán bộ, đảng viên là \"Phải tuyệt đối trung thành với Đảng\" (không chỉ dừng ở \"trung thành với Đảng\"). (Lưu ý: theo Giáo trình TTHCM quốc gia gồm 7 yêu cầu thì B, C, D đều nêu nguyên văn; riêng Bài giảng PTIT 2021 gom thành 6 tiêu chí, không tách riêng B nhưng có đề cập yêu cầu học tập ở tr. 90)."
+    },
+    {
+      "id": "reference-98",
+      "collection": "reference",
+      "number": 98,
+      "question": "Đâu không là nội dung tư tưởng của Hồ Chí Minh về Nhà nước do nhân dân?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhà nước do nhân dân hy sinh xương máu để lập ra"
+        },
+        {
+          "id": "B",
+          "text": "Nhà nước do nhân dân tạo ra và tham gia quản lý"
+        },
+        {
+          "id": "C",
+          "text": "Nhà nước do dân đóng thuế để Nhà nước chi tiêu, hoạt động"
+        },
+        {
+          "id": "D",
+          "text": "Nhà nước của mọi người dân"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục II.1.b–c, tr. 93–95): Nhà nước do nhân dân là Nhà nước do dân lập nên, lựa chọn bầu cử, đóng thuế nuôi bộ máy và tham gia quản lý; 'Nhà nước của mọi người dân' thuộc nội dung Nhà nước của nhân dân."
+    },
+    {
+      "id": "reference-99",
+      "collection": "reference",
+      "number": 99,
+      "question": "Đâu là những nội dung tư tưởng chủ yếu của Hồ Chí Minh về Nhà nước vì nhân dân?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhà nước phục vụ lợi ích và nguyện vọng của nhân dân"
+        },
+        {
+          "id": "B",
+          "text": "Cán bộ vừa là người đầy tớ, vừa là người lãnh đạo nhân dân"
+        },
+        {
+          "id": "C",
+          "text": "Nhà nước không có đặc quyền, đặc lợi"
+        },
+        {
+          "id": "D",
+          "text": "Tất cả các ý trên đều đúng"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục II.1.d, tr. 95–96): Nhà nước vì nhân dân là Nhà nước phục vụ lợi ích và nguyện vọng chính đáng của nhân dân, không có đặc quyền đặc lợi, cán bộ vừa là người lãnh đạo vừa là người đầy tớ thật trung thành của nhân dân."
+    },
+    {
+      "id": "reference-100",
+      "collection": "reference",
+      "number": 100,
+      "question": "Đâu là quan điểm của Hồ Chí Minh về xây dựng Nhà nước pháp quyền?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhà nước pháp quyền"
+        },
+        {
+          "id": "B",
+          "text": "Nhà nước pháp quyền nhân nghĩa"
+        },
+        {
+          "id": "C",
+          "text": "Nhà nước tam quyền phân lập"
+        },
+        {
+          "id": "D",
+          "text": "Nhà nước dùng đức trị"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục II.2.c, tr. 98–99): Một trong những nội dung đặc sắc của tư tưởng Hồ Chí Minh về Nhà nước pháp quyền là xây dựng Nhà nước pháp quyền nhân nghĩa (tôn trọng quyền con người, mang tính nhân văn, khuyến thiện)."
+    },
+    {
+      "id": "reference-101",
+      "collection": "reference",
+      "number": 101,
+      "question": "Hồ Chí Minh từng đề nghị: \"Chúng ta phải có một hiến pháp dân chủ. Tôi đề nghị Chính phủ tổ chức càng sớm càng hay cuộc TỔNG TUYỂN CỬ với chế độ phổ thông đầu phiếu\". Đề nghị này của Bác thể hiện quan điểm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhà nước vì dân"
+        },
+        {
+          "id": "B",
+          "text": "Nhà nước của dân"
+        },
+        {
+          "id": "C",
+          "text": "Nhà nước do dân"
+        },
+        {
+          "id": "D",
+          "text": "Nhà nước hợp hiến, hợp pháp"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục II.2.a, tr. 96): Đề nghị của Hồ Chí Minh trong phiên họp đầu tiên của Chính phủ (3/9/1945) thể hiện tư tưởng xây dựng Nhà nước hợp hiến, hợp pháp, có đầy đủ tư cách pháp lý."
+    },
+    {
+      "id": "reference-102",
+      "collection": "reference",
+      "number": 102,
+      "question": "Hồ Chí Minh từng tuyên bố: \"Pháp luật Việt Nam tuy khoan hồng với những người biết cải tà quy chính, nhưng cũng sẽ thẳng tay trừng trị những tên Việt gian đầu sỏ đã bán nước, buôn dân\". Tuyên bố này thể hiện quan điểm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nhà nước pháp quyền"
+        },
+        {
+          "id": "B",
+          "text": "Nhà nước đức trị"
+        },
+        {
+          "id": "C",
+          "text": "Nhà nước thượng tôn pháp luật"
+        },
+        {
+          "id": "D",
+          "text": "Nhà nước của dân"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục II.2.b, tr. 98): Tuyên bố trên được trích trong mục Nhà nước thượng tôn pháp luật, thể hiện sự quan tâm đặc biệt của Hồ Chí Minh đến việc nêu cao tính nghiêm minh của pháp luật."
+    },
+    {
+      "id": "reference-103",
+      "collection": "reference",
+      "number": 103,
+      "question": "Theo tư tưởng Hồ Chí Minh, pháp luật trong Nhà nước pháp quyền nhân nghĩa là pháp luật vì ...",
+      "options": [
+        {
+          "id": "A",
+          "text": "Con người"
+        },
+        {
+          "id": "B",
+          "text": "Nhân dân"
+        },
+        {
+          "id": "C",
+          "text": "Dân tộc"
+        },
+        {
+          "id": "D",
+          "text": "Nhà nước"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục II.2.c, tr. 98–99): Pháp quyền nhân nghĩa trước hết là Nhà nước tôn trọng, bảo đảm thực hiện đầy đủ các quyền con người, có tính nhân văn, khuyến thiện — tức là pháp luật vì con người."
+    },
+    {
+      "id": "reference-104",
+      "collection": "reference",
+      "number": 104,
+      "question": "Lựa chọn quan điểm đúng nhất của Hồ Chí Minh về Nhà nước trong sạch, vững mạnh trong các nội dung sau:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Pháp luật khuyến thiện"
+        },
+        {
+          "id": "B",
+          "text": "Tích cực dùng đức trị để quản lý xã hội"
+        },
+        {
+          "id": "C",
+          "text": "Tăng tính nghiêm minh của pháp luật"
+        },
+        {
+          "id": "D",
+          "text": "Phòng, chống tiêu cực trong Nhà nước"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương IV, mục II.3, tr. 99–103): Xây dựng Nhà nước trong sạch, vững mạnh gồm hai nội dung cơ bản là kiểm soát quyền lực nhà nước và phòng, chống tiêu cực trong Nhà nước."
+    },
+    {
+      "id": "reference-105",
+      "collection": "reference",
+      "number": 105,
+      "question": "Đâu là một trong những luận điểm của Hồ Chí Minh về điều kiện để xây dựng khối đại đoàn kết toàn dân tộc?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết của dân tộc"
+        },
+        {
+          "id": "B",
+          "text": "Rộng lượng"
+        },
+        {
+          "id": "C",
+          "text": "Thông cảm và thấu hiểu lẫn nhau"
+        },
+        {
+          "id": "D",
+          "text": "Mọi người yêu thương, khoan dung với nhau"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục I.3, tr. 113): Điều kiện đầu tiên để xây dựng khối đại đoàn kết toàn dân tộc là phải kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết của dân tộc."
+    },
+    {
+      "id": "reference-106",
+      "collection": "reference",
+      "number": 106,
+      "question": "Mặt trận Việt Minh được thành lập năm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1951"
+        },
+        {
+          "id": "B",
+          "text": "1930"
+        },
+        {
+          "id": "C",
+          "text": "1941"
+        },
+        {
+          "id": "D",
+          "text": "1945"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục I.4.a, tr. 117): Qua các thời kỳ cách mạng, Mặt trận dân tộc thống nhất có nhiều tên gọi khác nhau, trong đó Mặt trận Việt Minh được thành lập năm 1941."
+    },
+    {
+      "id": "reference-107",
+      "collection": "reference",
+      "number": 107,
+      "question": "Mặt trận Tổ quốc Việt Nam bắt đầu thành lập năm nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1941"
+        },
+        {
+          "id": "B",
+          "text": "1936"
+        },
+        {
+          "id": "C",
+          "text": "1972"
+        },
+        {
+          "id": "D",
+          "text": "1955"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục I.4.a, tr. 117): Mặt trận Tổ quốc Việt Nam được thành lập năm 1955 (và thống nhất trên phạm vi cả nước năm 1976)."
+    },
+    {
+      "id": "reference-108",
+      "collection": "reference",
+      "number": 108,
+      "question": "Chọn đáp án đúng nhất về sự cần thiết của đoàn kết quốc tế theo quan điểm của Hồ Chí Minh:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Thực hiện chủ trương hội nhập quốc tế"
+        },
+        {
+          "id": "B",
+          "text": "Đa phương hóa, đa dạng hóa"
+        },
+        {
+          "id": "C",
+          "text": "Nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại, tạo sức mạnh tổng hợp cho cách mạng"
+        },
+        {
+          "id": "D",
+          "text": "Cách mạng Việt Nam là một bộ phận của cách mạng thế giới"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục II.1.a, tr. 123): Thực hiện đoàn kết quốc tế trước hết là nhằm kết hợp sức mạnh dân tộc với sức mạnh thời đại, tạo sức mạnh tổng hợp cho cách mạng Việt Nam."
+    },
+    {
+      "id": "reference-109",
+      "collection": "reference",
+      "number": 109,
+      "question": "Theo tư tưởng Hồ Chí Minh, lực lượng đoàn kết quốc tế không bao gồm lực lượng nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Phong trào cộng sản và công nhân quốc tế"
+        },
+        {
+          "id": "B",
+          "text": "Các lực lượng tiến bộ, những người yêu chuộng hòa bình, dân chủ, tự do và công lý"
+        },
+        {
+          "id": "C",
+          "text": "Phong trào chống lại chủ nghĩa tư bản"
+        },
+        {
+          "id": "D",
+          "text": "Phong trào đấu tranh giành độc lập dân tộc"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục II.2.a, tr. 126–128): Ba lực lượng đoàn kết quốc tế gồm phong trào cộng sản và công nhân quốc tế; phong trào đấu tranh giải phóng dân tộc; các lực lượng tiến bộ, yêu chuộng hòa bình, dân chủ, tự do và công lý (không nêu riêng 'phong trào chống lại chủ nghĩa tư bản')."
+    },
+    {
+      "id": "reference-110",
+      "collection": "reference",
+      "number": 110,
+      "question": "Lựa chọn quan điểm đúng nhất của Hồ Chí Minh về nguyên tắc đoàn kết quốc tế:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Làm bạn với tất cả các nước"
+        },
+        {
+          "id": "B",
+          "text": "Quan hệ hợp tác với các nước xã hội chủ nghĩa"
+        },
+        {
+          "id": "C",
+          "text": "Không phân biệt giàu nghèo, giai cấp"
+        },
+        {
+          "id": "D",
+          "text": "Đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích; có lý, có tình"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục II.3.a, tr. 130): Nguyên tắc thứ nhất trong đoàn kết quốc tế của Hồ Chí Minh là đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích; có lý, có tình."
+    },
+    {
+      "id": "reference-111",
+      "collection": "reference",
+      "number": 111,
+      "question": "Có mấy điều kiện để xây dựng khối đại đoàn kết toàn dân tộc theo tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "4"
+        },
+        {
+          "id": "B",
+          "text": "2"
+        },
+        {
+          "id": "C",
+          "text": "3"
+        },
+        {
+          "id": "D",
+          "text": "1"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục I.3, tr. 113–115): Có 4 điều kiện để xây dựng khối đại đoàn kết toàn dân tộc (kế thừa truyền thống yêu nước, nhân nghĩa, đoàn kết; có lòng khoan dung, độ lượng; lấy lợi ích chung làm điểm quy tụ; có niềm tin vào nhân dân)."
+    },
+    {
+      "id": "reference-112",
+      "collection": "reference",
+      "number": 112,
+      "question": "Có mấy nguyên tắc đoàn kết quốc tế theo tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "2"
+        },
+        {
+          "id": "B",
+          "text": "5"
+        },
+        {
+          "id": "C",
+          "text": "4"
+        },
+        {
+          "id": "D",
+          "text": "3"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục II.3, tr. 130–133): Có 2 nguyên tắc đoàn kết quốc tế là đoàn kết trên cơ sở thống nhất mục tiêu và lợi ích, có lý có tình; và đoàn kết trên cơ sở độc lập, tự chủ, tự lực."
+    },
+    {
+      "id": "reference-113",
+      "collection": "reference",
+      "number": 113,
+      "question": "Lựa chọn quan điểm đúng nhất của Hồ Chí Minh về nguyên tắc đoàn kết quốc tế:",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đoàn kết trên cơ sở lợi ích"
+        },
+        {
+          "id": "B",
+          "text": "Đoàn kết trên cơ sở độc lập, tự chủ"
+        },
+        {
+          "id": "C",
+          "text": "Đoàn kết trên cơ sở bảo vệ lẫn nhau"
+        },
+        {
+          "id": "D",
+          "text": "Đoàn kết trên cơ sở đấu tranh"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương V, mục II.3.b, tr. 133): Nguyên tắc thứ hai của đoàn kết quốc tế theo Hồ Chí Minh là đoàn kết trên cơ sở độc lập, tự chủ, tự lực."
+    },
+    {
+      "id": "reference-114",
+      "collection": "reference",
+      "number": 114,
+      "question": "Hồ Chí Minh đã đưa ra quan niệm nhấn mạnh về ý nghĩa của văn hóa vào thời gian nào?",
+      "options": [
+        {
+          "id": "A",
+          "text": "1951"
+        },
+        {
+          "id": "B",
+          "text": "1963"
+        },
+        {
+          "id": "C",
+          "text": "1953"
+        },
+        {
+          "id": "D",
+          "text": "1943"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục I.1.a, tr. 141): Tháng 8/1943, Hồ Chí Minh đưa ra định nghĩa nổi tiếng theo nghĩa rộng về văn hóa (\"Vì lẽ sinh tồn cũng như mục đích của cuộc sống...\")."
+    },
+    {
+      "id": "reference-115",
+      "collection": "reference",
+      "number": 115,
+      "question": "Theo quan điểm của Hồ Chí Minh, văn hóa có mối quan hệ như thế nào với xã hội?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xã hội phát triển trước văn hóa"
+        },
+        {
+          "id": "B",
+          "text": "Văn hóa phát triển trước xã hội"
+        },
+        {
+          "id": "C",
+          "text": "Xã hội thế nào thì văn hóa thế ấy"
+        },
+        {
+          "id": "D",
+          "text": "Văn hóa phát triển chậm hơn xã hội"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục I.1.b, tr. 141; Chương III, mục II.2.a, tr. 60): Về quan hệ giữa văn hóa với xã hội, Hồ Chí Minh khẳng định \"xã hội nào thì văn hóa ấy\" (\"Xã hội thế nào, văn nghệ thế ấy\")."
+    },
+    {
+      "id": "reference-116",
+      "collection": "reference",
+      "number": 116,
+      "question": "Đâu không phải là nội dung trong tư tưởng Hồ Chí Minh về những chuẩn mực đạo đức cách mạng?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Có tinh thần quốc tế trong sáng"
+        },
+        {
+          "id": "B",
+          "text": "Sống hài hòa, đảm bảo lợi ích của nhân dân"
+        },
+        {
+          "id": "C",
+          "text": "Trung với nước, hiếu với dân"
+        },
+        {
+          "id": "D",
+          "text": "Cần, kiệm, liêm, chính, chí công vô tư"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục II.2, tr. 149–154): 4 chuẩn mực đạo đức cách mạng gồm Trung với nước, hiếu với dân; Cần, kiệm, liêm, chính, chí công vô tư; Thương yêu con người, sống có tình nghĩa; Có tinh thần quốc tế trong sáng. Phương án B không phải một trong 4 chuẩn mực (đáp án gốc ghi A là sai rõ ràng, đã hiệu chỉnh sang B)."
+    },
+    {
+      "id": "reference-117",
+      "collection": "reference",
+      "number": 117,
+      "question": "\"Cũng như sông có nguồn mới có nước, không có nguồn thì sông cạn. Cây phải có gốc, không có gốc thì cây héo. Người cách mạng phải có đạo đức, không có đạo đức thì dù tài giỏi đến mấy cũng không lãnh đạo được nhân dân\". Câu nói trên được trích từ tác phẩm nào của Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Đạo đức cách mạng"
+        },
+        {
+          "id": "B",
+          "text": "Bản án chế độ thực dân Pháp"
+        },
+        {
+          "id": "C",
+          "text": "Sửa đổi lối làm việc"
+        },
+        {
+          "id": "D",
+          "text": "Đường Kách mệnh"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục II.1, tr. 148, chú thích 2 dẫn Hồ Chí Minh Toàn tập, t. 5, tr. 292–293): Câu nói trích từ tác phẩm \"Sửa đổi lối làm việc\" (10/1947). (Lưu ý: đề gốc nhầm sang \"Đường cách mệnh\" và thiếu phương án đúng, đã thay phương án C thành \"Sửa đổi lối làm việc\" và hiệu chỉnh đáp án sang C)."
+    },
+    {
+      "id": "reference-118",
+      "collection": "reference",
+      "number": 118,
+      "question": "Câu nói sau đây của Hồ Chí Minh thể hiện nội dung gì trong xây dựng con người: \"Hiền, dữ đâu phải là tính sẵn. Phần nhiều do giáo dục mà nên\"?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cảm hóa con người"
+        },
+        {
+          "id": "B",
+          "text": "Biện pháp giáo dục con người"
+        },
+        {
+          "id": "C",
+          "text": "Vai trò của con người"
+        },
+        {
+          "id": "D",
+          "text": "Xây dựng con người"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục III.3, tr. 164): Về phương pháp xây dựng con người, Hồ Chí Minh coi giáo dục, đào tạo là biện pháp quan trọng bậc nhất (\"giáo dục tốt sẽ tạo ra tính thiện\"), thể hiện qua câu thơ trích bài \"Nửa đêm\" (Nhật ký trong tù)."
+    },
+    {
+      "id": "reference-119",
+      "collection": "reference",
+      "number": 119,
+      "question": "Theo Hồ Chí Minh, phẩm chất đạo đức nào là yếu tố cốt lõi đầu tiên tạo nên nền tảng tư tưởng đạo đức Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Cần, kiệm, liêm, chính, chí công vô tư"
+        },
+        {
+          "id": "B",
+          "text": "Có tinh thần quốc tế trong sáng"
+        },
+        {
+          "id": "C",
+          "text": "Thương yêu con người, sống có tình có nghĩa"
+        },
+        {
+          "id": "D",
+          "text": "Trung với nước, hiếu với dân"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục II.2.c, tr. 152–153): Tình thương yêu con người, sống có tình có nghĩa được Hồ Chí Minh xác định là một trong những phẩm chất đạo đức cao đẹp nhất, là yếu tố cốt lõi đầu tiên tạo nên nền tảng tư tưởng đạo đức Hồ Chí Minh."
+    },
+    {
+      "id": "reference-120",
+      "collection": "reference",
+      "number": 120,
+      "question": "Theo quan điểm của Hồ Chí Minh, văn hóa có mối quan hệ như thế nào với kinh tế?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Văn hóa tác động tích cực trở lại kinh tế"
+        },
+        {
+          "id": "B",
+          "text": "Văn hóa ở trên kinh tế"
+        },
+        {
+          "id": "C",
+          "text": "Văn hóa hoàn toàn phụ thuộc vào kinh tế"
+        },
+        {
+          "id": "D",
+          "text": "Văn hóa độc lập với kinh tế"
+        }
+      ],
+      "correctAnswers": [
+        "A"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục I.1.b, tr. 142 và Chương III, mục II.2.a, tr. 60): Kinh tế thuộc cơ sở hạ tầng quyết định văn hóa, song văn hóa có tính độc lập tương đối và tác động mạnh mẽ, tích cực trở lại đối với kinh tế."
+    },
+    {
+      "id": "reference-121",
+      "collection": "reference",
+      "number": 121,
+      "question": "Theo quan điểm của Hồ Chí Minh, văn hóa có mối quan hệ như thế nào với chính trị?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Văn hóa ở trong chính trị"
+        },
+        {
+          "id": "B",
+          "text": "Văn hóa phục vụ nhiệm vụ chính trị"
+        },
+        {
+          "id": "C",
+          "text": "Cả A và B đều đúng"
+        },
+        {
+          "id": "D",
+          "text": "Văn hóa bên trên chính trị"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục I.1.b, tr. 142): Hồ Chí Minh khẳng định \"văn hóa không thể đứng ngoài mà ở trong kinh tế và chính trị, phải phục vụ nhiệm vụ chính trị\". (Lưu ý: đề gốc gõ nhầm phương án C là \"Tất cả đều sai\", đã hiệu chỉnh thành \"Cả A và B đều đúng\")."
+    },
+    {
+      "id": "reference-122",
+      "collection": "reference",
+      "number": 122,
+      "question": "Đâu không phải là nguyên tắc xây dựng đạo đức cách mạng theo tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Nói đi đôi với làm, nêu gương về đạo đức"
+        },
+        {
+          "id": "B",
+          "text": "Xây đi đôi với chống"
+        },
+        {
+          "id": "C",
+          "text": "Tu dưỡng đạo đức suốt đời"
+        },
+        {
+          "id": "D",
+          "text": "Ý thức lập thân, lập nghiệp"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục II.3, tr. 154–157): 3 nguyên tắc xây dựng đạo đức cách mạng gồm: nói đi đôi với làm, nêu gương về đạo đức; xây đi đôi với chống; tu dưỡng đạo đức suốt đời. 'Ý thức lập thân, lập nghiệp' không nằm trong 3 nguyên tắc này."
+    },
+    {
+      "id": "reference-123",
+      "collection": "reference",
+      "number": 123,
+      "question": "Theo Hồ Chí Minh, \"đạo đức cách mạng không phải từ trên trời sa xuống. Nó do đấu tranh rèn luyện bền bỉ hàng ngày mà phát triển, mà củng cố, cũng như ngọc càng mài càng sáng, vàng càng luyện càng trong\". Câu nói này của Bác thể hiện nguyên tắc nào sau đây?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Xây đi đôi với chống"
+        },
+        {
+          "id": "B",
+          "text": "Nói đi đôi với làm"
+        },
+        {
+          "id": "C",
+          "text": "Nêu gương về đạo đức"
+        },
+        {
+          "id": "D",
+          "text": "Tu dưỡng đạo đức suốt đời"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục II.3.c, tr. 157): Câu nói trên thể hiện nguyên tắc tu dưỡng đạo đức suốt đời — phải rèn luyện thường xuyên, liên tục, bền bỉ hằng ngày."
+    },
+    {
+      "id": "reference-124",
+      "collection": "reference",
+      "number": 124,
+      "question": "\"Cuộc sống hiện thực của quần chúng nhân dân là những đề tài, chất liệu cho sáng tác chuyên nghiệp\". Quan điểm này của Hồ Chí Minh thể hiện vai trò nào của văn hóa?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Văn hóa là động lực"
+        },
+        {
+          "id": "B",
+          "text": "Văn hóa phục vụ quần chúng nhân dân"
+        },
+        {
+          "id": "C",
+          "text": "Văn hóa là mục tiêu"
+        },
+        {
+          "id": "D",
+          "text": "Văn hóa là một mặt trận"
+        }
+      ],
+      "correctAnswers": [
+        "B"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục I.2.c, tr. 146): Luận điểm trên thuộc nội dung vai trò văn hóa phục vụ quần chúng nhân dân — văn hóa xuất phát từ thực tiễn, phản ánh cuộc sống và phục vụ nhân dân."
+    },
+    {
+      "id": "reference-125",
+      "collection": "reference",
+      "number": 125,
+      "question": "Đâu không phải là vai trò của văn hóa theo tư tưởng Hồ Chí Minh?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Văn hóa là một mặt trận"
+        },
+        {
+          "id": "B",
+          "text": "Văn hóa phục vụ quần chúng nhân dân"
+        },
+        {
+          "id": "C",
+          "text": "Văn hóa là mục tiêu, động lực của cách mạng"
+        },
+        {
+          "id": "D",
+          "text": "Văn hóa là tiền đề của cách mạng"
+        }
+      ],
+      "correctAnswers": [
+        "D"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục I.2, tr. 144–146): Ba vai trò của văn hóa gồm: mục tiêu, động lực của sự nghiệp cách mạng; là một mặt trận; phục vụ quần chúng nhân dân — không phải 'tiền đề của cách mạng'."
+    },
+    {
+      "id": "reference-126",
+      "collection": "reference",
+      "number": 126,
+      "question": "Đâu là luận điểm đúng nhất với tư tưởng Hồ Chí Minh về vai trò của con người?",
+      "options": [
+        {
+          "id": "A",
+          "text": "Con người là tổng hòa các quan hệ xã hội"
+        },
+        {
+          "id": "B",
+          "text": "Con người là đỉnh cao của chuỗi thức ăn"
+        },
+        {
+          "id": "C",
+          "text": "Con người là mục tiêu, động lực của cách mạng"
+        },
+        {
+          "id": "D",
+          "text": "Con người là một sinh vật xã hội"
+        }
+      ],
+      "correctAnswers": [
+        "C"
+      ],
+      "status": "ready",
+      "explanation": "Bài giảng TTHCM PTIT 2021 (Chương VI, mục III.2, tr. 160–162): Về vai trò của con người, Hồ Chí Minh khẳng định con người là vốn quý nhất, nhân tố quyết định thành công của cách mạng và vừa là mục tiêu, vừa là động lực của cách mạng."
+    }
+  ]
+}
